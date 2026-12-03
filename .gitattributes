@@ -1,0 +1,12 @@
+# Default: normalise text files to LF in the repository.
+*                           text=auto eol=lf
+*.png                       binary
+*.jpg                       binary
+*.pdf                       binary
+
+# The design handoff and the CSS copied from it must stay byte-identical.
+# This machine has core.autocrlf=true, so disable any line-ending conversion for them.
+# (Later lines override earlier ones, so these must stay below the default rule.)
+docs/design-handoff/**          -text
+docs/design-handoff.sha256.txt  -text
+src/styles/**                   -text

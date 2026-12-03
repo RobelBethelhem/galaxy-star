@@ -1,0 +1,856 @@
+{
+  "_note": "Sample listings from the Properties page design (18). priceEtbMillions is in millions of Ethiopian birr. map x/y are positions on the illustrative map (0-100%), not coordinates. crm = sample website analytics shown in CRM > Website listings.",
+  "listings": [
+    {
+      "id": "GS-P-0142",
+      "title": "3 bed apartment",
+      "project": "Bole Sky Residences",
+      "projectKey": "bole",
+      "defaultPlanIndex": 1,
+      "category": "apartment",
+      "typeLabel": "Apartment",
+      "area": "Bole",
+      "priceEtbMillions": 21.4,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sizeM2": 168,
+      "status": "available",
+      "readyToMove": true,
+      "completion": "Ready to move",
+      "paymentPlanAvailable": true,
+      "amenities": [
+        "Parking",
+        "Lift",
+        "Backup power",
+        "Gym",
+        "Security"
+      ],
+      "coverImage": "assets/img/gs-tower.jpg",
+      "gallery": [
+        "assets/img/gs-tower.jpg",
+        "assets/img/gs-enter.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg"
+      ],
+      "coverObjectPosition": "center 35%",
+      "map": {
+        "xPercent": 62,
+        "yPercent": 52
+      },
+      "sortOrder": 3,
+      "description": "Corner home on floor 12 of Tower B with floor-to-ceiling glazing toward the city, a covered balcony and one parking space.",
+      "crm": {
+        "views": 1240,
+        "saves": 86,
+        "compares": 31,
+        "enquiries": 14,
+        "featuredOnHome": true,
+        "published": true
+      }
+    },
+    {
+      "id": "GS-P-0143",
+      "title": "2 bed apartment",
+      "project": "Bole Sky Residences",
+      "projectKey": "bole",
+      "defaultPlanIndex": 0,
+      "category": "apartment",
+      "typeLabel": "Apartment",
+      "area": "Bole",
+      "priceEtbMillions": 16.2,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "sizeM2": 128,
+      "status": "available",
+      "readyToMove": true,
+      "completion": "Ready to move",
+      "paymentPlanAvailable": true,
+      "amenities": [
+        "Parking",
+        "Lift",
+        "Backup power",
+        "Gym",
+        "Security"
+      ],
+      "coverImage": "assets/img/gs-living-bright.jpg",
+      "gallery": [
+        "assets/img/gs-living-bright.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg",
+        "assets/img/gs-tower.jpg"
+      ],
+      "coverObjectPosition": "center",
+      "map": {
+        "xPercent": 58,
+        "yPercent": 58
+      },
+      "sortOrder": 5,
+      "description": "Bright 2 bed on floor 8 with an open kitchen and balcony — a strong first home or rental.",
+      "crm": {
+        "views": 980,
+        "saves": 61,
+        "compares": 22,
+        "enquiries": 9,
+        "featuredOnHome": false,
+        "published": true
+      }
+    },
+    {
+      "id": "GS-P-0150",
+      "title": "4 bed duplex",
+      "project": "Bole Sky Residences",
+      "projectKey": "bole",
+      "defaultPlanIndex": 2,
+      "category": "apartment",
+      "typeLabel": "Duplex",
+      "area": "Bole",
+      "priceEtbMillions": 31.8,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "sizeM2": 236,
+      "status": "reserved",
+      "readyToMove": true,
+      "completion": "Ready to move",
+      "paymentPlanAvailable": true,
+      "amenities": [
+        "Parking",
+        "Lift",
+        "Backup power",
+        "Gym",
+        "Security",
+        "Terrace"
+      ],
+      "coverImage": "assets/img/gs-enter.jpg",
+      "gallery": [
+        "assets/img/gs-enter.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg",
+        "assets/img/gs-tower.jpg"
+      ],
+      "coverObjectPosition": "center",
+      "map": {
+        "xPercent": 66,
+        "yPercent": 48
+      },
+      "sortOrder": 7,
+      "description": "Two-level duplex on floors 15–16 with a double-height living room and a private terrace.",
+      "crm": {
+        "views": 760,
+        "saves": 54,
+        "compares": 18,
+        "enquiries": 6,
+        "featuredOnHome": false,
+        "published": true
+      }
+    },
+    {
+      "id": "GS-P-0151",
+      "title": "Penthouse",
+      "project": "Bole Sky Penthouse",
+      "projectKey": "bole",
+      "defaultPlanIndex": 3,
+      "category": "penthouse",
+      "typeLabel": "Penthouse",
+      "area": "Bole",
+      "priceEtbMillions": 58.5,
+      "bedrooms": 5,
+      "bathrooms": 5,
+      "sizeM2": 296,
+      "status": "available",
+      "readyToMove": false,
+      "completion": "Off-plan · Q1 2027",
+      "paymentPlanAvailable": true,
+      "amenities": [
+        "Parking",
+        "Lift",
+        "Backup power",
+        "Pool",
+        "Gym",
+        "Security",
+        "Terrace"
+      ],
+      "coverImage": "assets/img/gs-lounge.jpg",
+      "gallery": [
+        "assets/img/gs-lounge.jpg",
+        "assets/img/gs-hero.jpg",
+        "assets/img/gs-enter.jpg",
+        "assets/img/gs-bath.jpg",
+        "assets/img/gs-tower.jpg"
+      ],
+      "coverObjectPosition": "center",
+      "map": {
+        "xPercent": 63,
+        "yPercent": 44
+      },
+      "sortOrder": 1,
+      "description": "Top-floor penthouse with a wraparound terrace and private plunge pool, completing in Q1 2027.",
+      "crm": {
+        "views": 1510,
+        "saves": 120,
+        "compares": 40,
+        "enquiries": 11,
+        "featuredOnHome": true,
+        "published": true
+      }
+    },
+    {
+      "id": "GS-P-0207",
+      "title": "2 bed apartment",
+      "project": "Sarbet Heights",
+      "projectKey": "sarbet",
+      "defaultPlanIndex": 2,
+      "category": "apartment",
+      "typeLabel": "Apartment",
+      "area": "Sarbet",
+      "priceEtbMillions": 12.9,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "sizeM2": 112,
+      "status": "available",
+      "readyToMove": false,
+      "completion": "Off-plan · Q3 2027",
+      "paymentPlanAvailable": true,
+      "amenities": [
+        "Parking",
+        "Lift",
+        "Backup power",
+        "Security"
+      ],
+      "coverImage": "assets/img/gs-facade.jpg",
+      "gallery": [
+        "assets/img/gs-facade.jpg",
+        "assets/img/gs-living-bright.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg"
+      ],
+      "coverObjectPosition": "center",
+      "map": {
+        "xPercent": 31,
+        "yPercent": 64
+      },
+      "sortOrder": 2,
+      "description": "Well-planned 2 bed in a new Sarbet building, with a 30% down payment and installments to completion.",
+      "crm": {
+        "views": 1120,
+        "saves": 70,
+        "compares": 35,
+        "enquiries": 12,
+        "featuredOnHome": true,
+        "published": true
+      }
+    },
+    {
+      "id": "GS-P-0208",
+      "title": "1 bed apartment",
+      "project": "Sarbet Heights",
+      "projectKey": "sarbet",
+      "defaultPlanIndex": 1,
+      "category": "apartment",
+      "typeLabel": "Apartment",
+      "area": "Sarbet",
+      "priceEtbMillions": 8.4,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "sizeM2": 74,
+      "status": "available",
+      "readyToMove": false,
+      "completion": "Off-plan · Q3 2027",
+      "paymentPlanAvailable": true,
+      "amenities": [
+        "Parking",
+        "Lift",
+        "Security"
+      ],
+      "coverImage": "assets/img/gs-gather.jpg",
+      "gallery": [
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-living-bright.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg",
+        "assets/img/gs-facade.jpg"
+      ],
+      "coverObjectPosition": "center",
+      "map": {
+        "xPercent": 34,
+        "yPercent": 69
+      },
+      "sortOrder": 4,
+      "description": "Efficient 1 bed with an open kitchen — popular with young professionals and investors.",
+      "crm": {
+        "views": 890,
+        "saves": 44,
+        "compares": 19,
+        "enquiries": 8,
+        "featuredOnHome": false,
+        "published": true
+      }
+    },
+    {
+      "id": "GS-P-0209",
+      "title": "Studio",
+      "project": "Sarbet Heights",
+      "projectKey": "sarbet",
+      "defaultPlanIndex": 0,
+      "category": "studio",
+      "typeLabel": "Studio",
+      "area": "Sarbet",
+      "priceEtbMillions": 5.9,
+      "bedrooms": 0,
+      "bathrooms": 1,
+      "sizeM2": 46,
+      "status": "available",
+      "readyToMove": false,
+      "completion": "Off-plan · Q3 2027",
+      "paymentPlanAvailable": true,
+      "amenities": [
+        "Lift",
+        "Security"
+      ],
+      "coverImage": "assets/img/gs-rest.jpg",
+      "gallery": [
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-facade.jpg",
+        "assets/img/gs-living-bright.jpg"
+      ],
+      "coverObjectPosition": "center",
+      "map": {
+        "xPercent": 27,
+        "yPercent": 61
+      },
+      "sortOrder": 6,
+      "description": "Smart studio with a kitchenette and balcony — the lowest entry price in Sarbet.",
+      "crm": {
+        "views": 1340,
+        "saves": 97,
+        "compares": 28,
+        "enquiries": 10,
+        "featuredOnHome": false,
+        "published": true
+      }
+    },
+    {
+      "id": "GS-P-0301",
+      "title": "4 bed villa",
+      "project": "CMC Garden Villas",
+      "projectKey": "villa",
+      "defaultPlanIndex": 0,
+      "category": "villa",
+      "typeLabel": "Villa",
+      "area": "CMC",
+      "priceEtbMillions": 48,
+      "bedrooms": 4,
+      "bathrooms": 4,
+      "sizeM2": 320,
+      "status": "reserved",
+      "readyToMove": true,
+      "completion": "Ready to move",
+      "paymentPlanAvailable": true,
+      "amenities": [
+        "Parking",
+        "Garden",
+        "Pool",
+        "Security",
+        "Backup power"
+      ],
+      "coverImage": "assets/img/gs-villa-pool.jpg",
+      "gallery": [
+        "assets/img/gs-villa-pool.jpg",
+        "assets/img/gs-living-blue.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg"
+      ],
+      "coverObjectPosition": "center",
+      "map": {
+        "xPercent": 81,
+        "yPercent": 37
+      },
+      "sortOrder": 9,
+      "description": "Contemporary villa with a private pool and garden in a gated CMC compound.",
+      "crm": {
+        "views": 870,
+        "saves": 66,
+        "compares": 21,
+        "enquiries": 5,
+        "featuredOnHome": false,
+        "published": true
+      }
+    },
+    {
+      "id": "GS-P-0302",
+      "title": "5 bed villa",
+      "project": "CMC Garden Villas",
+      "projectKey": "villa",
+      "defaultPlanIndex": 0,
+      "category": "villa",
+      "typeLabel": "Villa",
+      "area": "CMC",
+      "priceEtbMillions": 62,
+      "bedrooms": 5,
+      "bathrooms": 5,
+      "sizeM2": 410,
+      "status": "available",
+      "readyToMove": true,
+      "completion": "Ready to move",
+      "paymentPlanAvailable": true,
+      "amenities": [
+        "Parking",
+        "Garden",
+        "Pool",
+        "Security",
+        "Backup power",
+        "Terrace"
+      ],
+      "coverImage": "assets/img/gs-hero.jpg",
+      "gallery": [
+        "assets/img/gs-hero.jpg",
+        "assets/img/gs-lounge.jpg",
+        "assets/img/gs-enter.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg"
+      ],
+      "coverObjectPosition": "center",
+      "map": {
+        "xPercent": 85,
+        "yPercent": 31
+      },
+      "sortOrder": 8,
+      "description": "The largest villa in the compound: five suites, a pool terrace and staff quarters.",
+      "crm": {
+        "views": 1060,
+        "saves": 91,
+        "compares": 27,
+        "enquiries": 7,
+        "featuredOnHome": true,
+        "published": true
+      }
+    },
+    {
+      "id": "GS-P-0310",
+      "title": "3 bed townhouse",
+      "project": "CMC Townhomes",
+      "projectKey": "town",
+      "defaultPlanIndex": 0,
+      "category": "townhouse",
+      "typeLabel": "Townhouse",
+      "area": "CMC",
+      "priceEtbMillions": 27.5,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "sizeM2": 210,
+      "status": "available",
+      "readyToMove": false,
+      "completion": "Off-plan · Q2 2027",
+      "paymentPlanAvailable": true,
+      "amenities": [
+        "Parking",
+        "Garden",
+        "Security"
+      ],
+      "coverImage": "assets/img/gs-white-house.jpg",
+      "gallery": [
+        "assets/img/gs-white-house.jpg",
+        "assets/img/gs-living-bright.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg"
+      ],
+      "coverObjectPosition": "center",
+      "map": {
+        "xPercent": 77,
+        "yPercent": 42
+      },
+      "sortOrder": 10,
+      "description": "Three-level townhouse with a private garden and covered parking for two cars.",
+      "crm": {
+        "views": 640,
+        "saves": 38,
+        "compares": 24,
+        "enquiries": 6,
+        "featuredOnHome": false,
+        "published": true
+      }
+    },
+    {
+      "id": "GS-P-0311",
+      "title": "4 bed townhouse",
+      "project": "Ayat Townhomes",
+      "projectKey": "town",
+      "defaultPlanIndex": 0,
+      "category": "townhouse",
+      "typeLabel": "Townhouse",
+      "area": "Ayat",
+      "priceEtbMillions": 24.8,
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "sizeM2": 230,
+      "status": "available",
+      "readyToMove": true,
+      "completion": "Ready to move",
+      "paymentPlanAvailable": true,
+      "amenities": [
+        "Parking",
+        "Garden",
+        "Security",
+        "Backup power"
+      ],
+      "coverImage": "assets/img/gs-house-dusk.jpg",
+      "gallery": [
+        "assets/img/gs-house-dusk.jpg",
+        "assets/img/gs-living-blue.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg"
+      ],
+      "coverObjectPosition": "center",
+      "map": {
+        "xPercent": 90,
+        "yPercent": 25
+      },
+      "sortOrder": 11,
+      "description": "Family townhouse on a quiet Ayat street, with a garden terrace and four bedrooms.",
+      "crm": {
+        "views": 700,
+        "saves": 49,
+        "compares": 17,
+        "enquiries": 5,
+        "featuredOnHome": false,
+        "published": true
+      }
+    },
+    {
+      "id": "GS-P-0401",
+      "title": "3 bed apartment",
+      "project": "Ayat Family Residences",
+      "projectKey": "ayat",
+      "defaultPlanIndex": 1,
+      "category": "apartment",
+      "typeLabel": "Apartment",
+      "area": "Ayat",
+      "priceEtbMillions": 14.6,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sizeM2": 145,
+      "status": "sold",
+      "readyToMove": true,
+      "completion": "Ready to move",
+      "paymentPlanAvailable": false,
+      "amenities": [
+        "Parking",
+        "Lift",
+        "Security"
+      ],
+      "coverImage": "assets/img/gs-living-blue.jpg",
+      "gallery": [
+        "assets/img/gs-living-blue.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg",
+        "assets/img/gs-house-dusk.jpg"
+      ],
+      "coverObjectPosition": "center",
+      "map": {
+        "xPercent": 93,
+        "yPercent": 21
+      },
+      "sortOrder": 15,
+      "description": "Sold. Similar 3 bed homes are coming in the next Ayat phase — join the waitlist.",
+      "crm": {
+        "views": 410,
+        "saves": 12,
+        "compares": 6,
+        "enquiries": 2,
+        "featuredOnHome": false,
+        "published": false
+      }
+    },
+    {
+      "id": "GS-P-0402",
+      "title": "2 bed apartment",
+      "project": "Ayat Family Residences",
+      "projectKey": "ayat",
+      "defaultPlanIndex": 0,
+      "category": "apartment",
+      "typeLabel": "Apartment",
+      "area": "Ayat",
+      "priceEtbMillions": 10.8,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "sizeM2": 104,
+      "status": "available",
+      "readyToMove": true,
+      "completion": "Ready to move",
+      "paymentPlanAvailable": true,
+      "amenities": [
+        "Parking",
+        "Lift",
+        "Security"
+      ],
+      "coverImage": "assets/img/gs-band.jpg",
+      "gallery": [
+        "assets/img/gs-band.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg",
+        "assets/img/gs-living-blue.jpg"
+      ],
+      "coverObjectPosition": "center",
+      "map": {
+        "xPercent": 87,
+        "yPercent": 23
+      },
+      "sortOrder": 12,
+      "description": "Ready-to-move 2 bed with a fireplace lounge, close to schools and the Ayat ring road.",
+      "crm": {
+        "views": 930,
+        "saves": 58,
+        "compares": 26,
+        "enquiries": 9,
+        "featuredOnHome": false,
+        "published": true
+      }
+    },
+    {
+      "id": "GS-P-0501",
+      "title": "Office floor",
+      "project": "Kazanchis Business Tower",
+      "projectKey": "kaz",
+      "defaultPlanIndex": 0,
+      "category": "office",
+      "typeLabel": "Office",
+      "area": "Kazanchis",
+      "priceEtbMillions": 65,
+      "bedrooms": 0,
+      "bathrooms": 2,
+      "sizeM2": 410,
+      "status": "available",
+      "readyToMove": true,
+      "completion": "Ready to move",
+      "paymentPlanAvailable": false,
+      "amenities": [
+        "Parking",
+        "Lift",
+        "Backup power",
+        "Security"
+      ],
+      "coverImage": "assets/img/gs-glass.jpg",
+      "gallery": [
+        "assets/img/gs-glass.jpg",
+        "assets/img/gs-advisors.jpg",
+        "assets/img/gs-docs.jpg",
+        "assets/img/gs-facade.jpg",
+        "assets/img/gs-keys.jpg"
+      ],
+      "coverObjectPosition": "center",
+      "map": {
+        "xPercent": 47,
+        "yPercent": 39
+      },
+      "sortOrder": 13,
+      "description": "Full office floor with open workspace, meeting rooms and lift lobby — buy or lease.",
+      "crm": {
+        "views": 380,
+        "saves": 14,
+        "compares": 5,
+        "enquiries": 3,
+        "featuredOnHome": false,
+        "published": true
+      }
+    },
+    {
+      "id": "GS-P-0502",
+      "title": "Office suite",
+      "project": "Kazanchis Business Tower",
+      "projectKey": "kaz",
+      "defaultPlanIndex": 1,
+      "category": "office",
+      "typeLabel": "Office",
+      "area": "Kazanchis",
+      "priceEtbMillions": 18.5,
+      "bedrooms": 0,
+      "bathrooms": 1,
+      "sizeM2": 120,
+      "status": "available",
+      "readyToMove": true,
+      "completion": "Ready to move",
+      "paymentPlanAvailable": true,
+      "amenities": [
+        "Parking",
+        "Lift",
+        "Backup power",
+        "Security"
+      ],
+      "coverImage": "assets/img/gs-advisors.jpg",
+      "gallery": [
+        "assets/img/gs-advisors.jpg",
+        "assets/img/gs-glass.jpg",
+        "assets/img/gs-docs.jpg",
+        "assets/img/gs-facade.jpg",
+        "assets/img/gs-keys.jpg"
+      ],
+      "coverObjectPosition": "center",
+      "map": {
+        "xPercent": 51,
+        "yPercent": 43
+      },
+      "sortOrder": 14,
+      "description": "Fitted office suite for a team of 10–14, with a private office and meeting room.",
+      "crm": {
+        "views": 450,
+        "saves": 19,
+        "compares": 7,
+        "enquiries": 4,
+        "featuredOnHome": false,
+        "published": true
+      }
+    },
+    {
+      "id": "GS-P-0601",
+      "title": "Ground-floor shop",
+      "project": "Bole Sky Retail",
+      "projectKey": "retail",
+      "defaultPlanIndex": 0,
+      "category": "retail",
+      "typeLabel": "Retail",
+      "area": "Bole",
+      "priceEtbMillions": 22,
+      "bedrooms": 0,
+      "bathrooms": 1,
+      "sizeM2": 95,
+      "status": "available",
+      "readyToMove": true,
+      "completion": "Ready to move",
+      "paymentPlanAvailable": false,
+      "amenities": [
+        "Parking",
+        "Security",
+        "Backup power"
+      ],
+      "coverImage": "assets/img/gs-facade.jpg",
+      "gallery": [
+        "assets/img/gs-facade.jpg",
+        "assets/img/gs-glass.jpg",
+        "assets/img/gs-tower.jpg",
+        "assets/img/gs-keys.jpg",
+        "assets/img/gs-advisors.jpg"
+      ],
+      "coverObjectPosition": "center 70%",
+      "map": {
+        "xPercent": 67,
+        "yPercent": 57
+      },
+      "sortOrder": 16,
+      "description": "Street-facing shop at the base of Bole Sky, with storage and a service entrance.",
+      "crm": {
+        "views": 300,
+        "saves": 11,
+        "compares": 4,
+        "enquiries": 2,
+        "featuredOnHome": false,
+        "published": true
+      }
+    },
+    {
+      "id": "GS-P-0701",
+      "title": "5 bed villa",
+      "project": "Lebu Hillside Villas",
+      "projectKey": "villa",
+      "defaultPlanIndex": 0,
+      "category": "villa",
+      "typeLabel": "Villa",
+      "area": "Lebu",
+      "priceEtbMillions": 54,
+      "bedrooms": 5,
+      "bathrooms": 5,
+      "sizeM2": 380,
+      "status": "available",
+      "readyToMove": false,
+      "completion": "Off-plan · Q4 2027",
+      "paymentPlanAvailable": true,
+      "amenities": [
+        "Parking",
+        "Garden",
+        "Pool",
+        "Security",
+        "Terrace"
+      ],
+      "coverImage": "assets/img/gs-arrive.jpg",
+      "gallery": [
+        "assets/img/gs-arrive.jpg",
+        "assets/img/gs-hero.jpg",
+        "assets/img/gs-lounge.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg"
+      ],
+      "coverObjectPosition": "center",
+      "map": {
+        "xPercent": 23,
+        "yPercent": 84
+      },
+      "sortOrder": 0,
+      "description": "New hillside villas in Lebu with city views, private pools and landscaped gardens.",
+      "crm": {
+        "views": 990,
+        "saves": 83,
+        "compares": 30,
+        "enquiries": 8,
+        "featuredOnHome": false,
+        "published": true
+      }
+    },
+    {
+      "id": "GS-P-0801",
+      "title": "3 bed apartment",
+      "project": "Old Airport Residences",
+      "projectKey": "oldair",
+      "defaultPlanIndex": 1,
+      "category": "apartment",
+      "typeLabel": "Apartment",
+      "area": "Old Airport",
+      "priceEtbMillions": 19.6,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sizeM2": 150,
+      "status": "available",
+      "readyToMove": true,
+      "completion": "Ready to move",
+      "paymentPlanAvailable": true,
+      "amenities": [
+        "Parking",
+        "Lift",
+        "Backup power",
+        "Gym",
+        "Security"
+      ],
+      "coverImage": "assets/img/gs-gather.jpg",
+      "gallery": [
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-living-bright.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg",
+        "assets/img/gs-band.jpg"
+      ],
+      "coverObjectPosition": "center",
+      "map": {
+        "xPercent": 19,
+        "yPercent": 51
+      },
+      "sortOrder": 17,
+      "description": "Generous 3 bed in an established Old Airport neighbourhood, close to embassies and schools.",
+      "crm": {
+        "views": 820,
+        "saves": 57,
+        "compares": 29,
+        "enquiries": 7,
+        "featuredOnHome": false,
+        "published": true
+      }
+    }
+  ]
+}

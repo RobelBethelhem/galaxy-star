@@ -1,0 +1,27 @@
+# `pnpm perf`: the production proxy (deploy/Caddyfile, image deploy/caddy) in front of the local standalone server, so
+# Lighthouse measures what visitors get: HTTPS, HTTP/2 and zstd/brotli/gzip compression by Caddy (the app itself does
+# not compress, as in the Docker image). Local-only differences: a certificate from Caddy's internal CA (Lighthouse's
+# Chrome ignores certificate errors), no HTTP/3 (UDP is not published and Chrome runs with --disable-quic, so every run
+# uses the same protocol), no admin API, no access log. UPSTREAM is the host's server (scripts/lib/caddy.ts).
+{
+	admin off
+	auto_https disable_redirects
+	skip_install_trust
+	servers {
+		protocols h1 h2
+	}
+}
+
+https://localhost {
+	tls internal
+	encode zstd br gzip
+
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		-Server
+	}
+
+	reverse_proxy {$UPSTREAM} {
+		header_up X-Real-IP {client_ip}
+	}
+}

@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Galaxy Star — Insights &amp; newsroom</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../assets/css/gs-web.css">
+<script src="../assets/js/lenis-1.3.4.min.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Noto+Sans+Ethiopic:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div class="{{rootCls}}" style="font-family: Manrope, system-ui, sans-serif; color: var(--ink)">
+<div class="progress" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="hdr-in" style="max-width: none">
+    <a class="brand" href="{{N.home}}" aria-label="Galaxy Star Real Estate — home"><img class="b-dark" src="../assets/brand/gs-lockup-dark.min.png" alt="Galaxy Star Real Estate"><img class="b-light" src="../assets/brand/gs-lockup-light.min.png" alt="Galaxy Star Real Estate"></a>
+    <nav class="{{navCls}}" aria-label="Main" onMouseLeave="{{navOpen}}">
+      <div class="nav">
+        <div class="nv"><a class="nv-t" href="{{N.props}}" aria-haspopup="true">Properties<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a><div class="mega" role="group" aria-label="Properties menu"><div class="mega-in"><div><h6>Browse by type</h6><div class="ml"><a href="{{N.props}}#t-apartment" data-go="props|t-apartment" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3"></path></svg></span><span>Apartments<small>Studios to 4 bed duplexes</small></span></a><a href="{{N.props}}#t-villa" data-go="props|t-villa" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg></span><span>Villas<small>Private pools and gardens</small></span></a><a href="{{N.props}}#t-townhouse" data-go="props|t-townhouse" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 21V10l5-4 5 4v11M12 21V10l5-4 5 4v11M2 21h20M6 14h2M16 14h2"></path></svg></span><span>Townhouses<small>Gardens and parking for two</small></span></a><a href="{{N.props}}#t-penthouse" data-go="props|t-penthouse" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V9l8-5 8 5v12M4 21h16M9 21v-5h6v5"></path></svg></span><span>Penthouses<small>Top-floor terraces</small></span></a><a href="{{N.props}}#t-office" data-go="props|t-office" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V3h12v18M15 8h6v13M3 21h18M7 7h4M7 11h4M7 15h4"></path></svg></span><span>Offices &amp; retail<small>Buy or lease</small></span></a></div></div><div><h6>Popular areas</h6><div class="ml"><a href="{{N.props}}#a-Bole" data-go="props|a-Bole" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12zM12 7.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"></path></svg></span><span>Bole<small>Airport corridor</small></span></a><a href="{{N.props}}#a-CMC" data-go="props|a-CMC" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12zM12 7.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"></path></svg></span><span>CMC<small>Gated family compounds</small></span></a><a href="{{N.props}}#a-Ayat" data-go="props|a-Ayat" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12zM12 7.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"></path></svg></span><span>Ayat<small>Schools and ring road</small></span></a><a href="{{N.props}}#a-Sarbet" data-go="props|a-Sarbet" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12zM12 7.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"></path></svg></span><span>Sarbet<small>Entry prices from 5.9M</small></span></a><a href="{{N.home}}#walk" data-go="main|walk" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM10 8.5v7l6-3.5z"></path></svg></span><span>Virtual walk-through<small>Tour a home room by room</small></span></a></div></div><a class="mf" href="{{N.props}}#all" data-go="props|all" onClick="{{navGo}}"><img src="../assets/img/gs-villa-pool.jpg" alt="" loading="lazy" style="object-position: center"><span class="mk">18 listings · live availability</span><b>Find your home</b><span>Filters, map and side-by-side compare →</span></a></div></div></div>
+        <div class="nv"><a class="nv-t" href="{{N.projs}}" aria-haspopup="true">Projects<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a><div class="mega" role="group" aria-label="Projects menu"><div class="mega-in"><div><h6>By status</h6><div class="ml"><a href="{{N.projs}}#s-uc" data-go="projs|s-uc" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V9h7v12M11 13h9v8M2 21h20M6 9V4l9 3M15 7v6"></path></svg></span><span>Under construction<small>Follow progress month by month</small></span></a><a href="{{N.projs}}#s-rd" data-go="projs|s-rd" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 7a4 4 0 1 1-3.9 5H3v3h3v3h3v-3h2.1A4 4 0 0 1 15 7z"></path></svg></span><span>Ready to move<small>Move in this month</small></span></a><a href="{{N.projs}}#s-cs" data-go="projs|s-cs" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z"></path></svg></span><span>Coming soon<small>Early-bird launch list</small></span></a><a href="{{N.projs}}#s-so" data-go="projs|s-so" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span><span>Sold out<small>Delivered and fully sold</small></span></a></div></div><div><h6>Featured</h6><div class="ml"><a href="{{N.projs}}#p-sarbet" data-go="projs|p-sarbet" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3"></path></svg></span><span>Sarbet Heights<small>From ETB 5.9M · handover Q3 2027</small></span></a><a href="{{N.projs}}#p-plaza" data-go="projs|p-plaza" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V3h12v18M15 8h6v13M3 21h18M7 7h4M7 11h4M7 15h4"></path></svg></span><span>Galaxy Plaza Megenagna<small>Homes, offices and retail</small></span></a><a href="{{N.projs}}#p-lebu" data-go="projs|p-lebu" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg></span><span>Lebu Hillside Villas<small>Private pools · Q4 2027</small></span></a><a href="{{N.projs}}#record" data-go="projs|record" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"></path></svg></span><span>Delivery record<small>8 of 8 handed over on time</small></span></a></div></div><a class="mf" href="{{N.projs}}#p-summit" data-go="projs|p-summit" onClick="{{navGo}}"><img src="../assets/img/gs-hero.jpg" alt="" loading="lazy" style="object-position: center"><span class="mk">Launching Jan 2027</span><b>Summit Park Residences</b><span>Early-bird prices for the launch list →</span></a></div></div></div>
+        <a href="{{N.dia}}">Diaspora &amp; Investment</a>
+        <div class="nv"><a class="nv-t cur" href="{{N.ins}}" aria-current="page" aria-haspopup="true">Insights<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a><div class="mega" role="group" aria-label="Insights menu"><div class="mega-in"><div><h6>Read</h6><div class="ml"><a href="#c-market" data-go="ins|c-market" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></span><span>Market reports<small>Prices, demand and trends</small></span></a><a href="#c-guides" data-go="ins|c-guides" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21a2 2 0 0 1 2-2h13"></path></svg></span><span>Buyer guides<small>Title, payment plans, off-plan</small></span></a><a href="#c-diaspora" data-go="ins|c-diaspora" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"></path></svg></span><span>Diaspora<small>Buying from abroad</small></span></a><a href="#c-news" data-go="ins|c-news" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2zM17 9h3v10a2 2 0 0 1-2 2M8 9h5M8 13h5M8 17h3"></path></svg></span><span>Project news<small>Milestones and site updates</small></span></a></div></div><div><h6>Newsroom</h6><div class="ml"><a href="#c-press" data-go="ins|c-press" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11v2a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1zM17 8a5 5 0 0 1 0 8"></path></svg></span><span>Press releases<small>Official company announcements</small></span></a><a href="#press" data-go="ins|press" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v13H4zM9 7V4h6v3M4 12h16"></path></svg></span><span>Media kit<small>Logos, photos and fact sheet</small></span></a><a href="#subscribe" data-go="ins|subscribe" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 6 9-6"></path></svg></span><span>Monthly brief<small>Market news in your inbox</small></span></a></div></div><a class="mf" href="#r-a01" data-go="ins|r-a01" onClick="{{navGo}}"><img src="../assets/img/gs-tower.jpg" alt="" loading="lazy" style="object-position: center 30%"><span class="mk">Market report · 7 min read</span><b>Addis Ababa homes market: Q3 2026 review</b><span>Read the latest report →</span></a></div></div></div>
+        <div class="nv"><a class="nv-t" href="{{N.about}}" aria-haspopup="true">About<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a><div class="mega" role="group" aria-label="About menu"><div class="mega-in"><div><h6>Company</h6><div class="ml"><a href="{{N.about}}#top" data-go="about|top" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 11v6M12 7.5v.5"></path></svg></span><span>About Galaxy Star<small>Who we are and what we stand for</small></span></a><a href="{{N.about}}#story" data-go="about|story" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2"></path></svg></span><span>Our story<small>From 2017 to today</small></span></a><a href="{{N.about}}#team" data-go="about|team" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21v-1a6 6 0 0 1 12 0v1M16 3.5a4 4 0 0 1 0 7.5M18 21v-1a6 6 0 0 0-3-5.2"></path></svg></span><span>Leadership<small>The people accountable to you</small></span></a><a href="{{N.about}}#process" data-go="about|process" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6l4 4M3 21l9-9M12 4l6 6-3 3-6-6z"></path></svg></span><span>How we build<small>Seven steps from title to keys</small></span></a></div></div><div><h6>Work with us</h6><div class="ml"><a href="{{N.about}}#careers" data-go="about|careers" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18v12H3zM8 8V5h8v3M3 13h18"></path></svg></span><span>Careers<small>Open roles in Addis Ababa</small></span></a><a href="{{N.home}}#contact" data-go="main|contact" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg></span><span>Contact &amp; sales gallery<small>Visit, call or WhatsApp</small></span></a><a href="{{N.about}}#visit" data-go="about|visit" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"></path></svg></span><span>Book a meeting<small>With an advisor, in person or online</small></span></a></div></div><a class="mf" href="{{N.projs}}#record" data-go="projs|record" onClick="{{navGo}}"><img src="../assets/img/gs-keys.jpg" alt="" loading="lazy" style="object-position: center"><span class="mk">Track record</span><b>8 of 8 projects handed over on time</b><span>See the delivery record →</span></a></div></div></div>
+        <a href="{{N.home}}#contact" data-go="main|contact" onClick="{{navGo}}">Contact</a>
+      </div>
+    </nav>
+    <div class="hdr-actions">
+      <div class="lang" role="group" aria-label="Language"><button type="button" class="on">EN</button><button type="button">አማ</button></div>
+      <button type="button" class="icon-btn theme-btn" onClick="{{toggleTheme}}" aria-label="{{themeLabel}}">
+        <sc-if value="{{isDark}}" hint-placeholder-val="{{ true }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg></sc-if>
+        <sc-if value="{{isLight}}" hint-placeholder-val="{{ false }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"></path></svg></sc-if>
+      </button>
+      <a class="btn btn-gold btn-sm btn-book" href="#subscribe">Get the monthly brief</a>
+      <button type="button" class="icon-btn menu-btn" onClick="{{openMenu}}" aria-label="Open menu" aria-expanded="{{menuExpanded}}" aria-controls="mnav"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M10 17h10"></path></svg></button>
+    </div>
+  </div>
+</header>
+
+<section class="srch-hero" style="padding: 76px 0 40px">
+  <div class="bgimg" aria-hidden="true"><img src="../assets/img/gs-docs.jpg" alt="" style="object-position: center 40%"></div>
+  <div class="veil" aria-hidden="true"></div>
+  <div class="fade" aria-hidden="true"></div>
+  <div class="wrap wide" style="display: flex; flex-direction: column; gap: 22px">
+    <span class="kicker rise"><span class="dot"></span>Insights &amp; newsroom</span>
+    <h1 class="disp rise d1" style="margin: 0; font-size: clamp(34px, 4.4vw, 62px); font-weight: 400; line-height: 1.05; letter-spacing: -.03em; max-width: 900px">Market news, buyer guides and company releases.</h1>
+    <p class="lead rise d2" style="max-width: 640px">Straight answers to the questions buyers ask, quarterly market reviews and official announcements from Galaxy Star.</p>
+    <label class="qbox rise d3"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="color: var(--gold-ink); flex: none"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><span class="sr">Search articles</span><input type="search" placeholder="Search title deed, diaspora, payment plan…" value="{{q}}" onChange="{{setQ}}"><a class="btn btn-gold" href="#results">Search</a></label>
+    <div class="cat-tabs rise d4" role="tablist" aria-label="Category">
+      <sc-for list="{{cats}}" as="c" hint-placeholder-count="6"><button type="button" role="tab" aria-selected="{{c.sel}}" class="{{c.cls}}" onClick="{{c.pick}}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{c.icon}}"></path></svg>{{c.label}} <span class="n">{{c.n}}</span></button></sc-for>
+    </div>
+  </div>
+</section>
+
+<sc-if value="{{showFeat}}" hint-placeholder-val="{{ true }}">
+  <section class="sec" style="padding: 56px 0 8px" aria-labelledby="feat-h">
+    <div class="wrap wide">
+      <article class="pj-feat reveal">
+        <div class="fimg"><img src="{{feat.img}}" alt="{{feat.title}}" style="object-position: center 30%"><span class="cat-b">Featured · {{feat.catLabel}}</span></div>
+        <div class="fbody">
+          <span class="ameta"><span>{{feat.dateTxt}}</span><span>{{feat.read}} min read</span><span>{{feat.author}}</span></span>
+          <h2 id="feat-h" class="h2" style="font-size: clamp(26px, 2.8vw, 40px)">{{feat.title}}</h2>
+          <p class="t-body" style="margin: 0; font-size: 16px; line-height: 1.8">{{feat.excerpt}}</p>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap"><button type="button" class="btn btn-gold" onClick="{{feat.open}}">Read the report</button><a class="btn btn-ghost" href="#subscribe">Get it monthly</a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+</sc-if>
+
+<section id="results" class="sec" style="padding-top: 48px">
+  <div class="wrap wide" style="display: flex; flex-direction: column; gap: 22px">
+    <div style="display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between">
+      <div style="display: flex; flex-direction: column; gap: 6px">
+        <h2 class="disp" style="margin: 0; font-size: clamp(22px, 2.2vw, 30px); font-weight: 400" aria-live="polite">{{summary}}</h2>
+        <span class="mini">{{subSummary}}</span>
+      </div>
+      <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap">
+        <sc-if value="{{hasFilter}}" hint-placeholder-val="{{ false }}"><button type="button" class="fbtn" onClick="{{clearAll}}">Clear filters</button></sc-if>
+        <label><span class="sr">Sort</span><select class="fsel" value="{{sort}}" onChange="{{setSort}}"><option value="new">Latest first</option><option value="read">Most read</option></select></label>
+      </div>
+    </div>
+    <sc-if value="{{hasResults}}" hint-placeholder-val="{{ true }}">
+      <div class="res-grid">
+        <sc-for list="{{shownList}}" as="a" hint-placeholder-count="9">
+          <article class="card acard">
+            <div class="cimg"><button type="button" class="cimg-btn" onClick="{{a.open}}" aria-label="{{a.openLabel}}"><img src="{{a.img}}" alt="" loading="lazy" style="object-position: {{a.pos}}"></button><span class="cat-b">{{a.catLabel}}</span></div>
+            <div style="padding: 20px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+              <span class="ameta"><span>{{a.dateTxt}}</span><span>{{a.read}} min read</span></span>
+              <h3 class="h3" style="font-size: 19px; line-height: 1.35"><button type="button" onClick="{{a.open}}" style="background: none; border: 0; padding: 0; font: inherit; color: inherit; text-align: left; cursor: pointer">{{a.title}}</button></h3>
+              <p class="t-body" style="margin: 0; font-size: 14.5px; line-height: 1.7">{{a.excerpt}}</p>
+              <div class="rule" style="display: flex; justify-content: space-between; align-items: center; margin-top: auto"><span class="mini">{{a.author}}</span><button type="button" class="lnk" onClick="{{a.open}}" style="background: none; border: 0; cursor: pointer; font-size: 14px; min-height: 40px">{{a.cta}} →</button></div>
+            </div>
+          </article>
+        </sc-for>
+      </div>
+      <sc-if value="{{canMore}}" hint-placeholder-val="{{ false }}">
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 10px; padding-top: 8px"><span class="mini">Showing {{shownCount}} of {{resCount}}</span><button type="button" class="btn btn-ghost" onClick="{{loadMore}}">Load more</button></div>
+      </sc-if>
+    </sc-if>
+    <sc-if value="{{noResults}}" hint-placeholder-val="{{ false }}">
+      <div class="empty">
+        <span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4M8 11h6"></path></svg></span>
+        <h3 class="h3" style="font-size: 22px">Nothing on that yet.</h3>
+        <p class="t-body" style="margin: 0; max-width: 520px; line-height: 1.7">Ask an advisor directly, or subscribe and we will cover it in an upcoming brief.</p>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center"><a class="btn btn-gold" href="#subscribe">Subscribe</a><button type="button" class="btn btn-ghost" onClick="{{clearAll}}">Show all articles</button></div>
+      </div>
+    </sc-if>
+  </div>
+</section>
+
+<section id="press" class="sec alt" aria-labelledby="press-h">
+  <div class="wrap wide" style="display: flex; flex-wrap: wrap; gap: 36px; align-items: flex-start">
+    <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+      <div class="reveal" style="display: flex; flex-direction: column; gap: 14px"><span class="kicker"><span class="dot"></span>Press room</span><h2 id="press-h" class="h2">Official releases.</h2></div>
+      <div class="panel" style="padding: 8px clamp(16px, 2.4vw, 26px); gap: 0">
+        <sc-for list="{{press}}" as="p" hint-placeholder-count="3"><div class="prl"><span class="pd" aria-hidden="true"><b>{{p.day}}</b><span>{{p.mon}} {{p.yr}}</span></span><span style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><strong style="font-size: 16px; line-height: 1.4">{{p.title}}</strong><span class="t-body" style="font-size: 14px; line-height: 1.6">{{p.excerpt}}</span></span><span class="pa" style="display: flex; gap: 8px"><button type="button" class="btn btn-ghost btn-sm" onClick="{{p.open}}">Read</button></span></div></sc-for>
+      </div>
+    </div>
+    <aside style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+      <div class="glowb"><div class="inner" style="padding: 22px; display: flex; flex-direction: column; gap: 12px">
+        <strong class="disp" style="font-size: 18px; font-weight: 400">Media kit</strong>
+        <span class="t-body" style="font-size: 14px; line-height: 1.6">Logos, approved project photography, the company fact sheet and leadership bios.</span>
+        <sc-if value="{{mkOpen}}" hint-placeholder-val="{{ true }}">
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <label class="fld">Work email *<input type="email" class="{{mkCls}}" onChange="{{setMk}}" placeholder="you@publication.com"></label>
+            <sc-if value="{{mkErr}}" hint-placeholder-val="{{ false }}"><span class="err">Enter a work email.</span></sc-if>
+            <button type="button" class="btn btn-gold btn-sm" onClick="{{sendMk}}">Send me the media kit</button>
+          </div>
+        </sc-if>
+        <sc-if value="{{mkDone}}" hint-placeholder-val="{{ false }}"><div role="status" class="ctxbox" style="font-size: 14px">Media kit link sent. It is valid for 7 days.</div></sc-if>
+      </div></div>
+      <div class="panel" style="padding: 20px; gap: 8px"><strong style="font-size: 14px">Media contact</strong><span class="t-muted" style="font-size: 14px; line-height: 1.7">[Name] · Communications<br>[press@email-address]<br>+251 [00 000 0000]</span></div>
+    </aside>
+  </div>
+</section>
+
+<section id="subscribe" class="sec" aria-labelledby="sub-h">
+  <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 44px; align-items: center">
+    <div class="reveal" style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+      <span class="kicker"><span class="dot"></span>Monthly brief</span>
+      <h2 id="sub-h" class="h2">The Addis Ababa property market, once a month.</h2>
+      <p class="lead">Prices and demand by neighbourhood, new launches before they go public, and one practical buyer guide. No spam.</p>
+    </div>
+    <div class="glowb" style="flex: 1 1 520px; min-width: 0">
+      <div class="inner" style="padding: clamp(22px, 3vw, 32px)">
+        <sc-if value="{{nOpen}}" hint-placeholder-val="{{ true }}">
+          <div style="display: flex; flex-direction: column; gap: 16px">
+            <label class="fld">Email or WhatsApp *<input type="text" class="{{nCls}}" onChange="{{setN}}" placeholder="you@example.com or +251 9X XXX XXXX"></label>
+            <div class="fld" role="group" aria-label="Topics">Topics<div class="tick-row" style="margin-top: 4px"><sc-for list="{{nTopics}}" as="o" hint-placeholder-count="5"><button type="button" class="{{o.cls}}" onClick="{{o.pick}}" aria-pressed="{{o.sel}}">{{o.label}}</button></sc-for></div></div>
+            <div class="seg2" role="group" aria-label="How often"><sc-for list="{{nFreqs}}" as="m" hint-placeholder-count="2"><button type="button" class="{{m.cls}}" onClick="{{m.pick}}" style="flex: 1">{{m.label}}</button></sc-for></div>
+            <sc-if value="{{nErr}}" hint-placeholder-val="{{ false }}"><span class="err">Enter an email or WhatsApp number.</span></sc-if>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between"><span class="mini">Unsubscribe any time.</span><button type="button" class="btn btn-gold" onClick="{{sendN}}">Subscribe</button></div>
+          </div>
+        </sc-if>
+        <sc-if value="{{nDone}}" hint-placeholder-val="{{ false }}">
+          <div role="status" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; padding: 28px 8px">
+            <div class="okring"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></div>
+            <h3 class="h3">You are subscribed.</h3>
+            <p class="t-body" style="margin: 0; max-width: 420px; line-height: 1.7">{{nDoneText}}</p>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot" style="padding: 48px 0 32px">
+  <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center">
+    <a class="brand" href="{{N.home}}" aria-label="Galaxy Star Real Estate — home" style="line-height: 0"><img class="b-dark" src="../assets/brand/gs-lockup-dark.min.png" alt="Galaxy Star Real Estate" style="height: 44px"><img class="b-light" src="../assets/brand/gs-lockup-light.min.png" alt="Galaxy Star Real Estate" style="height: 44px"></a>
+    <span style="display: flex; flex-direction: column; gap: 4px"><span class="mini">© 2026 Galaxy Star Real Estate · Articles and releases are sample content</span><span class="credit">Sample photography: Unsplash &amp; Pexels contributors</span></span>
+  </div>
+</footer>
+
+<sc-if value="{{hasRd}}" hint-placeholder-val="{{ false }}">
+  <div class="pv" role="dialog" aria-modal="true" aria-label="{{rd.title}}" data-lenis-prevent="1">
+    <div class="pv-bar">
+      <div style="display: flex; align-items: center; gap: 12px; min-width: 0">
+        <button type="button" class="icon-btn" onClick="{{closeRd}}" aria-label="Back to insights"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></button>
+        <span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><span class="mini">Insights / {{rd.catLabel}} · {{rd.read}} min read</span><strong style="font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{rd.title}}</strong></span>
+      </div>
+      <div class="shr">
+        <button type="button" class="fbtn hide-m" onClick="{{copyLink}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"></path></svg>{{copyTxt}}</button>
+        <a class="icon-btn" href="{{rd.wa}}" target="_blank" rel="noopener" aria-label="Share on WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3 20.5l1.5-4.6A8.5 8.5 0 1 1 20.5 11.6z"></path></svg></a>
+        <a class="icon-btn hide-m" href="{{rd.li}}" target="_blank" rel="noopener" aria-label="Share on LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7M8 7v.5M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"></path></svg></a>
+        <button type="button" class="icon-btn" onClick="{{closeRd}}" aria-label="Close article"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+      </div>
+    </div>
+    <div class="rd-prog" aria-hidden="true"></div>
+    <section class="pv-hero" style="min-height: min(58svh, 560px)">
+      <div class="bgimg" aria-hidden="true"><img src="{{rd.img}}" alt="" style="object-position: {{rd.pos}}"></div>
+      <div class="veil" aria-hidden="true"></div>
+      <div class="fade" aria-hidden="true"></div>
+      <div class="wrap wide" style="width: 100%; display: flex; flex-direction: column; gap: 18px">
+        <span class="kicker"><span class="dot"></span>{{rd.catLabel}}</span>
+        <h1 class="disp rise" style="margin: 0; font-size: clamp(30px, 4.2vw, 58px); font-weight: 400; line-height: 1.08; letter-spacing: -.025em; max-width: 960px">{{rd.title}}</h1>
+        <span class="ameta rise d1" style="font-size: 13px"><span>{{rd.author}}</span><span>{{rd.dateTxt}}</span><span>{{rd.read}} min read</span></span>
+      </div>
+    </section>
+    <div class="rd-body">
+      <article class="prose">
+        <sc-for list="{{rd.blocks}}" as="b" hint-placeholder-count="10">
+          <sc-if value="{{b.isP}}" hint-placeholder-val="{{ true }}"><p class="{{b.cls}}">{{b.t}}</p></sc-if>
+          <sc-if value="{{b.isH}}" hint-placeholder-val="{{ false }}"><h2>{{b.t}}</h2></sc-if>
+          <sc-if value="{{b.isQ}}" hint-placeholder-val="{{ false }}"><blockquote>{{b.t}}</blockquote></sc-if>
+          <sc-if value="{{b.isUl}}" hint-placeholder-val="{{ false }}"><ul><sc-for list="{{b.items}}" as="i" hint-placeholder-count="3"><li>{{i.t}}</li></sc-for></ul></sc-if>
+          <sc-if value="{{b.isK}}" hint-placeholder-val="{{ false }}"><div class="kbox"><sc-for list="{{b.items}}" as="i" hint-placeholder-count="3"><div><b>{{i.v}}</b><span>{{i.l}}</span></div></sc-for></div></sc-if>
+          <sc-if value="{{b.isImg}}" hint-placeholder-val="{{ false }}"><figure><img src="{{b.img}}" alt="{{b.t}}" loading="lazy"><figcaption>{{b.t}}</figcaption></figure></sc-if>
+          <sc-if value="{{b.isCta}}" hint-placeholder-val="{{ false }}"><div class="inl-cta"><b>{{b.t}}</b><a class="btn btn-gold btn-sm" href="{{b.href}}" data-go="{{b.go}}" onClick="{{navGo}}">{{b.btn}}</a></div></sc-if>
+        </sc-for>
+        <div class="rule" style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; padding-top: 18px"><span class="mini">Published {{rd.dateTxt}} · {{rd.author}}</span><span style="display: flex; gap: 8px"><button type="button" class="fbtn" onClick="{{copyLink}}">{{copyTxt}}</button><a class="btn btn-wa btn-sm" href="{{rd.wa}}" target="_blank" rel="noopener">Share on WhatsApp</a></span></div>
+      </article>
+      <aside class="rd-side" aria-label="Next steps">
+        <div class="glowb"><div class="inner" style="padding: 22px; display: flex; flex-direction: column; gap: 12px">
+          <strong class="disp" style="font-size: 18px; font-weight: 400; line-height: 1.3">Have a question about this?</strong>
+          <span class="t-body" style="font-size: 14px; line-height: 1.6">An advisor can walk you through it on WhatsApp or at the sales gallery.</span>
+          <a class="btn btn-gold" href="{{N.contact}}">Talk to an advisor</a>
+          <a class="btn btn-ghost btn-sm" href="{{rd.sideHref}}">{{rd.sideTxt}}</a>
+        </div></div>
+        <div class="panel" style="padding: 20px; gap: 12px">
+          <strong style="font-size: 15px">Get the monthly brief</strong>
+          <sc-if value="{{nOpen}}" hint-placeholder-val="{{ true }}"><div style="display: flex; flex-direction: column; gap: 10px"><label class="fld"><span class="sr">Email or WhatsApp</span><input type="text" class="{{nCls}}" onChange="{{setN}}" placeholder="Email or WhatsApp"></label><button type="button" class="btn btn-ghost btn-sm" onClick="{{sendN}}">Subscribe</button><sc-if value="{{nErr}}" hint-placeholder-val="{{ false }}"><span class="err">Enter an email or WhatsApp number.</span></sc-if></div></sc-if>
+          <sc-if value="{{nDone}}" hint-placeholder-val="{{ false }}"><span role="status" class="t-ok" style="font-weight: 700; font-size: 14px">✓ Subscribed</span></sc-if>
+        </div>
+      </aside>
+    </div>
+    <section class="wrap wide" style="padding-bottom: 80px; display: flex; flex-direction: column; gap: 16px" aria-labelledby="rel-h">
+      <h2 id="rel-h" class="h3" style="font-size: 20px">Keep reading</h2>
+      <div class="sim"><sc-for list="{{rd.related}}" as="m" hint-placeholder-count="3"><button type="button" class="simc" onClick="{{m.open}}"><img src="{{m.img}}" alt=""><span class="cat-b">{{m.catLabel}}</span><b>{{m.title}}</b><span class="sub">{{m.dateTxt}} · {{m.read}} min read</span></button></sc-for></div>
+    </section>
+  </div>
+</sc-if>
+
+<div class="{{mnavCls}}" id="mnav">
+  <button type="button" class="scrim" tabindex="-1" aria-label="Close menu" onClick="{{closeMenu}}"></button>
+  <div class="panel" role="dialog" aria-modal="true" aria-label="Site menu">
+    <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+      <a class="brand" href="{{N.home}}" aria-label="Galaxy Star Real Estate — home" onClick="{{closeMenu}}"><img class="b-dark" src="../assets/brand/gs-lockup-dark.min.png" alt="Galaxy Star Real Estate"><img class="b-light" src="../assets/brand/gs-lockup-light.min.png" alt="Galaxy Star Real Estate"></a>
+      <button type="button" class="icon-btn" aria-label="Close menu" onClick="{{closeMenu}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+    </div>
+    <nav class="mlinks" aria-label="Menu"><sc-for list="{{mlinks}}" as="m" hint-placeholder-count="6"><a href="{{m.href}}" class="{{m.cls}}" onClick="{{closeMenu}}">{{m.label}}<span class="mn">{{m.n}}</span></a></sc-for></nav>
+    <div class="mquick" aria-label="Quick links"><sc-for list="{{mquick}}" as="q" hint-placeholder-count="6"><a href="{{q.href}}" data-go="{{q.go}}" onClick="{{navGo}}">{{q.label}}</a></sc-for></div>
+    <div class="mrow"><div class="lang" role="group" aria-label="Language"><button type="button" class="on">EN</button><button type="button">አማ</button></div><button type="button" class="btn btn-ghost btn-sm" onClick="{{toggleTheme}}">{{themeText}}</button></div>
+    <div style="display: flex; flex-direction: column; gap: 10px"><a class="btn btn-gold" href="#subscribe" onClick="{{closeMenu}}">Get the monthly brief</a><a class="btn btn-wa" href="{{N.contact}}" onClick="{{closeMenu}}">WhatsApp an advisor</a></div>
+    <span class="mini" style="line-height: 1.7">Sales gallery · [Street address], Addis Ababa<br>+251 [00 000 0000] · [Opening hours]</span>
+  </div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["dark","light"],"default":"dark","section":"Theme"},"motion":{"editor":"boolean","default":true,"section":"Motion"},"$preview":{"width":1440,"height":4300}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.PAGE = 'ins';
+    this.state = { theme: props.theme === 'light' ? 'light' : 'dark', io: false, menu: false, cat: 'all', q: '', sort: 'new', shown: 9, rd: '', copied: false, nVal: '', nTried: false, nDone: false, nTop: { market: true, guides: true }, nFreq: 0, mkVal: '', mkTried: false, mkDone: false };
+  }
+  navGo(e) {
+    const el = e && e.currentTarget;
+    const go = el && el.getAttribute ? el.getAttribute('data-go') || '' : '';
+    if (!go) return;
+    const i = go.indexOf('|');
+    const pg = i < 0 ? go : go.slice(0, i);
+    const h = i < 0 ? '' : go.slice(i + 1);
+    try { window.localStorage.setItem('gs-nav-intent', JSON.stringify({ pg, h, t: Date.now() })); } catch (err) { /* storage unavailable */ }
+    try { window.name = 'gs-nav:' + JSON.stringify({ pg, h, t: Date.now() }); } catch (err) { /* ignore */ }
+    if (this.state.menu) { this.setState({ menu: false }); if (this._lenis) this._lenis.start(); }
+    if (el.blur) el.blur();
+    if (el.closest && el.closest('.mega')) this.setState({ navShut: true });
+    if (pg !== this.PAGE) return;
+    if (e.preventDefault) e.preventDefault();
+    this.goHere(h, true);
+  }
+  goHere(h, scroll) {
+    if (!h || h === 'top' || h === 'all') {
+      if (h === 'all' && this.resetFilters) this.resetFilters();
+      if (scroll) setTimeout(() => (h === 'all' ? this.scrollToId('results') : this.scrollToTop()), 60);
+      return;
+    }
+    const r = this.applyFilter ? this.applyFilter(h) : false;
+    if (!scroll || r === 'open') return;
+    setTimeout(() => this.scrollToId(r ? 'results' : h), 60);
+  }
+  scrollToId(id) {
+    if (window.innerHeight >= 1300) return;
+    const el = document.getElementById(id);
+    if (!el) return;
+    if (this._lenis) this._lenis.scrollTo(el, { offset: -90 }); else el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  scrollToTop() {
+    if (window.innerHeight >= 1300) return;
+    if (this._lenis) this._lenis.scrollTo(0); else window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  navInit() {
+    const read = () => { let h = ''; try { h = decodeURIComponent((window.location.hash || '').slice(1)); } catch (err) { h = ''; } return h; };
+    this._onHash = () => this.goHere(read(), true);
+    this._onStore = (ev) => {
+      if (!ev || ev.key !== 'gs-nav-intent' || !ev.newValue) return;
+      try { const it = JSON.parse(ev.newValue); if (it && it.pg === this.PAGE) this.goHere(it.h, false); } catch (err) { /* ignore */ }
+    };
+    window.addEventListener('hashchange', this._onHash);
+    window.addEventListener('storage', this._onStore);
+    let h0 = read();
+    if (!h0) { try { const it = JSON.parse(window.localStorage.getItem('gs-nav-intent') || 'null'); if (it && it.pg === this.PAGE && Date.now() - it.t < 15000) h0 = it.h; } catch (err) { /* ignore */ } }
+    if (!h0) { try { const wn = window.name || ''; if (wn.indexOf('gs-nav:') === 0) { const it = JSON.parse(wn.slice(7)); if (it && it.pg === this.PAGE) { if (Date.now() - it.t < 15000) h0 = it.h; window.name = ''; } } } catch (err) { /* ignore */ } }
+    if (h0) this.goHere(h0, true);
+  }
+  navCleanup() {
+    if (this._onHash) window.removeEventListener('hashchange', this._onHash);
+    if (this._onStore) window.removeEventListener('storage', this._onStore);
+  }
+  resetFilters() { this.setState({ cat: 'all', q: '', shown: 9, rd: '' }); if (this._lenis) this._lenis.start(); }
+  applyFilter(h) {
+    const m = /^([cr])-(.+)$/.exec(h || '');
+    if (!m) return false;
+    if (m[1] === 'r') { this.setState({ rd: m[2], copied: false }); if (this._lenis) this._lenis.stop(); return 'open'; }
+    if (['market', 'guides', 'diaspora', 'news', 'press'].indexOf(m[2]) < 0) return false;
+    this.resetFilters();
+    this.setState({ cat: m[2] });
+    return 'filter';
+  }
+  componentDidMount() {
+    this.navInit();
+    const mm = (q) => !!(window.matchMedia && window.matchMedia(q).matches);
+    if (mm('(prefers-reduced-motion: reduce)') || this.props.motion === false) return;
+    if (window.innerHeight < 1300 && window.Lenis) {
+      try { this._lenis = new window.Lenis({ lerp: 0.09, smoothWheel: true, anchors: { offset: -84 }, autoRaf: true }); } catch (err) { this._lenis = null; }
+    }
+    if ('IntersectionObserver' in window) {
+      this._io = new IntersectionObserver((entries) => entries.forEach((en) => { if (en.isIntersecting) { en.target.style.setProperty('--in', '1'); this._io.unobserve(en.target); } }), { rootMargin: '0px 0px -10% 0px' });
+      this.setState({ io: true }, () => { document.querySelectorAll('.gs .reveal').forEach((el) => this._io.observe(el)); });
+    }
+  }
+  componentDidUpdate(prev) {
+    if (prev.theme !== this.props.theme && this.props.theme) this.setState({ theme: this.props.theme === 'light' ? 'light' : 'dark' });
+  }
+  componentWillUnmount() { this.navCleanup(); if (this._lenis) this._lenis.destroy(); if (this._io) this._io.disconnect(); }
+  renderVals() {
+    const s = this.state;
+    const light = s.theme === 'light';
+    const pg = (n) => (light ? n + 'Light' : n) + '.dc.html';
+    const N = { home: pg('Main'), props: pg('Properties'), projs: pg('Projects'), dia: pg('Diaspora'), ins: pg('Insights'), about: pg('About'), contact: pg('Main') + '#contact', walk: pg('Main') + '#walk' };
+    const NAVCUR = 'ins';
+    const I = {
+      tower: '../assets/img/gs-tower.jpg', hero: '../assets/img/gs-hero.jpg', enter: '../assets/img/gs-enter.jpg', keys: '../assets/img/gs-keys.jpg',
+      facade: '../assets/img/gs-facade.jpg', docs: '../assets/img/gs-docs.jpg', dusk: '../assets/img/gs-house-dusk.jpg', advisors: '../assets/img/gs-advisors.jpg',
+      glass: '../assets/img/gs-glass.jpg', bright: '../assets/img/gs-living-bright.jpg', arrive: '../assets/img/gs-arrive.jpg', lounge: '../assets/img/gs-lounge.jpg',
+      villa: '../assets/img/gs-villa-pool.jpg', white: '../assets/img/gs-white-house.jpg', gather: '../assets/img/gs-gather.jpg'
+    };
+    const CATS = { market: 'Market report', guides: 'Buyer guide', diaspora: 'Diaspora', news: 'Project news', press: 'Press release' };
+    const lenisStop = () => { if (this._lenis) this._lenis.stop(); };
+    const lenisStart = () => { if (this._lenis) this._lenis.start(); };
+    // blocks: ['p', t] ['lede', t] ['h', t] ['q', t] ['ul', [..]] ['k', [[v,l]..]] ['img', key, caption] ['cta', text, pageKey, hash, button]
+    const A = [
+      { id: 'a01', cat: 'market', date: '2026-10-28', read: 7, views: 3120, img: I.tower, pos: 'center 30%', title: 'Addis Ababa homes market: Q3 2026 review', excerpt: 'Where buyer demand moved this quarter, which home types sold fastest and what to watch before year-end.', body: [
+        ['lede', 'Demand for ready-to-move homes stayed strong through the third quarter, while off-plan buyers focused on projects with clear, construction-linked payment plans. Here is what we saw across our sales galleries and website.'],
+        ['k', [['[00]%', 'Change in website enquiries vs Q2'], ['[00] days', 'Average time from first enquiry to reservation'], ['[00]%', 'Share of enquiries from the diaspora']]],
+        ['h', 'Ready-to-move homes sold first'],
+        ['p', 'Buyers who need to move within a year continued to favour finished buildings in Bole and Old Airport, where they can inspect the actual unit, the title and the building services before paying. Larger 3 bed layouts were the most requested size.'],
+        ['h', 'Off-plan buyers want written schedules'],
+        ['p', 'For homes completing in 2027 and later, the question we heard most was not price but certainty: when is each installment due, and what happens if the schedule slips. Projects with milestone-linked plans and monthly progress reporting converted fastest.'],
+        ['cta', 'Comparing off-plan projects?', 'projs', '#s-uc', 'See projects under construction'],
+        ['h', 'What to watch before year-end'],
+        ['ul', ['Launch pricing for new projects, which usually rises after the first release', 'Exchange-rate movements, which affect diaspora buyers paying in USD', 'Handover dates on projects completing in the first half of 2027']],
+        ['p', 'Figures in this report come from Galaxy Star’s own enquiry records and are updated every quarter.']
+      ] },
+      { id: 'p01', cat: 'press', date: '2026-10-21', read: 3, views: 1880, img: I.hero, title: 'Galaxy Star opens the launch list for Summit Park Residences', excerpt: 'Registrations open for 160 homes around a two-acre private park in Summit, ahead of the January 2027 launch.', body: [
+        ['lede', 'ADDIS ABABA, 21 October 2026 — Galaxy Star Real Estate today opened registrations for Summit Park Residences, a 160-home development around a two-acre private park in Summit.'],
+        ['p', 'Launch-list members will receive floor plans and pricing before the public release in January 2027, first choice of floors and views, and early-bird pricing. Homes range from 1 to 3 bedrooms, and reservations require a 10% down payment.'],
+        ['q', '“Families told us they want green space they can walk to. Summit Park is built around it.” — [Spokesperson name], [Title], Galaxy Star'],
+        ['h', 'Key facts'],
+        ['ul', ['160 homes: 1, 2 and 3 bedrooms', 'Residents’ pool club, gym and children’s play areas', 'Expected handover: 2029', '10% down to reserve, installments linked to construction milestones']],
+        ['cta', 'Want first choice of floors?', 'projs', '#p-summit', 'Join the launch list']
+      ] },
+      { id: 'g01', cat: 'guides', date: '2026-10-14', read: 6, views: 2410, img: I.enter, title: 'Off-plan or ready to move? How to choose', excerpt: 'Both can be the right decision. The difference is how much you value certainty today against price and choice tomorrow.', body: [
+        ['lede', 'Both can be the right decision. The difference is how much you value certainty today against price and choice tomorrow.'],
+        ['h', 'When ready-to-move makes sense'],
+        ['ul', ['You need to move in within 12 months', 'You want to inspect the exact unit, view and finishes', 'You plan to rent it out straight away']],
+        ['h', 'When off-plan makes sense'],
+        ['ul', ['You want the widest choice of floors and layouts', 'You prefer to spread payments over construction', 'You are buying early in a growing neighbourhood']],
+        ['img', 'enter', 'A finished living room at a ready-to-move Galaxy Star home.'],
+        ['h', 'Questions to ask either way'],
+        ['p', 'Ask to see the title deed and building permit, the written payment schedule and the handover date in the sale contract. A good developer will also share monthly construction progress for off-plan homes.'],
+        ['cta', 'See both side by side', 'props', '', 'Compare homes']
+      ] },
+      { id: 'd01', cat: 'diaspora', date: '2026-10-07', read: 8, views: 2950, img: I.keys, title: 'Buying from abroad: the diaspora checklist, step by step', excerpt: 'The steps that keep the process safe when you cannot be in Addis Ababa in person.', body: [
+        ['lede', 'Many Ethiopians abroad buy a home in Addis Ababa without travelling until handover. These are the steps that keep the process safe when you cannot be there in person.'],
+        ['h', '1. Start with a video consultation'],
+        ['p', 'Book a call in your time zone to agree a budget, preferred areas and timeline. Your advisor then sends a shortlist with floor plans and payment plans.'],
+        ['h', '2. Verify before you pay'],
+        ['p', 'Ask for the title deed, the building permit and an encumbrance check. Galaxy Star shares these documents for every listed unit.'],
+        ['h', '3. Reserve and sign remotely'],
+        ['p', 'Reserve with a deposit, then sign the sale contract through a registered power of attorney.'],
+        ['cta', 'Buying from abroad?', 'dia', '', 'See the diaspora service'],
+        ['h', '4. Pay in a way that suits you'],
+        ['p', 'Installments can be paid in USD from abroad or in ETB locally, following a schedule written into your contract.'],
+        ['h', '5. Follow progress and take handover'],
+        ['p', 'You receive monthly site updates for off-plan homes, and a video walk-through at handover if you cannot attend.']
+      ] },
+      { id: 'n01', cat: 'news', date: '2026-10-02', read: 2, views: 740, img: I.facade, title: 'Sarbet Heights reaches floor 7', excerpt: 'The structure passes the halfway mark on schedule, with handover still on track for Q3 2027.', body: [
+        ['lede', 'Construction at Sarbet Heights passed the halfway mark of the structure this month, with the floor 7 slab poured on schedule.'],
+        ['k', [['48%', 'Overall progress'], ['7 of 12', 'Floors complete'], ['Q3 2027', 'Handover on track']]],
+        ['p', 'Block work is under way on floors 3 to 5 and the lift shafts are rising. Studio, 1 and 2 bed homes remain available with a 30% down payment.'],
+        ['cta', 'Follow every milestone', 'projs', '#p-sarbet', 'Open Sarbet Heights']
+      ] },
+      { id: 'g02', cat: 'guides', date: '2026-09-23', read: 6, views: 4210, img: I.docs, title: 'How to verify a title deed in Addis Ababa before you pay', excerpt: 'A title check takes days, not weeks, and it is the most important step before paying any deposit.', body: [
+        ['lede', 'A title check takes days, not weeks. It is the most important step before paying any deposit.'],
+        ['h', 'What to ask for'],
+        ['ul', ['A copy of the title deed (land holding certificate) in the developer’s name', 'The approved building permit and drawings', 'An encumbrance check confirming there is no mortgage or dispute on the plot']],
+        ['h', 'How to check it'],
+        ['p', 'Compare the plot number and owner on the title with the permit, then confirm with the land administration office. Your lawyer or Galaxy Star’s legal team can do this with you.'],
+        ['q', 'If a seller cannot show the title and permit for the plot you are buying, walk away.'],
+        ['cta', 'Every Galaxy Star listing is title-checked', 'props', '', 'Browse verified homes']
+      ] },
+      { id: 'm02', cat: 'market', date: '2026-09-16', read: 5, views: 3380, img: I.dusk, title: 'Bole, CMC or Ayat? Where your budget goes further', excerpt: 'Three popular neighbourhoods, three different trade-offs between price, space and commute.', body: [
+        ['lede', 'Three popular neighbourhoods, three different trade-offs between price, space and commute.'],
+        ['k', [['From 16.2M', '2 bed apartment in Bole'], ['From 27.5M', '3 bed townhouse in CMC'], ['From 10.8M', '2 bed apartment in Ayat']]],
+        ['h', 'Bole: convenience and rental demand'],
+        ['p', 'Closest to the airport and the business corridor, with the strongest rental demand. Expect less space for the same budget.'],
+        ['h', 'CMC: space and gated compounds'],
+        ['p', 'Villas and townhouses with gardens and parking for two cars, popular with families who want room to grow.'],
+        ['h', 'Ayat: value near schools'],
+        ['p', 'More bedrooms for the budget, close to international schools and the ring road.'],
+        ['cta', 'See what your budget buys', 'props', '', 'Browse homes by area']
+      ] },
+      { id: 'd02', cat: 'diaspora', date: '2026-09-02', read: 5, views: 1990, img: I.advisors, title: 'Paying in USD: how diaspora installment plans work', excerpt: 'How the schedule, currency and receipts work when you pay from abroad.', body: [
+        ['lede', 'Most of our diaspora buyers pay in installments from abroad. This is how the schedule, currency and receipts work.'],
+        ['ul', ['Your schedule is set in ETB in the contract, with the USD amount confirmed before each payment', 'Payments go to the project’s company account, never to an individual', 'Every payment receives an official receipt within two working days']],
+        ['h', 'What happens when the exchange rate moves'],
+        ['p', 'Because the contract is in ETB, the USD amount for each installment is confirmed in writing before you pay. Your advisor sends the figure and the bank details together.'],
+        ['cta', 'See a sample schedule in USD', 'projs', '#p-sarbet', 'Open a payment plan']
+      ] },
+      { id: 'p02', cat: 'press', date: '2026-07-22', read: 3, views: 920, img: I.glass, title: 'Galaxy Plaza Megenagna completes basement and piling works', excerpt: 'The 20-storey mixed-use development moves to the retail podium frame, with handover on schedule for Q2 2028.', body: [
+        ['lede', 'ADDIS ABABA, 22 July 2026 — Galaxy Star Real Estate has completed piling and both basement parking levels at Galaxy Plaza Megenagna, its 20-storey mixed-use development.'],
+        ['p', 'The tower crane is now lifting the frame of the three-level retail podium. Handover remains scheduled for Q2 2028.'],
+        ['ul', ['20 storeys: retail podium, eight office floors and residences above', '420 parking spaces across two basement levels', 'Homes, office suites and shops available with 20% down']],
+        ['cta', 'Homes, offices and shops', 'projs', '#p-plaza', 'Explore Galaxy Plaza']
+      ] },
+      { id: 'n03', cat: 'news', date: '2026-06-10', read: 4, views: 1720, img: I.lounge, title: 'Inside the Bole Sky penthouse collection', excerpt: 'Four top-floor homes with wraparound terraces and private plunge pools. One remains.', body: [
+        ['lede', 'Four top-floor homes with wraparound terraces and private plunge pools sit above Bole Sky Residences. One remains for sale.'],
+        ['img', 'lounge', 'Penthouse living room with city views.'],
+        ['p', 'Each penthouse has five bedrooms, a grand living room opening onto the terrace and a separate dining room. Floor-to-ceiling glazing faces the city on three sides.'],
+        ['cta', 'See the last penthouse', 'props', '#t-penthouse', 'View penthouses']
+      ] },
+      { id: 'g03', cat: 'guides', date: '2026-07-08', read: 5, views: 2240, img: I.bright, title: 'Understanding construction-linked payment plans', excerpt: 'How paying as the building rises works, and what to check in the schedule.', body: [
+        ['lede', 'A construction-linked plan means you pay as the building rises, rather than in fixed monthly amounts.'],
+        ['k', [['30%', 'On signing'], ['50%', 'During construction, in installments'], ['20%', 'On handover, with keys and title']]],
+        ['h', 'What to check in the schedule'],
+        ['ul', ['Which milestone triggers each installment', 'How progress is verified and reported to you', 'What happens to your payments if a milestone is late']],
+        ['cta', 'Try it on a real project', 'projs', '#s-uc', 'See payment plans']
+      ] },
+      { id: 'n02', cat: 'news', date: '2026-03-18', read: 2, views: 610, img: I.arrive, title: 'Lebu Hillside Villas receives building permit', excerpt: 'Construction starts on 18 villas with private pools, with handover planned for Q4 2027.', body: [
+        ['lede', 'Lebu Hillside Villas has received its building permit, and site works begin this month on the first six villas.'],
+        ['p', 'Each of the 18 villas has five en-suite bedrooms, a private pool and a landscaped garden with city views.'],
+        ['cta', 'Choose your villa early', 'projs', '#p-lebu', 'Explore Lebu Hillside Villas']
+      ] },
+      { id: 'p03', cat: 'press', date: '2025-03-12', read: 3, views: 1340, img: I.villa, title: 'CMC Garden Villas handed over four weeks early', excerpt: 'Twenty-four villa owners received keys and title documents ahead of the contract date.', body: [
+        ['lede', 'ADDIS ABABA, 12 March 2025 — Galaxy Star Real Estate has handed over CMC Garden Villas four weeks ahead of the date in its sale contracts.'],
+        ['p', 'All 24 owners received their keys, title documents and a closed snag list at handover.'],
+        ['cta', 'Two villas remain', 'projs', '#p-cmcvilla', 'Explore CMC Garden Villas']
+      ] }
+    ];
+    const pageFor = (k) => N[k] || N.home;
+    const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    const dParts = (d) => { const [y, m, dd] = d.split('-').map(Number); return { y, m: MON[m - 1], d: dd }; };
+    const dateTxt = (d) => { const p = dParts(d); return p.d + ' ' + p.m + ' ' + p.y; };
+    const qq = s.q.trim().toLowerCase();
+    const match = (a, ignoreCat) => (ignoreCat || s.cat === 'all' || a.cat === s.cat) && (!qq || (a.title + ' ' + a.excerpt + ' ' + CATS[a.cat]).toLowerCase().indexOf(qq) >= 0);
+    const sorted = A.slice().sort(s.sort === 'read' ? (a, b) => b.views - a.views : (a, b) => (a.date < b.date ? 1 : -1));
+    const featA = A[0];
+    const showFeat = s.cat === 'all' && !qq;
+    const res = sorted.filter((a) => match(a, false) && !(showFeat && a.id === featA.id));
+    const openRd = (a) => { this.setState({ rd: a.id, copied: false }); lenisStop(); const el = document.querySelector('.gs .pv'); if (el) el.scrollTo({ top: 0 }); };
+    const author = (a) => (a.cat === 'press' ? 'Galaxy Star Communications' : a.cat === 'news' ? 'Galaxy Star Projects team' : 'Galaxy Star Research');
+    const deco = (a) => ({ id: a.id, title: a.title, excerpt: a.excerpt, img: a.img, pos: a.pos || 'center', read: a.read, catLabel: CATS[a.cat], dateTxt: dateTxt(a.date), author: author(a), cta: a.cat === 'press' ? 'Read release' : 'Read article', openLabel: 'Read: ' + a.title, open: () => openRd(a) });
+    const r0 = A.find((a) => a.id === s.rd);
+    let rd = { title: '', blocks: [], related: [] };
+    if (r0) {
+      const boiler = r0.cat === 'press' ? [['h', 'About Galaxy Star'], ['p', 'Galaxy Star Real Estate develops residential and commercial projects across Addis Ababa. Since 2017 it has delivered eight projects and handed over 532 homes, every one on or before the contract date.'], ['p', 'Media contact: [Name], Communications · [press@email-address] · +251 [00 000 0000]']] : [];
+      const url = 'https://galaxystar.example/insights#r-' + r0.id;
+      rd = Object.assign(deco(r0), {
+        blocks: r0.body.concat(boiler).map((b) => ({
+          isP: b[0] === 'p' || b[0] === 'lede', isH: b[0] === 'h', isQ: b[0] === 'q', isUl: b[0] === 'ul', isK: b[0] === 'k', isImg: b[0] === 'img', isCta: b[0] === 'cta',
+          cls: b[0] === 'lede' ? 'lede' : '',
+          t: b[0] === 'img' ? b[2] : b[0] === 'ul' || b[0] === 'k' ? '' : b[1],
+          items: b[0] === 'ul' ? b[1].map((t) => ({ t })) : b[0] === 'k' ? b[1].map(([v, l]) => ({ v, l })) : [],
+          img: b[0] === 'img' ? I[b[1]] : '',
+          href: b[0] === 'cta' ? pageFor(b[2]) + b[3] : '', go: b[0] === 'cta' ? b[2] + '|' + b[3].slice(1) : '', btn: b[0] === 'cta' ? b[4] : ''
+        })),
+        wa: 'https://wa.me/?text=' + encodeURIComponent(r0.title + ' — ' + url),
+        li: 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url),
+        sideHref: r0.cat === 'diaspora' ? N.dia : r0.cat === 'press' || r0.cat === 'news' ? N.projs : N.props,
+        sideTxt: r0.cat === 'diaspora' ? 'Diaspora & Investment' : r0.cat === 'press' || r0.cat === 'news' ? 'See all projects' : 'Browse properties',
+        related: A.filter((x) => x.id !== r0.id).sort((a, b) => ((a.cat === r0.cat ? 0 : 1) - (b.cat === r0.cat ? 0 : 1)) || (a.date < b.date ? 1 : -1)).slice(0, 3).map(deco)
+      });
+    }
+    const CT = [['all', 'All', 'M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z'], ['market', 'Market reports', 'M4 20V10M10 20V4M16 20v-7M22 20H2'], ['guides', 'Buyer guides', 'M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21a2 2 0 0 1 2-2h13'], ['diaspora', 'Diaspora', 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z'], ['news', 'Project news', 'M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2zM17 9h3v10a2 2 0 0 1-2 2M8 9h5M8 13h5M8 17h3'], ['press', 'Press releases', 'M3 11v2a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1zM17 8a5 5 0 0 1 0 8']];
+    const okContact = (v) => v.replace(/\D/g, '').length >= 7 || /\S+@\S+\.\S+/.test(v);
+    const okEmail = (v) => /\S+@\S+\.\S+/.test(v);
+    const TOP = [['market', 'Market reports'], ['guides', 'Buyer guides'], ['diaspora', 'Diaspora'], ['news', 'Project news'], ['press', 'Press releases']];
+    const catLabel = (CT.find((c) => c[0] === s.cat) || CT[0])[1];
+    return {
+      rootCls: 'gs ' + s.theme + (this.props.motion === false ? ' still' : '') + (s.io ? ' io' : ''),
+      isLight: light, isDark: !light,
+      themeLabel: light ? 'Switch to dark theme' : 'Switch to light theme', themeText: light ? 'Switch to dark' : 'Switch to light',
+      toggleTheme: () => this.setState({ theme: light ? 'dark' : 'light' }),
+      mnavCls: 'mnav' + (s.menu ? ' open' : ''), menuExpanded: s.menu ? 'true' : 'false',
+      openMenu: () => { this.setState({ menu: true }); lenisStop(); },
+      closeMenu: () => { this.setState({ menu: false }); lenisStart(); },
+      mlinks: [[N.props, 'Properties', 'props'], [N.projs, 'Projects', 'projs'], [N.dia, 'Diaspora & Investment', 'dia'], [N.ins, 'Insights', 'ins'], [N.about, 'About us', 'about'], [N.contact, 'Contact', 'contact']].map(([href, label, k], i) => ({ href, label, cls: k === NAVCUR ? 'cur' : '', n: '0' + (i + 1) })),
+      mquick: [['props', 't-villa', 'Villas'], ['props', 't-apartment', 'Apartments'], ['projs', 's-uc', 'Under construction'], ['projs', 's-cs', 'Coming soon'], ['main', 'walk', 'Virtual walk-through'], ['ins', 'c-press', 'Press releases']].map(([k, h, label]) => ({ href: (k === this.PAGE ? '' : { props: N.props, projs: N.projs, ins: N.ins, main: N.home }[k]) + '#' + h, label, go: k + '|' + h })),
+      N, navGo: (e) => this.navGo(e), navCls: 'nav-main' + (this.state.navShut ? ' shut' : ''), navOpen: () => { if (this.state.navShut) this.setState({ navShut: false }); },
+      q: s.q, setQ: (e) => this.setState({ q: e.target.value, shown: 9 }),
+      cats: CT.map(([k, label, icon]) => ({ label, icon, n: A.filter((a) => (k === 'all' || a.cat === k) && match(a, true)).length, sel: s.cat === k ? 'true' : 'false', cls: 'cat' + (s.cat === k ? ' on' : ''), pick: () => this.setState({ cat: k, shown: 9 }) })),
+      showFeat, feat: deco(featA),
+      sort: s.sort, setSort: (e) => this.setState({ sort: e.target.value }),
+      hasFilter: s.cat !== 'all' || !!qq, clearAll: () => this.setState({ cat: 'all', q: '', shown: 9 }),
+      summary: (s.cat === 'all' ? (showFeat ? 'Latest' : 'All articles') : catLabel) + (qq ? ' · “' + s.q.trim() + '”' : ''),
+      subSummary: res.length + (res.length === 1 ? ' piece' : ' pieces') + (s.sort === 'read' ? ' · most read first' : ' · newest first'),
+      hasResults: res.length > 0, noResults: res.length === 0, resCount: res.length,
+      shownList: res.slice(0, s.shown).map(deco), shownCount: Math.min(s.shown, res.length), canMore: res.length > s.shown, loadMore: () => this.setState({ shown: s.shown + 6 }),
+      press: A.filter((a) => a.cat === 'press').sort((a, b) => (a.date < b.date ? 1 : -1)).map((a) => { const p = dParts(a.date); return Object.assign(deco(a), { day: p.d, mon: p.m, yr: p.y }); }),
+      mkOpen: !s.mkDone, mkDone: s.mkDone, setMk: (e) => this.setState({ mkVal: e.target.value }), mkCls: s.mkTried && !okEmail(s.mkVal) ? 'bad' : '', mkErr: s.mkTried && !okEmail(s.mkVal),
+      sendMk: () => { if (okEmail(s.mkVal)) this.setState({ mkDone: true }); else this.setState({ mkTried: true }); },
+      nOpen: !s.nDone, nDone: s.nDone, setN: (e) => this.setState({ nVal: e.target.value }), nCls: s.nTried && !okContact(s.nVal) ? 'bad' : '', nErr: s.nTried && !okContact(s.nVal),
+      nTopics: TOP.map(([k, label]) => ({ label, sel: s.nTop[k] ? 'true' : 'false', cls: 'tchip' + (s.nTop[k] ? ' on' : ''), pick: () => this.setState({ nTop: Object.assign({}, s.nTop, { [k]: !s.nTop[k] }) }) })),
+      nFreqs: ['Monthly brief', 'Every new article'].map((label, i) => ({ label, cls: s.nFreq === i ? 'on' : '', pick: () => this.setState({ nFreq: i }) })),
+      nDoneText: (s.nFreq ? 'You will get every new article' : 'Your first monthly brief arrives at the start of next month') + (TOP.filter(([k]) => s.nTop[k]).length ? ', covering ' + TOP.filter(([k]) => s.nTop[k]).map(([, l]) => l.toLowerCase()).join(', ') : '') + '.',
+      sendN: () => { if (okContact(s.nVal)) this.setState({ nDone: true }); else this.setState({ nTried: true }); },
+      hasRd: !!r0, rd,
+      closeRd: () => { this.setState({ rd: '' }); lenisStart(); },
+      copyTxt: s.copied ? '✓ Link copied' : 'Copy link',
+      copyLink: () => { const url = (window.location.href || '').split('#')[0] + '#r-' + s.rd; try { if (navigator.clipboard) navigator.clipboard.writeText(url); } catch (err) { /* clipboard unavailable */ } this.setState({ copied: true }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

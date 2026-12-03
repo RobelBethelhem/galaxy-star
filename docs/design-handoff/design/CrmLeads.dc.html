@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Galaxy Star CRM — Leads inbox</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../assets/css/crm-tokens.css">
+<link rel="stylesheet" href="../assets/css/crm-ui.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+a{color:var(--k-F3D48C);text-decoration:none}a:hover{color:var(--k-FFE7B0)}
+.lrow{display:grid;grid-template-columns:36px minmax(0,1.5fr) minmax(0,1.6fr) auto auto;gap:12px;align-items:center}
+@media (max-width:1180px){.lrow{grid-template-columns:36px minmax(0,1fr) auto}.lrow .hm{display:none}}
+.kvl{display:grid;grid-template-columns:120px minmax(0,1fr);gap:8px 14px;font-size:13px}
+.kvl dt{color:var(--k-8690B0);font-weight:700}
+.kvl dd{margin:0;color:var(--k-EDF0F7);min-width:0;overflow-wrap:anywhere}
+.rule2{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--k-1C2850);font-size:13px}
+.rule2:last-child{border-bottom:0}
+</style>
+</helmet>
+<div class="{{rootCls}}">
+  <aside class="side" aria-label="CRM navigation">
+    <a href="{{CP.CrmDashboard}}" aria-label="Galaxy Star CRM — dashboard" style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 4px 8px 12px; position: relative"><img class="lg lg-d" src="../assets/brand/gs-lockup-dark.min.png" alt="Galaxy Star Real Estate"><img class="lg lg-l" src="../assets/brand/gs-lockup-light.min.png" alt="Galaxy Star Real Estate"><span style="font-size: 10px; font-weight: 800; letter-spacing: .3em; color: var(--k-8690B0)">CRM · CMS</span></a>
+    <sc-for list="{{nav}}" as="g" hint-placeholder-count="6">
+      <nav class="ng" aria-label="{{g.title}}">
+        <span class="ngt">{{g.title}}</span>
+        <sc-for list="{{g.items}}" as="it" hint-placeholder-count="2">
+          <a class="{{it.cls}}" href="{{it.href}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{it.icon}}"></path></svg><span>{{it.label}}</span><sc-if value="{{it.hasBadge}}" hint-placeholder-val="{{ false }}"><span class="{{it.badgeCls}}">{{it.badge}}</span></sc-if></a>
+        </sc-for>
+      </nav>
+    </sc-for>
+    <div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px; position: relative">
+      <a href="{{CP.Main}}" style="display: flex; gap: 10px; align-items: center; padding: 12px; border-radius: 12px; background: rgb(var(--r-75-227-154) / .06); border: 1px solid rgb(var(--r-75-227-154) / .25); color: var(--k-C9D0E6); font-size: 12px"><span class="live">Live</span><span>Website in sync · view site ↗</span></a>
+      <div style="display: flex; gap: 10px; align-items: center; padding: 10px 8px">
+        <span class="av" style="width: 36px; height: 36px; font-size: 12px">ST</span>
+        <span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><strong style="font-size: 13px">Selam Tesfaye</strong><span class="sub">Sales Manager</span></span>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><span class="sr">Search</span><input type="search" placeholder="Search leads, listings, projects, articles…"><span class="kbd">/</span></label>
+      <button type="button" class="ib" onClick="{{toggleTheme}}" aria-label="{{themeLabel}}"><sc-if value="{{isDarkT}}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg></sc-if><sc-if value="{{isLightT}}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"></path></svg></sc-if></button>
+      <button type="button" class="ib" aria-label="Notifications, 4 unread"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0"></path></svg><span class="dotn"></span></button>
+      <a class="btn btn-gold" href="{{CP.CrmLeads}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>New lead</a>
+    </header>
+
+    <main class="content">
+      <div class="pgh">
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <span class="live">Live · website forms</span>
+          <h1>Leads inbox</h1>
+          <span class="sub" style="font-size: 13px">Every enquiry from the website lands here with what the visitor was looking at. First response target: 15 minutes.</span>
+        </div>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap">
+          <button type="button" class="{{rulesBtnCls}}" onClick="{{toggleRules}}" aria-expanded="{{rulesOpenStr}}">Routing rules</button>
+          <button type="button" class="btn btn-ghost" onClick="{{exportCsv}}">Export CSV</button>
+          <a class="btn btn-gold" href="{{CP.CrmPipeline}}">Open pipeline</a>
+        </div>
+      </div>
+
+      <div class="kv2">
+        <div><b>{{k.newToday}}</b><span>New today from the website</span></div>
+        <div><b>{{k.unassigned}}</b><span>Waiting for an owner</span></div>
+        <div><b>7 min</b><span>Median first response</span></div>
+        <div><b>{{k.risk}}</b><span>SLA at risk or breached</span></div>
+        <div><b>3.1%</b><span>Visitor-to-lead conversion</span></div>
+      </div>
+
+      <sc-if value="{{rulesOpen}}" hint-placeholder-val="{{ false }}">
+        <section class="card" aria-labelledby="rules-h">
+          <div class="ch"><h2 id="rules-h" class="ct">Routing rules</h2><span class="sub">Applied the moment a form is submitted</span></div>
+          <div><sc-for list="{{rules}}" as="r" hint-placeholder-count="5"><div class="rule2"><button type="button" class="{{r.cls}}" onClick="{{r.toggle}}" aria-pressed="{{r.on}}" aria-label="{{r.aria}}"></button><span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><strong>{{r.t}}</strong><span class="sub">{{r.d}}</span></span></div></sc-for></div>
+        </section>
+      </sc-if>
+
+      <div class="tabs2" role="tablist" aria-label="Lead source"><sc-for list="{{tabs}}" as="t" hint-placeholder-count="10"><button type="button" role="tab" aria-selected="{{t.sel}}" class="{{t.cls}}" onClick="{{t.pick}}">{{t.label}}<span class="n">{{t.n}}</span></button></sc-for></div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+        <label class="search" style="flex: 1 1 260px; max-width: 420px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><span class="sr">Filter leads</span><input type="search" placeholder="Name, ID, listing or project" value="{{q}}" onChange="{{setQ}}"></label>
+        <div class="seg" role="group" aria-label="Status"><sc-for list="{{statusOpts}}" as="o" hint-placeholder-count="3"><button type="button" class="{{o.cls}}" onClick="{{o.pick}}">{{o.label}}</button></sc-for></div>
+        <label class="sub" style="display: flex; gap: 8px; align-items: center; font-weight: 700">Owner<select class="sel" value="{{ownerF}}" onChange="{{setOwnerF}}"><option value="">Anyone</option><option value="none">Unassigned</option><option>Selam T.</option><option>Yonas K.</option><option>Hana G.</option><option>Dawit M.</option><option>Diaspora desk</option><option>Marketing nurture</option></select></label>
+      </div>
+
+      <div class="split">
+        <section class="l card" style="padding: 8px" aria-label="Leads">
+          <sc-for list="{{list}}" as="l" hint-placeholder-count="8">
+            <button type="button" class="{{l.rowCls}}" onClick="{{l.pick}}" aria-pressed="{{l.selStr}}">
+              <span class="lrow" style="width: 100%">
+                <span class="{{l.avCls}}" style="width: 36px; height: 36px; font-size: 12px">{{l.ini}}</span>
+                <span style="display: flex; flex-direction: column; gap: 3px; min-width: 0"><strong style="font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{l.name}}</strong><span class="sub">{{l.id}} · {{l.ago}}</span></span>
+                <span class="hm" style="display: flex; flex-direction: column; gap: 4px; min-width: 0"><span class="{{l.srcCls}}" style="align-self: flex-start">{{l.srcLabel}}</span><span class="sub" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{l.interest}}</span></span>
+                <span class="{{l.slaCls}}">{{l.slaTxt}}</span>
+                <span class="hm" style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px"><span class="{{l.pCls}}">{{l.statusTxt}}</span><span class="sub">{{l.owner}}</span></span>
+              </span>
+            </button>
+          </sc-for>
+          <sc-if value="{{noList}}" hint-placeholder-val="{{ false }}"><div class="empty2">No leads match these filters.</div></sc-if>
+        </section>
+
+        <aside class="r" aria-label="Lead details">
+          <section class="card">
+            <div style="display: flex; gap: 14px; align-items: center">
+              <span class="{{d.avCls}}" style="width: 52px; height: 52px; font-size: 16px">{{d.ini}}</span>
+              <span style="display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1"><strong style="font-size: 18px">{{d.name}}</strong><span class="sub">{{d.id}} · {{d.where}} · {{d.lang}}</span><span style="display: flex; gap: 6px; flex-wrap: wrap"><span class="{{d.pCls}}">{{d.statusTxt}}</span><span class="{{d.slaCls}}">{{d.slaTxt}}</span></span></span>
+              <span class="ring" style="--v: {{d.score}}" title="Lead score"><b>{{d.score}}</b></span>
+            </div>
+            <div style="display: flex; gap: 8px; flex-wrap: wrap">
+              <a class="btn btn-wa" href="#wa">WhatsApp</a>
+              <a class="btn btn-ghost" href="#call">Call {{d.phone}}</a>
+              <button type="button" class="btn btn-ghost" onClick="{{logContact}}">Log first contact</button>
+              <button type="button" class="btn btn-gold" onClick="{{toPipeline}}">Qualify → pipeline</button>
+            </div>
+            <div style="display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap">
+              <label class="f" style="flex: 1 1 180px">Owner<select value="{{d.ownerVal}}" onChange="{{setOwner}}"><option value="">Unassigned</option><option>Selam T.</option><option>Yonas K.</option><option>Hana G.</option><option>Dawit M.</option><option>Diaspora desk</option><option>Marketing nurture</option></select></label>
+              <span class="sub" style="padding-bottom: 12px">Suggested: <strong class="t-gold" style="color: var(--k-F3D48C)">{{d.suggest}}</strong></span>
+            </div>
+            <sc-if value="{{d.hasDup}}" hint-placeholder-val="{{ false }}"><div class="note2" style="display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap"><span>{{d.dupTxt}}</span><button type="button" class="btn btn-ghost" onClick="{{merge}}">Merge records</button></div></sc-if>
+          </section>
+
+          <section class="card" aria-labelledby="cap-h">
+            <div class="ch"><h2 id="cap-h" class="ct">Captured on the website</h2><span class="cp g">{{d.form}}</span></div>
+            <dl class="kvl" style="margin: 0"><sc-for list="{{d.facts}}" as="f" hint-placeholder-count="6"><dt>{{f.k}}</dt><dd>{{f.v}}</dd></sc-for></dl>
+          </section>
+
+          <section class="card" aria-labelledby="jr-h">
+            <div class="ch"><h2 id="jr-h" class="ct">Website journey</h2><span class="sub">{{d.visits}}</span></div>
+            <ol class="tl2"><sc-for list="{{d.journey}}" as="j" hint-placeholder-count="5"><li><span class="d"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="{{j.icon}}"></path></svg></span><span class="t"><strong>{{j.t}}</strong><span>{{j.w}}</span></span></li></sc-for></ol>
+          </section>
+
+          <section class="card" aria-labelledby="nt-h">
+            <div class="ch"><h2 id="nt-h" class="ct">Notes &amp; next step</h2></div>
+            <sc-for list="{{d.notes}}" as="n" hint-placeholder-count="1"><div class="blk"><span class="bt">{{n.who}}</span><span class="bx">{{n.t}}</span></div></sc-for>
+            <label class="f">Add a note<textarea value="{{noteVal}}" onChange="{{setNote}}" placeholder="What did you learn? Budget, timing, who decides…"></textarea></label>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-end">
+              <label class="f" style="flex: 1 1 200px">Next step<select value="{{nextVal}}" onChange="{{setNext}}"><option>Call back today 16:00</option><option>WhatsApp tomorrow 10:00</option><option>Book a site visit</option><option>Send payment plan</option><option>Video call (diaspora)</option></select></label>
+              <button type="button" class="btn btn-gold" onClick="{{saveNote}}">Save</button>
+            </div>
+          </section>
+        </aside>
+      </div>
+      <sc-if value="{{hasToast}}" hint-placeholder-val="{{ false }}"><div class="toast" role="status">{{toast}}</div></sc-if>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["dark","light"],"default":"dark","section":"Theme"},"motion":{"editor":"boolean","default":true,"section":"Motion"},"$preview":{"width":1440,"height":1900}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { theme: null, tab: 'all', q: '', st: 'open', ownerF: '', sel: 'GS-000131', rulesOpen: false, rules: { dia: true, proj: true, nurt: true, sla: true, ack: true }, over: {}, notes: {}, noteVal: '', nextVal: 'Call back today 16:00', toast: '' };
+  }
+  get CPX() {
+    const l = (this.state && this.state.theme ? this.state.theme : (this.props.theme === 'light' ? 'light' : 'dark')) === 'light';
+    const o = {};
+    ['CrmDashboard', 'CrmLeads', 'CrmPipeline', 'CrmLead', 'CrmSchedule', 'CrmInventory', 'CrmListings', 'CrmProjects', 'CrmLeadGen', 'CrmWebsite', 'CrmContent', 'CrmCompany', 'CrmReports', 'Main', 'Properties', 'Projects', 'Property', 'Diaspora', 'Insights', 'About'].forEach((n) => { o[n] = (l ? n + 'Light' : n) + '.dc.html'; });
+    return o;
+  }
+  componentWillUnmount() { clearTimeout(this._tt); }
+  renderVals() {
+    const s = this.state;
+    const THEME = this.state.theme || (this.props.theme === 'light' ? 'light' : 'dark');
+    const CP = this.CPX;
+    const active = 'inbox';
+    const I = {
+      dash: 'M4 13h6V4H4zM14 20h6v-9h-6zM14 4v4h6V4zM4 20h6v-3H4z',
+      leads: 'M16 20v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M22 20v-1a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8',
+      user: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6',
+      cal: 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4',
+      bld: 'M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3',
+      form: 'M5 4h14v16H5zM9 9h6M9 13h6M9 17h3',
+      mega: 'M3 11v2a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1zM17 8a5 5 0 0 1 0 8',
+      globe: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z',
+      chart: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
+      shield: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z'
+    };
+    const N = (key, label, href, icon, badge, badgeCls) => ({ label, href, icon, cls: 'ni' + (key === active ? ' on' : ''), hasBadge: !!badge, badge: badge || '', badgeCls: badgeCls || 'badge' });
+    const nav = [
+      { title: 'Overview', items: [N('dash', 'Dashboard', CP.CrmDashboard, I.dash)] },
+      { title: 'Sales', items: [N('inbox', 'Leads inbox', CP.CrmLeads, 'M4 13h4l2 3h4l2-3h4M4 13l2-8h12l2 8v6H4z', '18', 'badge'), N('pipe', 'Pipeline', CP.CrmPipeline, I.leads, '12', 'badge g'), N('lead', 'Customers', CP.CrmLead, I.user), N('sched', 'Follow-ups & visits', CP.CrmSchedule, I.cal, '7')] },
+      { title: 'Inventory', items: [N('inv', 'Units & reservations', CP.CrmInventory, I.bld), N('listings', 'Website listings', CP.CrmListings, 'M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z'), N('projects', 'Projects', CP.CrmProjects, 'M4 21V9h7v12M11 13h9v8M2 21h20M6 9V4l9 3M15 7v6')] },
+      { title: 'Marketing', items: [N('gen', 'Lead capture & forms', CP.CrmLeadGen, I.form), N('camp', 'Campaigns & UTM', CP.CrmLeadGen, I.mega)] },
+      { title: 'Website CMS', items: [N('web', 'Home & pages', CP.CrmWebsite, I.globe), N('content', 'Insights & newsroom', CP.CrmContent, 'M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2zM17 9h3v10a2 2 0 0 1-2 2M8 9h5M8 13h5M8 17h3'), N('company', 'Menu, about & careers', CP.CrmCompany, 'M3 8h18v12H3zM8 8V5h8v3M3 13h18')] },
+      { title: 'Admin', items: [N('rep', 'Reports', CP.CrmReports, I.chart), N('roles', 'Users, roles & audit', CP.CrmReports, I.shield)] }
+    ];
+    const SRC = { prop: ['Property enquiry', 'cp g'], proj: ['Project interest', 'cp bl'], visit: ['Site visit', 'cp ok'], bro: ['Brochure & plans', 'cp'], launch: ['Launch list & waitlist', 'cp am'], search: ['Saved search & brief', 'cp'], news: ['Newsletter & media', 'cp'], meet: ['Meeting request', 'cp bl'], dia: ['Diaspora consult', 'cp g'] };
+    const L = [
+      { id: 'GS-000131', name: 'Abebe Tadesse', src: 'prop', form: 'Request info', page: 'Properties › quick view', interest: '3 bed apartment · Bole Sky Residences', ref: 'GS-P-0142 · plan 3 bed · ETB 21.4M', filters: 'Apartments · Bole · 3+ beds · up to ETB 25M', compare: 'GS-P-0142, GS-P-0801, GS-P-0310', utm: 'instagram / paid_social / bole-sky-oct', ago: '4 min ago', sla: 11, status: 'new', owner: '', score: 82, where: 'Addis Ababa', lang: 'Amharic', phone: '+251 91 *** 4471', suggest: 'Hana G. · Bole Sky team', visits: '3 visits · 14 pages', journey: [['Landed from an Instagram ad', 'Home · 2 days ago', 'in'], ['Filtered Properties: Apartments, Bole, 3+ beds, up to 25M', 'Properties · today 10:02', 'f'], ['Compared 3 homes side by side', 'Properties · 10:09', 'c'], ['Saved GS-P-0142 and opened the 3 bed floor plan', 'Quick view · 10:11', 's'], ['Submitted “Request info”', 'Quick view · 10:12', 'ok']] },
+      { id: 'GS-000132', name: 'Liya Haile', src: 'launch', form: 'Join the launch list', page: 'Projects › Summit Park Residences', interest: 'Summit Park · 2 bed · launch list', ref: 'Project summit · unit 2 bed', filters: 'Areas: Summit, CMC · Apartment', compare: '—', utm: 'google / cpc / summit-launch', ago: '9 min ago', sla: null, status: 'nurture', owner: 'Marketing nurture', score: 64, where: 'Toronto, Canada (GMT-5)', lang: 'English', phone: '+1 416 *** 2210', suggest: 'Marketing nurture · launch sequence', visits: '2 visits · 9 pages', journey: [['Searched “new apartments Addis Ababa”', 'Google · yesterday', 'in'], ['Opened the Summit Park launch spotlight', 'Projects · 18:40', 'f'], ['Read “Buying from abroad: the diaspora checklist”', 'Insights · 18:46', 's'], ['Joined the launch list (2 bed)', 'Projects · 18:52', 'ok']] },
+      { id: 'GS-000133', name: 'Daniel Mekonnen', src: 'visit', form: 'Request a site visit', page: 'Projects › Sarbet Heights', interest: 'Sarbet Heights · 1 bed · Tue 3 Nov', ref: 'Project sarbet · unit 1 bed · ETB 8.4M', filters: 'Status: Under construction', compare: 'Sarbet Heights, Galaxy Plaza', utm: 'facebook / paid_social / sarbet-1bed', ago: '14 min ago', sla: 1, status: 'new', owner: 'Yonas K.', score: 77, where: 'Addis Ababa', lang: 'Amharic', phone: '+251 92 *** 8830', suggest: 'Yonas K. · Sarbet team', visits: '1 visit · 7 pages', journey: [['Clicked a Facebook ad', 'Projects · today 09:55', 'in'], ['Compared Sarbet Heights and Galaxy Plaza', 'Projects · 10:01', 'c'], ['Opened the payment plan (30 / 50 / 20)', 'Project page · 10:04', 's'], ['Requested a site visit on Tue 3 Nov', 'Project page · 10:06', 'ok']] },
+      { id: 'GS-000134', name: 'Sara Bekele', src: 'meet', form: 'Book a meeting', page: 'About › Visit us', interest: 'Video call · buying from abroad · Tue 3 Nov', ref: 'Topic: Buying from abroad', filters: '—', compare: '—', utm: 'direct / none', ago: '22 min ago', sla: -7, status: 'new', owner: '', score: 71, where: 'Washington DC, USA (GMT-5)', lang: 'English', phone: '+1 202 *** 9917', suggest: 'Diaspora desk', visits: '4 visits · 21 pages', journey: [['Read the diaspora checklist', 'Insights · last week', 'in'], ['Browsed Diaspora & Investment', 'Diaspora · Monday', 'f'], ['Viewed the leadership and track record', 'About · today', 's'], ['Booked a video call', 'About · 09:48', 'ok']] },
+      { id: 'GS-000129', name: 'Michael Girma', src: 'proj', form: 'Register interest', page: 'Projects › Galaxy Plaza Megenagna', interest: 'Galaxy Plaza · office suite', ref: 'Project plaza · unit Office suite · ETB 17.9M', filters: 'Type: Mixed-use', compare: '—', utm: 'linkedin / organic', ago: '38 min ago', sla: null, status: 'contacted', owner: 'Hana G.', score: 69, where: 'Addis Ababa', lang: 'English', phone: '+251 91 *** 0552', suggest: 'Hana G. · commercial', visits: '2 visits · 6 pages', journey: [['Opened a LinkedIn post', 'Insights · today', 'in'], ['Read the Galaxy Plaza press release', 'Insights · 09:20', 's'], ['Registered interest in an office suite', 'Project page · 09:26', 'ok']] },
+      { id: 'GS-000130', name: 'Hirut Alemayehu', src: 'search', form: 'Tell us your brief', page: 'Properties › Personal search', interest: '3 bed in Bole or CMC, ready by mid-2027, under 25M', ref: 'Brief · parking for two cars', filters: 'Townhouses · CMC · 3+ beds', compare: '—', utm: 'google / organic', ago: '1 h ago', sla: null, status: 'contacted', owner: 'Selam T.', score: 74, where: 'Addis Ababa', lang: 'Amharic', phone: '+251 93 *** 1108', suggest: 'Selam T.', visits: '5 visits · 30 pages', journey: [['Searched Properties for townhouses', 'Properties · this week', 'f'], ['Found 0 results for CMC + 4 beds under 20M', 'Properties · 08:41', 'c'], ['Sent “Tell us your brief”', 'Properties · 08:44', 'ok']] },
+      { id: 'GS-000128', name: 'Tewodros Assefa', src: 'bro', form: 'Brochure download', page: 'Projects › Lebu Hillside Villas', interest: 'Lebu Hillside Villas · brochure', ref: 'Project lebu · 5 bed villa · ETB 54.0M', filters: '—', compare: '—', utm: 'instagram / organic', ago: '2 h ago', sla: null, status: 'contacted', owner: 'Dawit M.', score: 58, where: 'Addis Ababa', lang: 'Amharic', phone: '+251 91 *** 7720', suggest: 'Dawit M. · villas', visits: '1 visit · 5 pages', dup: 'Same phone as GS-000098 Tewodros A. (2025 enquiry, Ayat Townhomes).', journey: [['Opened Lebu Hillside Villas', 'Projects · 07:50', 'f'], ['Downloaded the brochure', 'Project page · 07:58', 'ok']] },
+      { id: 'GS-000126', name: 'Meron Alemu', src: 'bro', form: 'Send me this payment plan', page: 'Projects › Sarbet Heights', interest: 'Sarbet Heights · 2 bed · plan in USD', ref: 'Project sarbet · 2 bed · ETB 12.9M · USD view', filters: '—', compare: '—', utm: 'whatsapp / referral', ago: '5 h ago', sla: null, status: 'qualified', owner: 'Selam T.', score: 88, where: 'Dubai, UAE (GMT+4)', lang: 'Amharic', phone: '+971 50 *** 3381', suggest: 'Diaspora desk', visits: '6 visits · 44 pages', journey: [['Opened a link shared on WhatsApp', 'Projects · last week', 'in'], ['Switched the payment plan to USD', 'Project page · 06:10', 's'], ['Requested the payment plan', 'Project page · 06:12', 'ok']] },
+      { id: 'GS-000127', name: 'Meklit Worku', src: 'search', form: 'Save search', page: 'Properties › Save search', interest: 'Alert: Villas · CMC · up to ETB 60M · weekly', ref: 'Saved search · 2 matches today', filters: 'Villas · CMC · up to ETB 60M', compare: '—', utm: 'google / organic', ago: '3 h ago', sla: null, status: 'nurture', owner: 'Marketing nurture', score: 45, where: 'Addis Ababa', lang: 'English', phone: '—', suggest: 'Marketing nurture', visits: '2 visits · 11 pages', journey: [['Filtered villas in CMC', 'Properties · 07:02', 'f'], ['Saved the search with weekly alerts', 'Properties · 07:05', 'ok']] },
+      { id: 'GS-000124', name: 'Hiwot Tadesse', src: 'launch', form: 'Join the waitlist', page: 'Properties › Bole Sky 4 bed duplex', interest: 'Waitlist · 4 bed duplex (reserved)', ref: 'GS-P-0150 · reserved', filters: 'Apartments · Bole · 4+ beds', compare: '—', utm: 'direct / none', ago: 'Yesterday', sla: null, status: 'contacted', owner: 'Hana G.', score: 61, where: 'Addis Ababa', lang: 'Amharic', phone: '+251 91 *** 6604', suggest: 'Hana G. · Bole Sky team', visits: '3 visits · 12 pages', journey: [['Opened the 4 bed duplex', 'Properties · yesterday', 'f'], ['Joined the waitlist', 'Quick view · yesterday', 'ok']] },
+      { id: 'GS-000125', name: 'Samuel Kebede', src: 'news', form: 'Monthly brief', page: 'Insights › Subscribe', interest: 'Newsletter · market reports, buyer guides', ref: 'Topics: market, guides · monthly', filters: '—', compare: '—', utm: 'google / organic', ago: 'Yesterday', sla: null, status: 'nurture', owner: 'Marketing nurture', score: 30, where: 'Addis Ababa', lang: 'English', phone: '—', suggest: 'Marketing nurture', visits: '1 visit · 3 pages', journey: [['Read “Bole, CMC or Ayat?”', 'Insights · yesterday', 'f'], ['Subscribed to the monthly brief', 'Insights · yesterday', 'ok']] },
+      { id: 'GS-000122', name: 'Yared Wolde', src: 'dia', form: 'Book a consultation', page: 'Diaspora & Investment', interest: 'Video consultation · London · ETB 15–25M', ref: 'Time zone GMT · Sat 7 Nov 11:00', filters: '—', compare: '—', utm: 'youtube / paid_video / diaspora-uk', ago: '2 days ago', sla: null, status: 'qualified', owner: 'Diaspora desk', score: 79, where: 'London, UK (GMT)', lang: 'Amharic', phone: '+44 77 *** 5120', suggest: 'Diaspora desk', visits: '4 visits · 26 pages', journey: [['Watched a YouTube ad', 'Diaspora · Thursday', 'in'], ['Used the consultation booker', 'Diaspora · Thursday', 'ok']] }
+    ];
+    const JI = { in: 'M5 12h14M13 6l6 6-6 6', f: 'M4 6h16M7 12h10M10 18h4', c: 'M9 4v16M15 4v16', s: 'M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z', ok: 'M5 12l5 5L20 7' };
+    const STS = { new: ['New', 'p p-new'], contacted: ['Contacted', 'p p-con'], qualified: ['Qualified', 'p p-qual'], nurture: ['Nurture', 'p p-lost'] };
+    const cur = (l) => Object.assign({}, l, s.over[l.id] || {});
+    const all = L.map(cur);
+    const qq = s.q.trim().toLowerCase();
+    const inTab = (l) => s.tab === 'all' || l.src === s.tab;
+    const open = (l) => l.status === 'new' || l.status === 'contacted';
+    const okF = (l) => (s.st === 'all' || (s.st === 'open' ? open(l) : l.status === 'nurture'))
+      && (!s.ownerF || (s.ownerF === 'none' ? !l.owner : l.owner === s.ownerF))
+      && (!qq || (l.name + ' ' + l.id + ' ' + l.interest + ' ' + l.ref).toLowerCase().indexOf(qq) >= 0);
+    const list = all.filter((l) => inTab(l) && okF(l));
+    const slaOf = (l) => (l.status !== 'new' || l.sla === null ? ['sla ok', l.status === 'nurture' ? 'Auto nurture' : 'Responded'] : l.sla < 0 ? ['sla bad', 'Breached ' + -l.sla + ' min'] : l.sla <= 3 ? ['sla warn', l.sla + ' min left'] : ['sla ok', l.sla + ' min left']);
+    const ini = (n) => n.split(' ').map((x) => x[0]).slice(0, 2).join('');
+    const avc = (i) => 'av' + (i % 5 ? ' a' + (i % 5 + 1) : '');
+    const sel = all.find((l) => l.id === s.sel) || all[0];
+    const selIdx = all.indexOf(sel);
+    const toast = (t) => { this.setState({ toast: t }); clearTimeout(this._tt); this._tt = setTimeout(() => this.setState({ toast: '' }), 2600); };
+    const setOver = (id, patch) => this.setState({ over: Object.assign({}, s.over, { [id]: Object.assign({}, s.over[id] || {}, patch) }) });
+    const TABS = [['all', 'All']].concat(Object.keys(SRC).map((k) => [k, SRC[k][0]]));
+    const RULES = [['dia', 'Diaspora leads go to the diaspora desk', 'Phone country code outside Ethiopia, or the Diaspora page'], ['proj', 'Project leads round-robin within each project team', 'Bole Sky, Sarbet, Plaza, villas and townhouses teams'], ['nurt', 'Newsletter, saved searches and launch lists go to nurture', 'Automated emails and WhatsApp; no call unless they reply'], ['sla', 'First response within 15 minutes', 'Escalates to the sales manager after 30 minutes'], ['ack', 'Instant WhatsApp acknowledgement', 'Sends the reference number and the advisor’s name']];
+    const sl = slaOf(sel);
+    const d = {
+      name: sel.name, id: sel.id, ini: ini(sel.name), avCls: avc(selIdx), where: sel.where, lang: sel.lang, phone: sel.phone, score: sel.score,
+      statusTxt: STS[sel.status][0], pCls: STS[sel.status][1], slaCls: sl[0], slaTxt: sl[1], ownerVal: sel.owner, suggest: sel.suggest,
+      form: sel.form, visits: sel.visits, hasDup: !!sel.dup && !sel.merged, dupTxt: 'Possible duplicate: ' + (sel.dup || ''),
+      facts: [['Source', SRC[sel.src][0]], ['Form', sel.form], ['Page', sel.page], ['Interested in', sel.interest], ['Reference', sel.ref], ['Filters used', sel.filters], ['Compared', sel.compare], ['Campaign', sel.utm], ['Consent', 'WhatsApp and phone · given on the form']].map(([k, v]) => ({ k, v })),
+      journey: sel.journey.map(([t, w, ic]) => ({ t, w, icon: JI[ic] })),
+      notes: (s.notes[sel.id] || []).map((n) => ({ who: n[0], t: n[1] }))
+    };
+    const unassigned = all.filter((l) => !l.owner).length;
+    const risk = all.filter((l) => l.status === 'new' && l.sla !== null && l.sla <= 3).length;
+
+    return {
+      rootCls: 'crm' + (THEME === 'light' ? ' light' : '') + (this.props.motion === false ? ' still' : ''), CP, isLightT: THEME === 'light', isDarkT: THEME !== 'light', themeLabel: THEME === 'light' ? 'Switch to dark theme' : 'Switch to light theme', toggleTheme: () => this.setState({ theme: THEME === 'light' ? 'dark' : 'light' }),
+      nav,
+      k: { newToday: 18, unassigned, risk },
+      rulesOpen: s.rulesOpen, rulesOpenStr: s.rulesOpen ? 'true' : 'false', rulesBtnCls: 'btn btn-ghost' + (s.rulesOpen ? ' on' : ''), toggleRules: () => this.setState({ rulesOpen: !s.rulesOpen }),
+      rules: RULES.map(([k, t, dd]) => ({ t, d: dd, on: s.rules[k] ? 'true' : 'false', aria: (s.rules[k] ? 'Turn off: ' : 'Turn on: ') + t, cls: 'sw2' + (s.rules[k] ? ' on' : ''), toggle: () => this.setState({ rules: Object.assign({}, s.rules, { [k]: !s.rules[k] }) }) })),
+      exportCsv: () => toast('Exported ' + list.length + ' leads to CSV'),
+      tabs: TABS.map(([k, label]) => ({ label, n: all.filter((l) => (k === 'all' || l.src === k) && okF(l)).length, sel: s.tab === k ? 'true' : 'false', cls: s.tab === k ? 'on' : '', pick: () => this.setState({ tab: k }) })),
+      q: s.q, setQ: (e) => this.setState({ q: e.target.value }),
+      statusOpts: [['open', 'Open'], ['nurture', 'Nurture'], ['all', 'All']].map(([k, label]) => ({ label, cls: s.st === k ? 'on' : '', pick: () => this.setState({ st: k }) })),
+      ownerF: s.ownerF, setOwnerF: (e) => this.setState({ ownerF: e.target.value }),
+      list: list.map((l) => { const x = slaOf(l); const i = all.indexOf(l); return { id: l.id, name: l.name, ini: ini(l.name), avCls: avc(i), ago: l.ago, srcLabel: SRC[l.src][0], srcCls: SRC[l.src][1], interest: l.interest, slaCls: x[0], slaTxt: x[1], statusTxt: STS[l.status][0], pCls: STS[l.status][1], owner: l.owner || 'Unassigned', rowCls: 'row' + (l.id === sel.id ? ' on' : ''), selStr: l.id === sel.id ? 'true' : 'false', pick: () => this.setState({ sel: l.id, noteVal: '' }) }; }),
+      noList: list.length === 0,
+      d,
+      setOwner: (e) => { setOver(sel.id, { owner: e.target.value }); toast(e.target.value ? sel.id + ' assigned to ' + e.target.value + ' · WhatsApp intro sent' : sel.id + ' unassigned'); },
+      logContact: () => { setOver(sel.id, { status: sel.status === 'new' ? 'contacted' : sel.status }); toast('First contact logged · SLA met'); },
+      toPipeline: () => { setOver(sel.id, { status: 'qualified', owner: sel.owner || sel.suggest.split(' · ')[0] }); toast(sel.id + ' moved to the pipeline as Qualified'); },
+      merge: () => { setOver(sel.id, { merged: true }); toast('Merged with the earlier record · history kept'); },
+      noteVal: s.noteVal, setNote: (e) => this.setState({ noteVal: e.target.value }),
+      nextVal: s.nextVal, setNext: (e) => this.setState({ nextVal: e.target.value }),
+      saveNote: () => { const arr = (s.notes[sel.id] || []).slice(); if (s.noteVal.trim()) arr.push(['Selam T.', s.noteVal.trim()]); arr.push(['Next step', s.nextVal]); this.setState({ notes: Object.assign({}, s.notes, { [sel.id]: arr }), noteVal: '' }); toast('Saved · reminder created for ' + (sel.owner || 'you')); },
+      hasToast: !!s.toast, toast: s.toast
+    };
+  }
+}
+</script>
+</body>
+</html>

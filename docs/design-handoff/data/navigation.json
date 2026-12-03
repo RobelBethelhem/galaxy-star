@@ -1,0 +1,301 @@
+{
+  "_note": "Site menu (desktop mega menu + phone drawer). link.to = \"<pageKey>|<hash>\"; see HANDOFF.md > Deep links.",
+  "pageKeys": {
+    "main": "Home",
+    "props": "Properties",
+    "projs": "Projects",
+    "dia": "Diaspora & Investment",
+    "ins": "Insights",
+    "about": "About"
+  },
+  "menu": [
+    {
+      "label": "Properties",
+      "kind": "dropdown",
+      "visible": true,
+      "featureCard": {
+        "image": "assets/img/gs-villa-pool.jpg",
+        "kicker": "18 listings · live availability",
+        "title": "Find your home"
+      },
+      "columns": [
+        {
+          "title": "Browse by type",
+          "links": [
+            {
+              "label": "Apartments",
+              "sub": "Studios to 4 bed duplexes",
+              "to": "props|t-apartment"
+            },
+            {
+              "label": "Villas",
+              "sub": "Private pools and gardens",
+              "to": "props|t-villa"
+            },
+            {
+              "label": "Townhouses",
+              "sub": "Gardens and parking for two",
+              "to": "props|t-townhouse"
+            },
+            {
+              "label": "Penthouses",
+              "sub": "Top-floor terraces",
+              "to": "props|t-penthouse"
+            },
+            {
+              "label": "Offices & retail",
+              "sub": "Buy or lease",
+              "to": "props|t-office"
+            }
+          ]
+        },
+        {
+          "title": "Popular areas",
+          "links": [
+            {
+              "label": "Bole",
+              "sub": "Airport corridor",
+              "to": "props|a-Bole"
+            },
+            {
+              "label": "CMC",
+              "sub": "Gated family compounds",
+              "to": "props|a-CMC"
+            },
+            {
+              "label": "Ayat",
+              "sub": "Schools and ring road",
+              "to": "props|a-Ayat"
+            },
+            {
+              "label": "Sarbet",
+              "sub": "Entry prices from 5.9M",
+              "to": "props|a-Sarbet"
+            },
+            {
+              "label": "Virtual walk-through",
+              "sub": "Tour a home room by room",
+              "to": "main|walk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Projects",
+      "kind": "dropdown",
+      "visible": true,
+      "featureCard": {
+        "image": "assets/img/gs-hero.jpg",
+        "kicker": "Launching Jan 2027",
+        "title": "Summit Park Residences"
+      },
+      "columns": [
+        {
+          "title": "By status",
+          "links": [
+            {
+              "label": "Under construction",
+              "sub": "Follow progress month by month",
+              "to": "projs|s-uc"
+            },
+            {
+              "label": "Ready to move",
+              "sub": "Move in this month",
+              "to": "projs|s-rd"
+            },
+            {
+              "label": "Coming soon",
+              "sub": "Early-bird launch list",
+              "to": "projs|s-cs"
+            },
+            {
+              "label": "Sold out",
+              "sub": "Delivered and fully sold",
+              "to": "projs|s-so"
+            }
+          ]
+        },
+        {
+          "title": "Featured",
+          "links": [
+            {
+              "label": "Sarbet Heights",
+              "sub": "From ETB 5.9M · Q3 2027",
+              "to": "projs|p-sarbet"
+            },
+            {
+              "label": "Galaxy Plaza Megenagna",
+              "sub": "Homes, offices and retail",
+              "to": "projs|p-plaza"
+            },
+            {
+              "label": "Lebu Hillside Villas",
+              "sub": "Private pools · Q4 2027",
+              "to": "projs|p-lebu"
+            },
+            {
+              "label": "Delivery record",
+              "sub": "8 of 8 handed over on time",
+              "to": "projs|record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Diaspora & Investment",
+      "kind": "link",
+      "visible": true,
+      "featureCard": null,
+      "columns": []
+    },
+    {
+      "label": "Insights",
+      "kind": "dropdown",
+      "visible": true,
+      "featureCard": {
+        "image": "assets/img/gs-tower.jpg",
+        "kicker": "Market report · 7 min read",
+        "title": "Addis Ababa homes market: Q3 2026 review"
+      },
+      "columns": [
+        {
+          "title": "Read",
+          "links": [
+            {
+              "label": "Market reports",
+              "sub": "Prices, demand and trends",
+              "to": "ins|c-market"
+            },
+            {
+              "label": "Buyer guides",
+              "sub": "Title, payment plans, off-plan",
+              "to": "ins|c-guides"
+            },
+            {
+              "label": "Diaspora",
+              "sub": "Buying from abroad",
+              "to": "ins|c-diaspora"
+            },
+            {
+              "label": "Project news",
+              "sub": "Milestones and site updates",
+              "to": "ins|c-news"
+            }
+          ]
+        },
+        {
+          "title": "Newsroom",
+          "links": [
+            {
+              "label": "Press releases",
+              "sub": "Official company announcements",
+              "to": "ins|c-press"
+            },
+            {
+              "label": "Media kit",
+              "sub": "Logos, photos and fact sheet",
+              "to": "ins|press"
+            },
+            {
+              "label": "Monthly brief",
+              "sub": "Market news in your inbox",
+              "to": "ins|subscribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "About",
+      "kind": "dropdown",
+      "visible": true,
+      "featureCard": {
+        "image": "assets/img/gs-keys.jpg",
+        "kicker": "Track record",
+        "title": "8 of 8 projects handed over on time"
+      },
+      "columns": [
+        {
+          "title": "Company",
+          "links": [
+            {
+              "label": "About Galaxy Star",
+              "sub": "Who we are and what we stand for",
+              "to": "about|top"
+            },
+            {
+              "label": "Our story",
+              "sub": "From 2017 to today",
+              "to": "about|story"
+            },
+            {
+              "label": "Leadership",
+              "sub": "The people accountable to you",
+              "to": "about|team"
+            },
+            {
+              "label": "How we build",
+              "sub": "Seven steps from title to keys",
+              "to": "about|process"
+            }
+          ]
+        },
+        {
+          "title": "Work with us",
+          "links": [
+            {
+              "label": "Careers",
+              "sub": "Open roles in Addis Ababa",
+              "to": "about|careers"
+            },
+            {
+              "label": "Contact & sales gallery",
+              "sub": "Visit, call or WhatsApp",
+              "to": "main|contact"
+            },
+            {
+              "label": "Book a meeting",
+              "sub": "With an advisor, in person or online",
+              "to": "about|visit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "kind": "link",
+      "visible": true,
+      "featureCard": null,
+      "columns": []
+    }
+  ],
+  "phoneQuickLinks": [
+    {
+      "label": "Villas",
+      "to": "props|t-villa"
+    },
+    {
+      "label": "Apartments",
+      "to": "props|t-apartment"
+    },
+    {
+      "label": "Under construction",
+      "to": "projs|s-uc"
+    },
+    {
+      "label": "Coming soon",
+      "to": "projs|s-cs"
+    },
+    {
+      "label": "Virtual walk-through",
+      "to": "main|walk"
+    },
+    {
+      "label": "Press releases",
+      "to": "ins|c-press"
+    }
+  ]
+}

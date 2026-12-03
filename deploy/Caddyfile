@@ -1,0 +1,29 @@
+# Galaxy Star production reverse proxy.
+# Caddy obtains and renews the HTTPS certificates by itself (Let's Encrypt / ZeroSSL), redirects HTTP to HTTPS,
+# serves HTTP/3, and compresses responses (zstd, brotli, gzip; the app's own gzip is off in the Docker build).
+{
+	email {$ACME_EMAIL}
+}
+
+{$SITE_DOMAIN} {
+	encode zstd br gzip
+
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		-Server
+	}
+
+	reverse_proxy app:3000 {
+		# The visitor address for the app's rate limits (POST /api/leads); overwrites anything the client sent.
+		header_up X-Real-IP {client_ip}
+	}
+
+	log {
+		output stdout
+		format console
+	}
+}
+
+www.{$SITE_DOMAIN} {
+	redir https://{$SITE_DOMAIN}{uri} permanent
+}

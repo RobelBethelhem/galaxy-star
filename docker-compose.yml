@@ -1,0 +1,56 @@
+# Local development database: MySQL 8.4 + Adminer.
+#
+#   docker compose up -d      start (first run creates the volume and the databases)
+#   docker compose ps         mysql should be "healthy"
+#   docker compose stop       stop, keeping the data
+#   docker compose down -v    remove everything INCLUDING the data volume
+#
+# Values come from .env (create it with `node scripts/init-env.mjs`). Ports are bound to 127.0.0.1 only.
+# Production uses deploy/docker-compose.prod.yml instead.
+name: galaxy-star
+
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-galaxy_star}
+      MYSQL_USER: ${MYSQL_USER:-galaxy}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?Run "node scripts/init-env.mjs" to create .env first}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Run "node scripts/init-env.mjs" to create .env first}
+      TZ: UTC
+    # Server settings are flags, not a mounted .cnf file: MySQL ignores world-writable config files,
+    # and files bind-mounted from Windows appear world-writable inside the container.
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+      - --default-time-zone=+00:00
+      # Lets the app user create the audit-log triggers while binary logging is on.
+      - --log-bin-trust-function-creators=1
+    ports:
+      - "127.0.0.1:${MYSQL_PORT:-3306}:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./docker/mysql/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      # TCP on 127.0.0.1 only answers once initialisation has finished (the init server runs without networking).
+      test: ["CMD-SHELL", "MYSQL_PWD=\"$$MYSQL_PASSWORD\" mysql -h 127.0.0.1 -u \"$$MYSQL_USER\" -e 'SELECT 1' \"$$MYSQL_DATABASE\" > /dev/null"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 90s
+      start_interval: 2s
+
+  adminer:
+    image: adminer:6.2.0
+    restart: unless-stopped
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      ADMINER_DEFAULT_SERVER: mysql
+    ports:
+      - "127.0.0.1:${ADMINER_PORT:-8080}:8080"
+
+volumes:
+  mysql-data:

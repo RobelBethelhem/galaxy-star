@@ -1,0 +1,394 @@
+{
+  "_note": "Maps the asset ids used on the online design canvas (/_blob/<id>) to the files in this package. The design/ copies already use these local paths.",
+  "assets": {
+    "/_blob/328d9ba547a0d4becf1add311d940bbe": {
+      "file": "assets/img/gs-hero.jpg",
+      "usedIn": [
+        "About.dc.html",
+        "CrmCompany.dc.html",
+        "CrmContent.dc.html",
+        "CrmListings.dc.html",
+        "CrmProjects.dc.html",
+        "Diaspora.dc.html",
+        "Insights.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html",
+        "Property.dc.html"
+      ]
+    },
+    "/_blob/5e68e90bfc3e43deba09938ae7db737b": {
+      "file": "assets/img/gs-arrive.jpg",
+      "usedIn": [
+        "CrmContent.dc.html",
+        "CrmListings.dc.html",
+        "CrmProjects.dc.html",
+        "Insights.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html"
+      ]
+    },
+    "/_blob/58fa2ef53fdaa83d828923b3bbe65501": {
+      "file": "assets/img/gs-enter.jpg",
+      "usedIn": [
+        "CrmContent.dc.html",
+        "CrmListings.dc.html",
+        "CrmProjects.dc.html",
+        "Insights.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html",
+        "Property.dc.html"
+      ]
+    },
+    "/_blob/a2e144bb01eba32fd377af33acc16d8b": {
+      "file": "assets/img/gs-gather.jpg",
+      "usedIn": [
+        "About.dc.html",
+        "CrmListings.dc.html",
+        "CrmProjects.dc.html",
+        "Insights.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html",
+        "Property.dc.html"
+      ]
+    },
+    "/_blob/3ed0c274a8d19bb48975d59396cc0d74": {
+      "file": "assets/img/gs-rest.jpg",
+      "usedIn": [
+        "CrmListings.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html",
+        "Property.dc.html"
+      ]
+    },
+    "/_blob/5ba976208308bc89c4e7e346ba0d1059": {
+      "file": "assets/img/gs-keys.jpg",
+      "usedIn": [
+        "About.dc.html",
+        "CrmCompany.dc.html",
+        "CrmContent.dc.html",
+        "CrmListings.dc.html",
+        "Diaspora.dc.html",
+        "Insights.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html",
+        "Property.dc.html"
+      ]
+    },
+    "/_blob/7b68d6e87f0e5a30029c19fbac08d564": {
+      "file": "assets/img/gs-tower.jpg",
+      "usedIn": [
+        "About.dc.html",
+        "CrmCompany.dc.html",
+        "CrmContent.dc.html",
+        "CrmListings.dc.html",
+        "CrmProjects.dc.html",
+        "Diaspora.dc.html",
+        "Insights.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html",
+        "Property.dc.html"
+      ]
+    },
+    "/_blob/72a997aff42b79c62946cde697361684": {
+      "file": "assets/img/gs-villa-pool.jpg",
+      "usedIn": [
+        "About.dc.html",
+        "CrmCompany.dc.html",
+        "CrmContent.dc.html",
+        "CrmListings.dc.html",
+        "CrmProjects.dc.html",
+        "Diaspora.dc.html",
+        "Insights.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html",
+        "Property.dc.html"
+      ]
+    },
+    "/_blob/fd285d29ff8cec35fea192a793c26bee": {
+      "file": "assets/img/gs-facade.jpg",
+      "usedIn": [
+        "About.dc.html",
+        "CrmContent.dc.html",
+        "CrmListings.dc.html",
+        "CrmProjects.dc.html",
+        "Insights.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html",
+        "Property.dc.html"
+      ]
+    },
+    "/_blob/f874ec03e82e6ba06bcb2bf9e17aae65": {
+      "file": "assets/img/gs-glass.jpg",
+      "usedIn": [
+        "About.dc.html",
+        "CrmContent.dc.html",
+        "CrmListings.dc.html",
+        "CrmProjects.dc.html",
+        "Diaspora.dc.html",
+        "Insights.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html"
+      ]
+    },
+    "/_blob/742afe661d8b108195ee8af390f07988": {
+      "file": "assets/img/gs-living-blue.jpg",
+      "usedIn": [
+        "About.dc.html",
+        "CrmListings.dc.html",
+        "CrmProjects.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html"
+      ]
+    },
+    "/_blob/48d26e04a1ce47dc8e2a19e8645dca05": {
+      "file": "assets/img/gs-lounge.jpg",
+      "usedIn": [
+        "About.dc.html",
+        "CrmContent.dc.html",
+        "CrmListings.dc.html",
+        "CrmProjects.dc.html",
+        "Insights.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html",
+        "Property.dc.html"
+      ]
+    },
+    "/_blob/fb06e527d6d0855cdd2888a3fc6b7961": {
+      "file": "assets/img/gs-house-dusk.jpg",
+      "usedIn": [
+        "CrmContent.dc.html",
+        "CrmListings.dc.html",
+        "CrmProjects.dc.html",
+        "Diaspora.dc.html",
+        "Insights.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html"
+      ]
+    },
+    "/_blob/a3d29bc6dbf1ea7f02c79effea3642a1": {
+      "file": "assets/img/gs-white-house.jpg",
+      "usedIn": [
+        "CrmListings.dc.html",
+        "CrmProjects.dc.html",
+        "Diaspora.dc.html",
+        "Insights.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html"
+      ]
+    },
+    "/_blob/95ddbe1be9c1a599b5a90596103ffad4": {
+      "file": "assets/img/gs-bath.jpg",
+      "usedIn": [
+        "CrmListings.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html",
+        "Property.dc.html"
+      ]
+    },
+    "/_blob/a3fdebb0fa240db67db739a20e20dc16": {
+      "file": "assets/img/gs-advisors.jpg",
+      "usedIn": [
+        "About.dc.html",
+        "CrmContent.dc.html",
+        "CrmListings.dc.html",
+        "CrmProjects.dc.html",
+        "Diaspora.dc.html",
+        "Insights.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html"
+      ]
+    },
+    "/_blob/295e0a9f88d159feaa7b8df7976a7eb7": {
+      "file": "assets/img/gs-docs.jpg",
+      "usedIn": [
+        "About.dc.html",
+        "CrmContent.dc.html",
+        "CrmListings.dc.html",
+        "Insights.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html"
+      ]
+    },
+    "/_blob/f39ae0f4a6a73d37e79da212a3a224d2": {
+      "file": "assets/img/gs-living-bright.jpg",
+      "usedIn": [
+        "CrmContent.dc.html",
+        "CrmListings.dc.html",
+        "Insights.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html"
+      ]
+    },
+    "/_blob/a03bb82d7ca4f79201e76d9f8449aa5b": {
+      "file": "assets/img/gs-band.jpg",
+      "usedIn": [
+        "CrmListings.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html"
+      ]
+    },
+    "/_blob/fb708b9bb53d8c3a3cd0c349aa4de7bd": {
+      "file": "assets/js/lenis-1.3.4.min.js",
+      "usedIn": [
+        "About.dc.html",
+        "AboutLight.dc.html",
+        "Diaspora.dc.html",
+        "DiasporaLight.dc.html",
+        "Insights.dc.html",
+        "InsightsLight.dc.html",
+        "Main.dc.html",
+        "MainLight.dc.html",
+        "Projects.dc.html",
+        "ProjectsLight.dc.html",
+        "Properties.dc.html",
+        "PropertiesLight.dc.html",
+        "Property.dc.html",
+        "PropertyLight.dc.html"
+      ]
+    },
+    "/_blob/dae49d87da255dcaa8fd3bc023f0723d": {
+      "file": "assets/brand/gs-lockup-light.min.png",
+      "usedIn": [
+        "About.dc.html",
+        "CrmCompany.dc.html",
+        "CrmContent.dc.html",
+        "CrmDashboard.dc.html",
+        "CrmInventory.dc.html",
+        "CrmLead.dc.html",
+        "CrmLeadGen.dc.html",
+        "CrmLeads.dc.html",
+        "CrmListings.dc.html",
+        "CrmPipeline.dc.html",
+        "CrmProjects.dc.html",
+        "CrmReports.dc.html",
+        "CrmSchedule.dc.html",
+        "CrmWebsite.dc.html",
+        "Diaspora.dc.html",
+        "Insights.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html",
+        "Property.dc.html"
+      ]
+    },
+    "/_blob/e724a17def185cf6cbbfc98cb80584d1": {
+      "file": "assets/brand/gs-lockup-dark.min.png",
+      "usedIn": [
+        "About.dc.html",
+        "CrmCompany.dc.html",
+        "CrmContent.dc.html",
+        "CrmDashboard.dc.html",
+        "CrmInventory.dc.html",
+        "CrmLead.dc.html",
+        "CrmLeadGen.dc.html",
+        "CrmLeads.dc.html",
+        "CrmListings.dc.html",
+        "CrmPipeline.dc.html",
+        "CrmProjects.dc.html",
+        "CrmReports.dc.html",
+        "CrmSchedule.dc.html",
+        "CrmWebsite.dc.html",
+        "Diaspora.dc.html",
+        "Insights.dc.html",
+        "Main.dc.html",
+        "Projects.dc.html",
+        "Properties.dc.html",
+        "Property.dc.html"
+      ]
+    },
+    "/_blob/86d6049bacea6c41a0cd76fe150291a1": {
+      "file": "assets/brand/gs-logo-light.min.png",
+      "usedIn": [
+        "Main.dc.html"
+      ]
+    },
+    "/_blob/3f02c5bb6ba7fb4f98b8185fbdcd4a15": {
+      "file": "assets/brand/gs-logo-dark.min.png",
+      "usedIn": [
+        "Main.dc.html"
+      ]
+    },
+    "/_blob/b3759a9cbd5cc18f8b0050c83c6886c3": {
+      "file": "assets/css/crm-tokens.css",
+      "usedIn": [
+        "CrmCompany.dc.html",
+        "CrmCompanyLight.dc.html",
+        "CrmContent.dc.html",
+        "CrmContentLight.dc.html",
+        "CrmDashboard.dc.html",
+        "CrmDashboardLight.dc.html",
+        "CrmInventory.dc.html",
+        "CrmInventoryLight.dc.html",
+        "CrmLead.dc.html",
+        "CrmLeadGen.dc.html",
+        "CrmLeadGenLight.dc.html",
+        "CrmLeadLight.dc.html",
+        "CrmLeads.dc.html",
+        "CrmLeadsLight.dc.html",
+        "CrmListings.dc.html",
+        "CrmListingsLight.dc.html",
+        "CrmPipeline.dc.html",
+        "CrmPipelineLight.dc.html",
+        "CrmProjects.dc.html",
+        "CrmProjectsLight.dc.html",
+        "CrmReports.dc.html",
+        "CrmReportsLight.dc.html",
+        "CrmSchedule.dc.html",
+        "CrmScheduleLight.dc.html",
+        "CrmWebsite.dc.html",
+        "CrmWebsiteLight.dc.html"
+      ]
+    },
+    "/_blob/17c463ba513ad8bb97aad3f64c143eb9": {
+      "file": "assets/css/crm-ui.css",
+      "usedIn": [
+        "CrmCompany.dc.html",
+        "CrmCompanyLight.dc.html",
+        "CrmContent.dc.html",
+        "CrmContentLight.dc.html",
+        "CrmLeads.dc.html",
+        "CrmLeadsLight.dc.html",
+        "CrmListings.dc.html",
+        "CrmListingsLight.dc.html",
+        "CrmProjects.dc.html",
+        "CrmProjectsLight.dc.html"
+      ]
+    },
+    "/_blob/383506d2360393e188f30aebb4dba413": {
+      "file": "assets/css/gs-web.css",
+      "usedIn": [
+        "About.dc.html",
+        "AboutLight.dc.html",
+        "Diaspora.dc.html",
+        "DiasporaLight.dc.html",
+        "Insights.dc.html",
+        "InsightsLight.dc.html",
+        "Main.dc.html",
+        "MainLight.dc.html",
+        "Projects.dc.html",
+        "ProjectsLight.dc.html",
+        "Properties.dc.html",
+        "PropertiesLight.dc.html",
+        "Property.dc.html",
+        "PropertyLight.dc.html"
+      ]
+    }
+  }
+}

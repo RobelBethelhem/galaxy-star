@@ -1,0 +1,153 @@
+{
+  "_note": "Unit types per project used by the Properties quick view (label, floorPlanId, sizeM2, priceEtbMillions; 0 = per-floor plans for villas/townhouses).",
+  "projects": {
+    "bole": {
+      "name": "Bole Sky Residences",
+      "unitTypes": [
+        {
+          "label": "2 bed",
+          "floorPlanId": "b2",
+          "sizeM2": 128,
+          "priceEtbMillions": 16.2
+        },
+        {
+          "label": "3 bed",
+          "floorPlanId": "b3",
+          "sizeM2": 168,
+          "priceEtbMillions": 21.4
+        },
+        {
+          "label": "4 bed duplex",
+          "floorPlanId": "b4",
+          "sizeM2": 236,
+          "priceEtbMillions": 31.8
+        },
+        {
+          "label": "Penthouse",
+          "floorPlanId": "ph",
+          "sizeM2": 296,
+          "priceEtbMillions": 58.5
+        }
+      ]
+    },
+    "sarbet": {
+      "name": "Sarbet Heights",
+      "unitTypes": [
+        {
+          "label": "Studio",
+          "floorPlanId": "studio",
+          "sizeM2": 46,
+          "priceEtbMillions": 5.9
+        },
+        {
+          "label": "1 bed",
+          "floorPlanId": "b1",
+          "sizeM2": 74,
+          "priceEtbMillions": 8.4
+        },
+        {
+          "label": "2 bed",
+          "floorPlanId": "b2",
+          "sizeM2": 112,
+          "priceEtbMillions": 12.9
+        }
+      ]
+    },
+    "ayat": {
+      "name": "Ayat Family Residences",
+      "unitTypes": [
+        {
+          "label": "2 bed",
+          "floorPlanId": "b2",
+          "sizeM2": 104,
+          "priceEtbMillions": 10.8
+        },
+        {
+          "label": "3 bed",
+          "floorPlanId": "b3",
+          "sizeM2": 145,
+          "priceEtbMillions": 14.6
+        }
+      ]
+    },
+    "oldair": {
+      "name": "Old Airport Residences",
+      "unitTypes": [
+        {
+          "label": "2 bed",
+          "floorPlanId": "b2",
+          "sizeM2": 118,
+          "priceEtbMillions": 15.4
+        },
+        {
+          "label": "3 bed",
+          "floorPlanId": "b3",
+          "sizeM2": 150,
+          "priceEtbMillions": 19.6
+        }
+      ]
+    },
+    "villa": {
+      "name": "Villa",
+      "unitTypes": [
+        {
+          "label": "Ground floor",
+          "floorPlanId": "vg",
+          "sizeM2": 0,
+          "priceEtbMillions": 0
+        },
+        {
+          "label": "First floor",
+          "floorPlanId": "vf",
+          "sizeM2": 0,
+          "priceEtbMillions": 0
+        }
+      ]
+    },
+    "town": {
+      "name": "Townhouse",
+      "unitTypes": [
+        {
+          "label": "Ground floor",
+          "floorPlanId": "tg",
+          "sizeM2": 0,
+          "priceEtbMillions": 0
+        },
+        {
+          "label": "First floor",
+          "floorPlanId": "tf",
+          "sizeM2": 0,
+          "priceEtbMillions": 0
+        }
+      ]
+    },
+    "kaz": {
+      "name": "Kazanchis Business Tower",
+      "unitTypes": [
+        {
+          "label": "Office floor",
+          "floorPlanId": "off",
+          "sizeM2": 410,
+          "priceEtbMillions": 65
+        },
+        {
+          "label": "Office suite",
+          "floorPlanId": "osuite",
+          "sizeM2": 120,
+          "priceEtbMillions": 18.5
+        }
+      ]
+    },
+    "retail": {
+      "name": "Bole Sky Retail",
+      "unitTypes": [
+        {
+          "label": "Shop unit",
+          "floorPlanId": "ret",
+          "sizeM2": 95,
+          "priceEtbMillions": 22
+        }
+      ]
+    }
+  }
+}

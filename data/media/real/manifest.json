@@ -1,0 +1,672 @@
+[
+  {
+    "file": "towers-aerial-night.webp",
+    "group": "render",
+    "alt": "The twin residential towers from above at night (render)",
+    "web": true,
+    "width": 1536,
+    "height": 1024,
+    "bytes": 231394,
+    "source": "GALAXY STAR (1).png"
+  },
+  {
+    "file": "towers-podium-dusk.webp",
+    "group": "render",
+    "alt": "The twin residential towers on their podium at dusk (render)",
+    "web": true,
+    "width": 1254,
+    "height": 1254,
+    "bytes": 160726,
+    "source": "GALAXY STAR (2).png"
+  },
+  {
+    "file": "towers-street-dusk.webp",
+    "group": "render",
+    "alt": "The twin residential towers seen from the street at dusk (render)",
+    "web": true,
+    "width": 1254,
+    "height": 1254,
+    "bytes": 157594,
+    "source": "GALAXY STAR (3).png"
+  },
+  {
+    "file": "towers-front-sunset.webp",
+    "group": "render",
+    "alt": "The residential towers and podium at sunset (render)",
+    "web": true,
+    "width": 1254,
+    "height": 1254,
+    "bytes": 228118,
+    "source": "GALAXY STAR (4).png"
+  },
+  {
+    "file": "towers-corner-dusk.webp",
+    "group": "render",
+    "alt": "The twin residential towers from a street corner at dusk (render)",
+    "web": true,
+    "width": 1254,
+    "height": 1254,
+    "bytes": 188358,
+    "source": "GALAXY STAR (5).png"
+  },
+  {
+    "file": "towers-sunset.webp",
+    "group": "render",
+    "alt": "The twin residential towers at sunset (render)",
+    "web": true,
+    "width": 1546,
+    "height": 1017,
+    "bytes": 202344,
+    "source": "GALAXY STAR (6).png"
+  },
+  {
+    "file": "towers-kit-golden-hour.webp",
+    "group": "render",
+    "alt": "The twin residential towers at golden hour (render)",
+    "web": true,
+    "width": 1254,
+    "height": 1254,
+    "bytes": 253776,
+    "source": "Sales kit, page 1"
+  },
+  {
+    "file": "towers-kit-podium.webp",
+    "group": "render",
+    "alt": "The residential towers above a lit podium (render)",
+    "web": true,
+    "width": 1254,
+    "height": 1254,
+    "bytes": 281516,
+    "source": "Sales kit, page 2"
+  },
+  {
+    "file": "towers-kit-sky.webp",
+    "group": "render",
+    "alt": "The twin residential towers against a sunset sky (render)",
+    "web": true,
+    "width": 1254,
+    "height": 1248,
+    "bytes": 195774,
+    "source": "Sales kit, page 3"
+  },
+  {
+    "file": "towers-kit-aerial.webp",
+    "group": "render",
+    "alt": "The towers from above, with rooftop terraces and a pool (render)",
+    "web": true,
+    "width": 1250,
+    "height": 1254,
+    "bytes": 439320,
+    "source": "Sales kit, page 4"
+  },
+  {
+    "file": "towers-kit-curved-podium.webp",
+    "group": "render",
+    "alt": "The twin towers and their curved glass podium at sunset (render)",
+    "web": true,
+    "width": 1666,
+    "height": 941,
+    "bytes": 237704,
+    "source": "Sales kit, page 5"
+  },
+  {
+    "file": "amenity-pool-1.webp",
+    "group": "amenity",
+    "alt": "Swimming pool at sunset (render)",
+    "web": true,
+    "width": 1672,
+    "height": 941,
+    "bytes": 213304,
+    "source": "Sales kit, page 32"
+  },
+  {
+    "file": "amenity-pool-2.webp",
+    "group": "amenity",
+    "alt": "Swimming pool, second view (render)",
+    "web": true,
+    "width": 1672,
+    "height": 941,
+    "bytes": 157638,
+    "source": "Sales kit, page 33"
+  },
+  {
+    "file": "amenity-pool-3.webp",
+    "group": "amenity",
+    "alt": "Swimming pool, third view (render)",
+    "web": true,
+    "width": 1672,
+    "height": 941,
+    "bytes": 243340,
+    "source": "Sales kit, page 34"
+  },
+  {
+    "file": "amenity-gym-1.webp",
+    "group": "amenity",
+    "alt": "Gymnasium (render)",
+    "web": true,
+    "width": 1672,
+    "height": 941,
+    "bytes": 202286,
+    "source": "Sales kit, page 35"
+  },
+  {
+    "file": "amenity-gym-2.webp",
+    "group": "amenity",
+    "alt": "Gymnasium, second view (render)",
+    "web": true,
+    "width": 1672,
+    "height": 934,
+    "bytes": 213290,
+    "source": "Sales kit, page 36"
+  },
+  {
+    "file": "amenity-gym-3.webp",
+    "group": "amenity",
+    "alt": "Gymnasium, third view (render)",
+    "web": true,
+    "width": 1673,
+    "height": 941,
+    "bytes": 195658,
+    "source": "Sales kit, page 37"
+  },
+  {
+    "file": "amenity-steam-sauna-1.webp",
+    "group": "amenity",
+    "alt": "Steam room and sauna (render)",
+    "web": true,
+    "width": 1672,
+    "height": 941,
+    "bytes": 133694,
+    "source": "Sales kit, page 38"
+  },
+  {
+    "file": "amenity-steam-sauna-2.webp",
+    "group": "amenity",
+    "alt": "Steam room and sauna, second view (render)",
+    "web": true,
+    "width": 1672,
+    "height": 941,
+    "bytes": 166046,
+    "source": "Sales kit, page 39"
+  },
+  {
+    "file": "amenity-ballroom-1.webp",
+    "group": "amenity",
+    "alt": "Ballroom (render)",
+    "web": true,
+    "width": 1671,
+    "height": 942,
+    "bytes": 244688,
+    "source": "Sales kit, page 40"
+  },
+  {
+    "file": "amenity-ballroom-2.webp",
+    "group": "amenity",
+    "alt": "Ballroom, second view (render)",
+    "web": true,
+    "width": 1669,
+    "height": 941,
+    "bytes": 228924,
+    "source": "Sales kit, page 41"
+  },
+  {
+    "file": "amenity-ballroom-3.webp",
+    "group": "amenity",
+    "alt": "Ballroom, third view (render)",
+    "web": true,
+    "width": 1672,
+    "height": 941,
+    "bytes": 171986,
+    "source": "Sales kit, page 42"
+  },
+  {
+    "file": "amenity-restaurant-1.webp",
+    "group": "amenity",
+    "alt": "Restaurant (render)",
+    "web": true,
+    "width": 1672,
+    "height": 942,
+    "bytes": 183576,
+    "source": "Sales kit, page 43"
+  },
+  {
+    "file": "amenity-restaurant-2.webp",
+    "group": "amenity",
+    "alt": "Restaurant, second view (render)",
+    "web": true,
+    "width": 1672,
+    "height": 942,
+    "bytes": 199452,
+    "source": "Sales kit, page 44"
+  },
+  {
+    "file": "amenity-cinema.webp",
+    "group": "amenity",
+    "alt": "Cinema (render)",
+    "web": true,
+    "width": 1673,
+    "height": 941,
+    "bytes": 91324,
+    "source": "Sales kit, page 45"
+  },
+  {
+    "file": "amenity-barber-shop.webp",
+    "group": "amenity",
+    "alt": "Barber shop (render)",
+    "web": true,
+    "width": 1672,
+    "height": 942,
+    "bytes": 175542,
+    "source": "Sales kit, page 46"
+  },
+  {
+    "file": "amenity-beauty-salon.webp",
+    "group": "amenity",
+    "alt": "Beauty salon (render)",
+    "web": true,
+    "width": 1673,
+    "height": 942,
+    "bytes": 163954,
+    "source": "Sales kit, page 47"
+  },
+  {
+    "file": "amenity-business-lounge.webp",
+    "group": "amenity",
+    "alt": "Business lounge (render)",
+    "web": true,
+    "width": 1672,
+    "height": 942,
+    "bytes": 168996,
+    "source": "Sales kit, page 48"
+  },
+  {
+    "file": "amenity-club-house.webp",
+    "group": "amenity",
+    "alt": "Club house (render)",
+    "web": true,
+    "width": 1491,
+    "height": 824,
+    "bytes": 148784,
+    "source": "Sales kit, page 49"
+  },
+  {
+    "file": "amenity-co-working.webp",
+    "group": "amenity",
+    "alt": "Co-working space (render)",
+    "web": true,
+    "width": 1571,
+    "height": 938,
+    "bytes": 158838,
+    "source": "Sales kit, page 50"
+  },
+  {
+    "file": "amenity-conference-room.webp",
+    "group": "amenity",
+    "alt": "Conference room (render)",
+    "web": true,
+    "width": 1557,
+    "height": 929,
+    "bytes": 129208,
+    "source": "Sales kit, page 51"
+  },
+  {
+    "file": "plan-key-tower-a.webp",
+    "group": "floor-plan",
+    "alt": "Typical floor of Tower A: units A01 to A06",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 40490,
+    "source": "Sales kit, page 6"
+  },
+  {
+    "file": "plan-key-tower-b.webp",
+    "group": "floor-plan",
+    "alt": "Typical floor of Tower B",
+    "web": false,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 38264,
+    "source": "Sales kit, page 7"
+  },
+  {
+    "file": "plan-a01-3d.webp",
+    "group": "floor-plan",
+    "alt": "3D floor plan, unit A01, 140.4 m² (render)",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 116126,
+    "source": "Sales kit, page 8"
+  },
+  {
+    "file": "plan-a01.webp",
+    "group": "floor-plan",
+    "alt": "Floor plan, unit A01, 140.4 m²",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 98378,
+    "source": "Sales kit, page 9"
+  },
+  {
+    "file": "plan-a02-3d.webp",
+    "group": "floor-plan",
+    "alt": "3D floor plan, unit A02, 103.6 m² (render)",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 108650,
+    "source": "Sales kit, page 10"
+  },
+  {
+    "file": "plan-a02.webp",
+    "group": "floor-plan",
+    "alt": "Floor plan, unit A02, 103.6 m²",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 82434,
+    "source": "Sales kit, page 11"
+  },
+  {
+    "file": "plan-a03-3d.webp",
+    "group": "floor-plan",
+    "alt": "3D floor plan, unit A03, 98.3 m² (render)",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 117692,
+    "source": "Sales kit, page 12"
+  },
+  {
+    "file": "plan-a03.webp",
+    "group": "floor-plan",
+    "alt": "Floor plan, unit A03, 98.3 m²",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 68010,
+    "source": "Sales kit, page 13"
+  },
+  {
+    "file": "plan-a04-3d.webp",
+    "group": "floor-plan",
+    "alt": "3D floor plan, unit A04, 98.3 m² (render)",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 99170,
+    "source": "Sales kit, page 14"
+  },
+  {
+    "file": "plan-a04.webp",
+    "group": "floor-plan",
+    "alt": "Floor plan, unit A04, 98.3 m²",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 116988,
+    "source": "Sales kit, page 15"
+  },
+  {
+    "file": "plan-a05-3d.webp",
+    "group": "floor-plan",
+    "alt": "3D floor plan, unit A05, 57.2 m² (render)",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 102172,
+    "source": "Sales kit, page 16"
+  },
+  {
+    "file": "plan-a05.webp",
+    "group": "floor-plan",
+    "alt": "Floor plan, unit A05, 57.2 m²",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 69530,
+    "source": "Sales kit, page 17"
+  },
+  {
+    "file": "plan-a06-3d.webp",
+    "group": "floor-plan",
+    "alt": "3D floor plan, unit A06, 129.5 m² (render)",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 105150,
+    "source": "Sales kit, page 18"
+  },
+  {
+    "file": "plan-a06.webp",
+    "group": "floor-plan",
+    "alt": "Floor plan, unit A06, 129.5 m²",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 87810,
+    "source": "Sales kit, page 19"
+  },
+  {
+    "file": "plan-b01-3d.webp",
+    "group": "floor-plan",
+    "alt": "3D floor plan, unit B01, 137.9 m² (render)",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 115632,
+    "source": "Sales kit, page 20"
+  },
+  {
+    "file": "plan-b01.webp",
+    "group": "floor-plan",
+    "alt": "Floor plan, unit B01, 137.9 m²",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 102008,
+    "source": "Sales kit, page 21"
+  },
+  {
+    "file": "plan-b02-3d.webp",
+    "group": "floor-plan",
+    "alt": "3D floor plan, unit B02, 109.7 m² (render)",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 115106,
+    "source": "Sales kit, page 22"
+  },
+  {
+    "file": "plan-b02.webp",
+    "group": "floor-plan",
+    "alt": "Floor plan, unit B02, 109.7 m²",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 92554,
+    "source": "Sales kit, page 23"
+  },
+  {
+    "file": "plan-b03-3d.webp",
+    "group": "floor-plan",
+    "alt": "3D floor plan, unit B03, 94.3 m² (render)",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 98038,
+    "source": "Sales kit, page 24"
+  },
+  {
+    "file": "plan-b03.webp",
+    "group": "floor-plan",
+    "alt": "Floor plan, unit B03, 94.3 m²",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 84306,
+    "source": "Sales kit, page 25"
+  },
+  {
+    "file": "plan-b04-3d.webp",
+    "group": "floor-plan",
+    "alt": "3D floor plan, unit B04, 104.2 m² (render)",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 112446,
+    "source": "Sales kit, page 26"
+  },
+  {
+    "file": "plan-b04.webp",
+    "group": "floor-plan",
+    "alt": "Floor plan, unit B04, 104.2 m²",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 109798,
+    "source": "Sales kit, page 27"
+  },
+  {
+    "file": "plan-b05-3d.webp",
+    "group": "floor-plan",
+    "alt": "3D floor plan, unit B05, 59.6 m² (render)",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 90478,
+    "source": "Sales kit, page 28"
+  },
+  {
+    "file": "plan-b05.webp",
+    "group": "floor-plan",
+    "alt": "Floor plan, unit B05, 59.6 m²",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 88984,
+    "source": "Sales kit, page 29"
+  },
+  {
+    "file": "plan-b06-3d.webp",
+    "group": "floor-plan",
+    "alt": "3D floor plan, unit B06, 59.6 m² (render)",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 103284,
+    "source": "Sales kit, page 30"
+  },
+  {
+    "file": "plan-b06.webp",
+    "group": "floor-plan",
+    "alt": "Floor plan, unit B06, 59.6 m²",
+    "web": true,
+    "width": 2048,
+    "height": 1449,
+    "bytes": 106012,
+    "source": "Sales kit, page 31"
+  },
+  {
+    "file": "completed-mall-atrium.webp",
+    "group": "completed-work",
+    "alt": "Mall atrium with shop galleries on several floors",
+    "web": false,
+    "width": 2560,
+    "height": 1707,
+    "bytes": 440554,
+    "source": "DSC00833.jpg"
+  },
+  {
+    "file": "completed-mall-supermarket.webp",
+    "group": "completed-work",
+    "alt": "Supermarket aisles inside the mall",
+    "web": false,
+    "width": 2560,
+    "height": 1707,
+    "bytes": 467340,
+    "source": "DSC00925.jpg"
+  },
+  {
+    "file": "completed-mall-sign.webp",
+    "group": "completed-work",
+    "alt": "Glass façade of the mall with its sign, Moolii Afrikaa, Mall of Africa",
+    "web": false,
+    "width": 2560,
+    "height": 1707,
+    "bytes": 223576,
+    "source": "DSC00952.jpg"
+  },
+  {
+    "file": "completed-mall-front.webp",
+    "group": "completed-work",
+    "alt": "The mall building from the street, shops on the ground floor",
+    "web": false,
+    "width": 2560,
+    "height": 1707,
+    "bytes": 405676,
+    "source": "DSC00954.jpg"
+  },
+  {
+    "file": "completed-mall-corner.webp",
+    "group": "completed-work",
+    "alt": "The mall building from a street corner",
+    "web": false,
+    "width": 2560,
+    "height": 1707,
+    "bytes": 473760,
+    "source": "DSC00966.jpg"
+  },
+  {
+    "file": "completed-events-hall.webp",
+    "group": "completed-work",
+    "alt": "Events hall set for a wedding",
+    "web": false,
+    "width": 2560,
+    "height": 1707,
+    "bytes": 400376,
+    "source": "DSC00989.jpg"
+  },
+  {
+    "file": "completed-warehouse-1.webp",
+    "group": "completed-work",
+    "alt": "Green industrial warehouses across a field",
+    "web": false,
+    "width": 2560,
+    "height": 1707,
+    "bytes": 871016,
+    "source": "DSC01111.jpg"
+  },
+  {
+    "file": "completed-warehouse-2.webp",
+    "group": "completed-work",
+    "alt": "Front of a green industrial warehouse",
+    "web": false,
+    "width": 2560,
+    "height": 1707,
+    "bytes": 578594,
+    "source": "DSC01145.jpg"
+  },
+  {
+    "file": "completed-warehouse-3.webp",
+    "group": "completed-work",
+    "alt": "Green industrial warehouse with a loading door",
+    "web": false,
+    "width": 2560,
+    "height": 1707,
+    "bytes": 711604,
+    "source": "DSC01157.jpg"
+  },
+  {
+    "file": "completed-warehouse-4.webp",
+    "group": "completed-work",
+    "alt": "Corner of a green industrial warehouse",
+    "web": false,
+    "width": 2560,
+    "height": 1707,
+    "bytes": 549218,
+    "source": "DSC01198.jpg"
+  }
+]

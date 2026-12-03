@@ -1,0 +1,1486 @@
+{
+  "page": "about",
+  "design": "About",
+  "path": "/about",
+  "generatedAt": "2026-11-10T13:00:09.647Z",
+  "passMarkDefault": 0.5,
+  "summary": {
+    "variants": 70,
+    "passing": 70,
+    "review": 0,
+    "domDifferences": 0,
+    "worstMismatchPercent": 0.03
+  },
+  "results": [
+    {
+      "variant": "page",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 193,
+      "size": {
+        "reference": [
+          1440,
+          6463
+        ],
+        "ours": [
+          1440,
+          6463
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "page-dark-1440.jpg"
+    },
+    {
+      "variant": "page",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 33,
+      "size": {
+        "reference": [
+          390,
+          10769
+        ],
+        "ours": [
+          390,
+          10769
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "page-dark-390.jpg"
+    },
+    {
+      "variant": "page",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 195,
+      "size": {
+        "reference": [
+          1440,
+          6463
+        ],
+        "ours": [
+          1440,
+          6463
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "page-light-1440.jpg"
+    },
+    {
+      "variant": "page",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 221,
+      "size": {
+        "reference": [
+          390,
+          10769
+        ],
+        "ours": [
+          390,
+          10769
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "page-light-390.jpg"
+    },
+    {
+      "variant": "timeline-2017",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 20,
+      "size": {
+        "reference": [
+          1160,
+          505
+        ],
+        "ours": [
+          1160,
+          505
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "timeline-2017-dark-1440.jpg"
+    },
+    {
+      "variant": "timeline-2017",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.007,
+      "mismatchedPixels": 18,
+      "size": {
+        "reference": [
+          350,
+          689
+        ],
+        "ours": [
+          350,
+          689
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "timeline-2017-dark-390.jpg"
+    },
+    {
+      "variant": "timeline-2017",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.004,
+      "mismatchedPixels": 21,
+      "size": {
+        "reference": [
+          1160,
+          505
+        ],
+        "ours": [
+          1160,
+          505
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "timeline-2017-light-1440.jpg"
+    },
+    {
+      "variant": "timeline-2017",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.011,
+      "mismatchedPixels": 27,
+      "size": {
+        "reference": [
+          350,
+          689
+        ],
+        "ours": [
+          350,
+          689
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "timeline-2017-light-390.jpg"
+    },
+    {
+      "variant": "timeline-2022",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 1,
+      "size": {
+        "reference": [
+          1160,
+          599
+        ],
+        "ours": [
+          1160,
+          599
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "timeline-2022-dark-1440.jpg"
+    },
+    {
+      "variant": "timeline-2022",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          1160,
+          599
+        ],
+        "ours": [
+          1160,
+          599
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "timeline-2022-light-1440.jpg"
+    },
+    {
+      "variant": "timeline-2027",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 20,
+      "size": {
+        "reference": [
+          1160,
+          505
+        ],
+        "ours": [
+          1160,
+          505
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "timeline-2027-dark-1440.jpg"
+    },
+    {
+      "variant": "timeline-2027",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 2,
+      "size": {
+        "reference": [
+          350,
+          686
+        ],
+        "ours": [
+          350,
+          686
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "timeline-2027-dark-390.jpg"
+    },
+    {
+      "variant": "timeline-2027",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.004,
+      "mismatchedPixels": 21,
+      "size": {
+        "reference": [
+          1160,
+          505
+        ],
+        "ours": [
+          1160,
+          505
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "timeline-2027-light-1440.jpg"
+    },
+    {
+      "variant": "timeline-2027",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 3,
+      "size": {
+        "reference": [
+          350,
+          686
+        ],
+        "ours": [
+          350,
+          686
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "timeline-2027-light-390.jpg"
+    },
+    {
+      "variant": "apply-role",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "apply-role-dark-1440.jpg"
+    },
+    {
+      "variant": "apply-role",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "apply-role-dark-390.jpg"
+    },
+    {
+      "variant": "apply-role",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "apply-role-light-1440.jpg"
+    },
+    {
+      "variant": "apply-role",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "apply-role-light-390.jpg"
+    },
+    {
+      "variant": "apply-open",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "apply-open-dark-1440.jpg"
+    },
+    {
+      "variant": "apply-open",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "apply-open-dark-390.jpg"
+    },
+    {
+      "variant": "apply-open",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "apply-open-light-1440.jpg"
+    },
+    {
+      "variant": "apply-open",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "apply-open-light-390.jpg"
+    },
+    {
+      "variant": "apply-errors",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 26,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "apply-errors-dark-1440.jpg"
+    },
+    {
+      "variant": "apply-errors",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.008,
+      "mismatchedPixels": 26,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "apply-errors-dark-390.jpg"
+    },
+    {
+      "variant": "apply-errors",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 23,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "apply-errors-light-1440.jpg"
+    },
+    {
+      "variant": "apply-errors",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.007,
+      "mismatchedPixels": 23,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "apply-errors-light-390.jpg"
+    },
+    {
+      "variant": "apply-sent",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "apply-sent-dark-1440.jpg"
+    },
+    {
+      "variant": "apply-sent",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "apply-sent-dark-390.jpg"
+    },
+    {
+      "variant": "apply-sent",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "apply-sent-light-1440.jpg"
+    },
+    {
+      "variant": "apply-sent",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "apply-sent-light-390.jpg"
+    },
+    {
+      "variant": "meeting-options",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.007,
+      "mismatchedPixels": 27,
+      "size": {
+        "reference": [
+          604,
+          674
+        ],
+        "ours": [
+          604,
+          674
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "meeting-options-dark-1440.jpg"
+    },
+    {
+      "variant": "meeting-options",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.017,
+      "mismatchedPixels": 42,
+      "size": {
+        "reference": [
+          350,
+          694
+        ],
+        "ours": [
+          350,
+          694
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "meeting-options-dark-390.jpg"
+    },
+    {
+      "variant": "meeting-options",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 22,
+      "size": {
+        "reference": [
+          604,
+          674
+        ],
+        "ours": [
+          604,
+          674
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "meeting-options-light-1440.jpg"
+    },
+    {
+      "variant": "meeting-options",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.023,
+      "mismatchedPixels": 56,
+      "size": {
+        "reference": [
+          350,
+          694
+        ],
+        "ours": [
+          350,
+          694
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "meeting-options-light-390.jpg"
+    },
+    {
+      "variant": "meeting-errors",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.012,
+      "mismatchedPixels": 50,
+      "size": {
+        "reference": [
+          604,
+          674
+        ],
+        "ours": [
+          604,
+          674
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "meeting-errors-dark-1440.jpg"
+    },
+    {
+      "variant": "meeting-errors",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.026,
+      "mismatchedPixels": 65,
+      "size": {
+        "reference": [
+          350,
+          728
+        ],
+        "ours": [
+          350,
+          728
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "meeting-errors-dark-390.jpg"
+    },
+    {
+      "variant": "meeting-errors",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.011,
+      "mismatchedPixels": 43,
+      "size": {
+        "reference": [
+          604,
+          674
+        ],
+        "ours": [
+          604,
+          674
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "meeting-errors-light-1440.jpg"
+    },
+    {
+      "variant": "meeting-errors",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.03,
+      "mismatchedPixels": 77,
+      "size": {
+        "reference": [
+          350,
+          728
+        ],
+        "ours": [
+          350,
+          728
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "meeting-errors-light-390.jpg"
+    },
+    {
+      "variant": "meeting-sent",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 7,
+      "size": {
+        "reference": [
+          604,
+          674
+        ],
+        "ours": [
+          604,
+          674
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "meeting-sent-dark-1440.jpg"
+    },
+    {
+      "variant": "meeting-sent",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          349
+        ],
+        "ours": [
+          350,
+          349
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "meeting-sent-dark-390.jpg"
+    },
+    {
+      "variant": "meeting-sent",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 10,
+      "size": {
+        "reference": [
+          604,
+          674
+        ],
+        "ours": [
+          604,
+          674
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "meeting-sent-light-1440.jpg"
+    },
+    {
+      "variant": "meeting-sent",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          349
+        ],
+        "ours": [
+          350,
+          349
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "meeting-sent-light-390.jpg"
+    },
+    {
+      "variant": "hero-am",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 27,
+      "size": {
+        "reference": [
+          1440,
+          609
+        ],
+        "ours": [
+          1440,
+          609
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "hero-am-dark-1440.jpg"
+    },
+    {
+      "variant": "hero-am",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 15,
+      "size": {
+        "reference": [
+          390,
+          721
+        ],
+        "ours": [
+          390,
+          721
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "hero-am-dark-390.jpg"
+    },
+    {
+      "variant": "hero-am",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 16,
+      "size": {
+        "reference": [
+          1440,
+          609
+        ],
+        "ours": [
+          1440,
+          609
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "hero-am-light-1440.jpg"
+    },
+    {
+      "variant": "hero-am",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          721
+        ],
+        "ours": [
+          390,
+          721
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "hero-am-light-390.jpg"
+    },
+    {
+      "variant": "story-am",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 20,
+      "size": {
+        "reference": [
+          1440,
+          1357
+        ],
+        "ours": [
+          1440,
+          1357
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "story-am-dark-1440.jpg"
+    },
+    {
+      "variant": "story-am",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.004,
+      "mismatchedPixels": 36,
+      "size": {
+        "reference": [
+          390,
+          2168
+        ],
+        "ours": [
+          390,
+          2168
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "story-am-dark-390.jpg"
+    },
+    {
+      "variant": "story-am",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 23,
+      "size": {
+        "reference": [
+          1440,
+          1357
+        ],
+        "ours": [
+          1440,
+          1357
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "story-am-light-1440.jpg"
+    },
+    {
+      "variant": "story-am",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.004,
+      "mismatchedPixels": 36,
+      "size": {
+        "reference": [
+          390,
+          2168
+        ],
+        "ours": [
+          390,
+          2168
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "story-am-light-390.jpg"
+    },
+    {
+      "variant": "values-am",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 11,
+      "size": {
+        "reference": [
+          1440,
+          874
+        ],
+        "ours": [
+          1440,
+          874
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "values-am-dark-1440.jpg"
+    },
+    {
+      "variant": "values-am",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 22,
+      "size": {
+        "reference": [
+          390,
+          1661
+        ],
+        "ours": [
+          390,
+          1661
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "values-am-dark-390.jpg"
+    },
+    {
+      "variant": "values-am",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 11,
+      "size": {
+        "reference": [
+          1440,
+          874
+        ],
+        "ours": [
+          1440,
+          874
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "values-am-light-1440.jpg"
+    },
+    {
+      "variant": "values-am",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 14,
+      "size": {
+        "reference": [
+          390,
+          1661
+        ],
+        "ours": [
+          390,
+          1661
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "values-am-light-390.jpg"
+    },
+    {
+      "variant": "team-am",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 29,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "team-am-dark-1440.jpg"
+    },
+    {
+      "variant": "team-am",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 17,
+      "size": {
+        "reference": [
+          390,
+          1932
+        ],
+        "ours": [
+          390,
+          1932
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "team-am-dark-390.jpg"
+    },
+    {
+      "variant": "team-am",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "team-am-light-1440.jpg"
+    },
+    {
+      "variant": "team-am",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 20,
+      "size": {
+        "reference": [
+          390,
+          1932
+        ],
+        "ours": [
+          390,
+          1932
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "team-am-light-390.jpg"
+    },
+    {
+      "variant": "process-am",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.004,
+      "mismatchedPixels": 47,
+      "size": {
+        "reference": [
+          1440,
+          772
+        ],
+        "ours": [
+          1440,
+          772
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "process-am-dark-1440.jpg"
+    },
+    {
+      "variant": "process-am",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.006,
+      "mismatchedPixels": 37,
+      "size": {
+        "reference": [
+          390,
+          1535
+        ],
+        "ours": [
+          390,
+          1535
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "process-am-dark-390.jpg"
+    },
+    {
+      "variant": "process-am",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 53,
+      "size": {
+        "reference": [
+          1440,
+          772
+        ],
+        "ours": [
+          1440,
+          772
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "process-am-light-1440.jpg"
+    },
+    {
+      "variant": "process-am",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.01,
+      "mismatchedPixels": 61,
+      "size": {
+        "reference": [
+          390,
+          1535
+        ],
+        "ours": [
+          390,
+          1535
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "process-am-light-390.jpg"
+    },
+    {
+      "variant": "careers-am",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 17,
+      "size": {
+        "reference": [
+          1440,
+          859
+        ],
+        "ours": [
+          1440,
+          859
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "careers-am-dark-1440.jpg"
+    },
+    {
+      "variant": "careers-am",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.01,
+      "mismatchedPixels": 34,
+      "size": {
+        "reference": [
+          390,
+          882
+        ],
+        "ours": [
+          390,
+          882
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "careers-am-dark-390.jpg"
+    },
+    {
+      "variant": "careers-am",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 17,
+      "size": {
+        "reference": [
+          1440,
+          859
+        ],
+        "ours": [
+          1440,
+          859
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "careers-am-light-1440.jpg"
+    },
+    {
+      "variant": "careers-am",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.01,
+      "mismatchedPixels": 34,
+      "size": {
+        "reference": [
+          390,
+          882
+        ],
+        "ours": [
+          390,
+          882
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "careers-am-light-390.jpg"
+    },
+    {
+      "variant": "visit-am",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 30,
+      "size": {
+        "reference": [
+          1440,
+          882
+        ],
+        "ours": [
+          1440,
+          882
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "visit-am-dark-1440.jpg"
+    },
+    {
+      "variant": "visit-am",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.007,
+      "mismatchedPixels": 42,
+      "size": {
+        "reference": [
+          390,
+          1595
+        ],
+        "ours": [
+          390,
+          1595
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "visit-am-dark-390.jpg"
+    },
+    {
+      "variant": "visit-am",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 25,
+      "size": {
+        "reference": [
+          1440,
+          882
+        ],
+        "ours": [
+          1440,
+          882
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "visit-am-light-1440.jpg"
+    },
+    {
+      "variant": "visit-am",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.009,
+      "mismatchedPixels": 56,
+      "size": {
+        "reference": [
+          390,
+          1595
+        ],
+        "ours": [
+          390,
+          1595
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "visit-am-light-390.jpg"
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+{
+  "_note": "Indicative floor plans drawn on a 6-column x 4-row grid. column/row use CSS grid-line syntax (\"1 / 4\" = lines 1 to 4). areaM2 per room.",
+  "grid": {
+    "columns": 6,
+    "rows": 4
+  },
+  "plans": {
+    "studio": [
+      {
+        "name": "Studio living & sleep",
+        "areaM2": 30,
+        "column": "1 / 5",
+        "row": "1 / 4"
+      },
+      {
+        "name": "Kitchenette",
+        "areaM2": 5,
+        "column": "5 / 7",
+        "row": "1 / 2"
+      },
+      {
+        "name": "Bath",
+        "areaM2": 4,
+        "column": "5 / 7",
+        "row": "2 / 3"
+      },
+      {
+        "name": "Wardrobe",
+        "areaM2": 2,
+        "column": "5 / 7",
+        "row": "3 / 4"
+      },
+      {
+        "name": "Balcony",
+        "areaM2": 5,
+        "column": "1 / 7",
+        "row": "4 / 5"
+      }
+    ],
+    "b1": [
+      {
+        "name": "Living & kitchen",
+        "areaM2": 30,
+        "column": "1 / 4",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Bedroom",
+        "areaM2": 16,
+        "column": "4 / 7",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Entry",
+        "areaM2": 4,
+        "column": "1 / 2",
+        "row": "3 / 4"
+      },
+      {
+        "name": "Store",
+        "areaM2": 2,
+        "column": "1 / 2",
+        "row": "4 / 5"
+      },
+      {
+        "name": "Dining",
+        "areaM2": 9,
+        "column": "2 / 4",
+        "row": "3 / 5"
+      },
+      {
+        "name": "Bath",
+        "areaM2": 5,
+        "column": "4 / 5",
+        "row": "3 / 4"
+      },
+      {
+        "name": "Wardrobe",
+        "areaM2": 3,
+        "column": "5 / 7",
+        "row": "3 / 4"
+      },
+      {
+        "name": "Balcony",
+        "areaM2": 5,
+        "column": "4 / 7",
+        "row": "4 / 5"
+      }
+    ],
+    "b2": [
+      {
+        "name": "Living & dining",
+        "areaM2": 36,
+        "column": "1 / 4",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Kitchen",
+        "areaM2": 11,
+        "column": "4 / 5",
+        "row": "1 / 2"
+      },
+      {
+        "name": "Bath",
+        "areaM2": 5,
+        "column": "4 / 5",
+        "row": "2 / 3"
+      },
+      {
+        "name": "Master bedroom",
+        "areaM2": 20,
+        "column": "5 / 7",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Bedroom 2",
+        "areaM2": 14,
+        "column": "1 / 3",
+        "row": "3 / 5"
+      },
+      {
+        "name": "Balcony",
+        "areaM2": 9,
+        "column": "3 / 5",
+        "row": "3 / 5"
+      },
+      {
+        "name": "Ensuite",
+        "areaM2": 5,
+        "column": "5 / 6",
+        "row": "3 / 4"
+      },
+      {
+        "name": "Store",
+        "areaM2": 3,
+        "column": "6 / 7",
+        "row": "3 / 4"
+      },
+      {
+        "name": "Terrace",
+        "areaM2": 8,
+        "column": "5 / 7",
+        "row": "4 / 5"
+      }
+    ],
+    "b3": [
+      {
+        "name": "Living & dining",
+        "areaM2": 42,
+        "column": "1 / 4",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Kitchen",
+        "areaM2": 14,
+        "column": "4 / 5",
+        "row": "1 / 2"
+      },
+      {
+        "name": "Laundry",
+        "areaM2": 4,
+        "column": "4 / 5",
+        "row": "2 / 3"
+      },
+      {
+        "name": "Master bedroom",
+        "areaM2": 24,
+        "column": "5 / 7",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Bedroom 2",
+        "areaM2": 16,
+        "column": "1 / 3",
+        "row": "3 / 5"
+      },
+      {
+        "name": "Bath",
+        "areaM2": 6,
+        "column": "3 / 4",
+        "row": "3 / 4"
+      },
+      {
+        "name": "Ensuite",
+        "areaM2": 6,
+        "column": "4 / 5",
+        "row": "3 / 4"
+      },
+      {
+        "name": "Balcony",
+        "areaM2": 12,
+        "column": "3 / 5",
+        "row": "4 / 5"
+      },
+      {
+        "name": "Bedroom 3",
+        "areaM2": 14,
+        "column": "5 / 7",
+        "row": "3 / 5"
+      }
+    ],
+    "b4": [
+      {
+        "name": "Double-height living",
+        "areaM2": 58,
+        "column": "1 / 4",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Kitchen",
+        "areaM2": 18,
+        "column": "4 / 5",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Master suite",
+        "areaM2": 30,
+        "column": "5 / 7",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Bedroom 2",
+        "areaM2": 18,
+        "column": "1 / 3",
+        "row": "3 / 5"
+      },
+      {
+        "name": "Bedroom 3",
+        "areaM2": 15,
+        "column": "3 / 4",
+        "row": "3 / 5"
+      },
+      {
+        "name": "Bath",
+        "areaM2": 7,
+        "column": "4 / 5",
+        "row": "3 / 4"
+      },
+      {
+        "name": "Study",
+        "areaM2": 9,
+        "column": "4 / 5",
+        "row": "4 / 5"
+      },
+      {
+        "name": "Bedroom 4",
+        "areaM2": 16,
+        "column": "5 / 7",
+        "row": "3 / 5"
+      }
+    ],
+    "ph": [
+      {
+        "name": "Grand living",
+        "areaM2": 64,
+        "column": "1 / 4",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Kitchen",
+        "areaM2": 18,
+        "column": "4 / 5",
+        "row": "1 / 2"
+      },
+      {
+        "name": "Dining",
+        "areaM2": 16,
+        "column": "4 / 5",
+        "row": "2 / 3"
+      },
+      {
+        "name": "Master suite",
+        "areaM2": 38,
+        "column": "5 / 7",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Bedroom 2",
+        "areaM2": 18,
+        "column": "1 / 2",
+        "row": "3 / 5"
+      },
+      {
+        "name": "Bedroom 3",
+        "areaM2": 18,
+        "column": "2 / 3",
+        "row": "3 / 5"
+      },
+      {
+        "name": "Bath",
+        "areaM2": 8,
+        "column": "3 / 4",
+        "row": "3 / 4"
+      },
+      {
+        "name": "Bedroom 4",
+        "areaM2": 16,
+        "column": "3 / 4",
+        "row": "4 / 5"
+      },
+      {
+        "name": "Terrace & pool",
+        "areaM2": 64,
+        "column": "4 / 7",
+        "row": "3 / 5"
+      }
+    ],
+    "vg": [
+      {
+        "name": "Living",
+        "areaM2": 60,
+        "column": "1 / 4",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Dining",
+        "areaM2": 24,
+        "column": "4 / 5",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Kitchen",
+        "areaM2": 22,
+        "column": "5 / 7",
+        "row": "1 / 2"
+      },
+      {
+        "name": "Guest bedroom",
+        "areaM2": 18,
+        "column": "5 / 7",
+        "row": "2 / 3"
+      },
+      {
+        "name": "Family room",
+        "areaM2": 32,
+        "column": "1 / 3",
+        "row": "3 / 5"
+      },
+      {
+        "name": "Guest bath",
+        "areaM2": 6,
+        "column": "3 / 4",
+        "row": "3 / 4"
+      },
+      {
+        "name": "Laundry",
+        "areaM2": 6,
+        "column": "3 / 4",
+        "row": "4 / 5"
+      },
+      {
+        "name": "Terrace & pool deck",
+        "areaM2": 48,
+        "column": "4 / 7",
+        "row": "3 / 5"
+      }
+    ],
+    "vf": [
+      {
+        "name": "Master suite",
+        "areaM2": 42,
+        "column": "1 / 4",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Walk-in",
+        "areaM2": 8,
+        "column": "4 / 5",
+        "row": "1 / 2"
+      },
+      {
+        "name": "Ensuite",
+        "areaM2": 12,
+        "column": "4 / 5",
+        "row": "2 / 3"
+      },
+      {
+        "name": "Bedroom 2",
+        "areaM2": 20,
+        "column": "5 / 7",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Bedroom 3",
+        "areaM2": 18,
+        "column": "1 / 3",
+        "row": "3 / 5"
+      },
+      {
+        "name": "Bath",
+        "areaM2": 6,
+        "column": "3 / 4",
+        "row": "3 / 4"
+      },
+      {
+        "name": "Study",
+        "areaM2": 10,
+        "column": "3 / 4",
+        "row": "4 / 5"
+      },
+      {
+        "name": "Bedroom 4",
+        "areaM2": 20,
+        "column": "4 / 7",
+        "row": "3 / 5"
+      }
+    ],
+    "tg": [
+      {
+        "name": "Living & dining",
+        "areaM2": 38,
+        "column": "1 / 4",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Kitchen",
+        "areaM2": 14,
+        "column": "4 / 5",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Garden terrace",
+        "areaM2": 30,
+        "column": "5 / 7",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Guest WC",
+        "areaM2": 3,
+        "column": "1 / 2",
+        "row": "3 / 4"
+      },
+      {
+        "name": "Store",
+        "areaM2": 3,
+        "column": "1 / 2",
+        "row": "4 / 5"
+      },
+      {
+        "name": "Bedroom 3",
+        "areaM2": 14,
+        "column": "2 / 4",
+        "row": "3 / 5"
+      },
+      {
+        "name": "Parking",
+        "areaM2": 28,
+        "column": "4 / 7",
+        "row": "3 / 5"
+      }
+    ],
+    "tf": [
+      {
+        "name": "Master bedroom",
+        "areaM2": 24,
+        "column": "1 / 4",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Ensuite",
+        "areaM2": 6,
+        "column": "4 / 5",
+        "row": "1 / 2"
+      },
+      {
+        "name": "Walk-in",
+        "areaM2": 5,
+        "column": "4 / 5",
+        "row": "2 / 3"
+      },
+      {
+        "name": "Bedroom 2",
+        "areaM2": 16,
+        "column": "5 / 7",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Family lounge",
+        "areaM2": 20,
+        "column": "1 / 4",
+        "row": "3 / 5"
+      },
+      {
+        "name": "Bath",
+        "areaM2": 6,
+        "column": "4 / 5",
+        "row": "3 / 5"
+      },
+      {
+        "name": "Balcony",
+        "areaM2": 10,
+        "column": "5 / 7",
+        "row": "3 / 5"
+      }
+    ],
+    "off": [
+      {
+        "name": "Open workspace",
+        "areaM2": 260,
+        "column": "1 / 5",
+        "row": "1 / 4"
+      },
+      {
+        "name": "Meeting room",
+        "areaM2": 30,
+        "column": "5 / 7",
+        "row": "1 / 2"
+      },
+      {
+        "name": "Manager office",
+        "areaM2": 24,
+        "column": "5 / 7",
+        "row": "2 / 3"
+      },
+      {
+        "name": "Store",
+        "areaM2": 8,
+        "column": "5 / 6",
+        "row": "3 / 4"
+      },
+      {
+        "name": "Pantry",
+        "areaM2": 10,
+        "column": "6 / 7",
+        "row": "3 / 4"
+      },
+      {
+        "name": "Reception",
+        "areaM2": 28,
+        "column": "1 / 3",
+        "row": "4 / 5"
+      },
+      {
+        "name": "WC",
+        "areaM2": 12,
+        "column": "3 / 4",
+        "row": "4 / 5"
+      },
+      {
+        "name": "Lifts & lobby",
+        "areaM2": 38,
+        "column": "4 / 7",
+        "row": "4 / 5"
+      }
+    ],
+    "osuite": [
+      {
+        "name": "Open office",
+        "areaM2": 62,
+        "column": "1 / 5",
+        "row": "1 / 4"
+      },
+      {
+        "name": "Meeting room",
+        "areaM2": 16,
+        "column": "5 / 7",
+        "row": "1 / 2"
+      },
+      {
+        "name": "Private office",
+        "areaM2": 14,
+        "column": "5 / 7",
+        "row": "2 / 3"
+      },
+      {
+        "name": "Pantry",
+        "areaM2": 6,
+        "column": "5 / 7",
+        "row": "3 / 4"
+      },
+      {
+        "name": "Reception",
+        "areaM2": 14,
+        "column": "1 / 4",
+        "row": "4 / 5"
+      },
+      {
+        "name": "WC",
+        "areaM2": 8,
+        "column": "4 / 7",
+        "row": "4 / 5"
+      }
+    ],
+    "ret": [
+      {
+        "name": "Shop floor",
+        "areaM2": 70,
+        "column": "1 / 5",
+        "row": "1 / 4"
+      },
+      {
+        "name": "Storage",
+        "areaM2": 14,
+        "column": "5 / 7",
+        "row": "1 / 3"
+      },
+      {
+        "name": "Back office",
+        "areaM2": 6,
+        "column": "5 / 7",
+        "row": "3 / 4"
+      },
+      {
+        "name": "Display window",
+        "areaM2": 8,
+        "column": "1 / 5",
+        "row": "4 / 5"
+      },
+      {
+        "name": "WC",
+        "areaM2": 3,
+        "column": "5 / 6",
+        "row": "4 / 5"
+      },
+      {
+        "name": "Service door",
+        "areaM2": 2,
+        "column": "6 / 7",
+        "row": "4 / 5"
+      }
+    ]
+  }
+}

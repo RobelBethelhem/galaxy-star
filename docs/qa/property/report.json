@@ -1,0 +1,1318 @@
+{
+  "page": "property",
+  "design": "Property",
+  "path": "/properties/GS-P-0142",
+  "generatedAt": "2026-11-10T13:05:24.738Z",
+  "passMarkDefault": 0.5,
+  "summary": {
+    "variants": 62,
+    "passing": 62,
+    "review": 0,
+    "domDifferences": 0,
+    "worstMismatchPercent": 0.362
+  },
+  "results": [
+    {
+      "variant": "page",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.048,
+      "mismatchedPixels": 2919,
+      "size": {
+        "reference": [
+          1440,
+          4208
+        ],
+        "ours": [
+          1440,
+          4208
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "page-dark-1440.jpg"
+    },
+    {
+      "variant": "page",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.015,
+      "mismatchedPixels": 387,
+      "size": {
+        "reference": [
+          390,
+          6652
+        ],
+        "ours": [
+          390,
+          6652
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "page-dark-390.jpg"
+    },
+    {
+      "variant": "page",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.046,
+      "mismatchedPixels": 2789,
+      "size": {
+        "reference": [
+          1440,
+          4208
+        ],
+        "ours": [
+          1440,
+          4208
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "page-light-1440.jpg"
+    },
+    {
+      "variant": "page",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.015,
+      "mismatchedPixels": 391,
+      "size": {
+        "reference": [
+          390,
+          6652
+        ],
+        "ours": [
+          390,
+          6652
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "page-light-390.jpg"
+    },
+    {
+      "variant": "body-am",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 66,
+      "size": {
+        "reference": [
+          1280,
+          2817
+        ],
+        "ours": [
+          1280,
+          2817
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "body-am-dark-1440.jpg"
+    },
+    {
+      "variant": "body-am",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 46,
+      "size": {
+        "reference": [
+          390,
+          4345
+        ],
+        "ours": [
+          390,
+          4345
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "body-am-dark-390.jpg"
+    },
+    {
+      "variant": "body-am",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 75,
+      "size": {
+        "reference": [
+          1280,
+          2817
+        ],
+        "ours": [
+          1280,
+          2817
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "body-am-light-1440.jpg"
+    },
+    {
+      "variant": "body-am",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 51,
+      "size": {
+        "reference": [
+          390,
+          4345
+        ],
+        "ours": [
+          390,
+          4345
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "body-am-light-390.jpg"
+    },
+    {
+      "variant": "related-am",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          1440,
+          676
+        ],
+        "ours": [
+          1440,
+          676
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "related-am-dark-1440.jpg"
+    },
+    {
+      "variant": "related-am",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 19,
+      "size": {
+        "reference": [
+          390,
+          1553
+        ],
+        "ours": [
+          390,
+          1553
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "related-am-dark-390.jpg"
+    },
+    {
+      "variant": "related-am",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          1440,
+          676
+        ],
+        "ours": [
+          1440,
+          676
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "related-am-light-1440.jpg"
+    },
+    {
+      "variant": "related-am",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 18,
+      "size": {
+        "reference": [
+          390,
+          1553
+        ],
+        "ours": [
+          390,
+          1553
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "related-am-light-390.jpg"
+    },
+    {
+      "variant": "unit-2bed",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 79,
+      "size": {
+        "reference": [
+          1280,
+          2817
+        ],
+        "ours": [
+          1280,
+          2817
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "unit-2bed-dark-1440.jpg"
+    },
+    {
+      "variant": "unit-2bed",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 52,
+      "size": {
+        "reference": [
+          390,
+          4345
+        ],
+        "ours": [
+          390,
+          4345
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "unit-2bed-dark-390.jpg"
+    },
+    {
+      "variant": "unit-2bed",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 92,
+      "size": {
+        "reference": [
+          1280,
+          2817
+        ],
+        "ours": [
+          1280,
+          2817
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "unit-2bed-light-1440.jpg"
+    },
+    {
+      "variant": "unit-2bed",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 57,
+      "size": {
+        "reference": [
+          390,
+          4345
+        ],
+        "ours": [
+          390,
+          4345
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "unit-2bed-light-390.jpg"
+    },
+    {
+      "variant": "unit-duplex",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 54,
+      "size": {
+        "reference": [
+          1280,
+          2817
+        ],
+        "ours": [
+          1280,
+          2817
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "unit-duplex-dark-1440.jpg"
+    },
+    {
+      "variant": "unit-duplex",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 40,
+      "size": {
+        "reference": [
+          390,
+          4405
+        ],
+        "ours": [
+          390,
+          4405
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "unit-duplex-dark-390.jpg"
+    },
+    {
+      "variant": "unit-duplex",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 60,
+      "size": {
+        "reference": [
+          1280,
+          2817
+        ],
+        "ours": [
+          1280,
+          2817
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "unit-duplex-light-1440.jpg"
+    },
+    {
+      "variant": "unit-duplex",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 49,
+      "size": {
+        "reference": [
+          390,
+          4405
+        ],
+        "ours": [
+          390,
+          4405
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "unit-duplex-light-390.jpg"
+    },
+    {
+      "variant": "unit-penthouse",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.021,
+      "mismatchedPixels": 750,
+      "size": {
+        "reference": [
+          1280,
+          2817
+        ],
+        "ours": [
+          1280,
+          2817
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "unit-penthouse-dark-1440.jpg"
+    },
+    {
+      "variant": "unit-penthouse",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.03,
+      "mismatchedPixels": 520,
+      "size": {
+        "reference": [
+          390,
+          4405
+        ],
+        "ours": [
+          390,
+          4405
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "unit-penthouse-dark-390.jpg"
+    },
+    {
+      "variant": "unit-penthouse",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.021,
+      "mismatchedPixels": 767,
+      "size": {
+        "reference": [
+          1280,
+          2817
+        ],
+        "ours": [
+          1280,
+          2817
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "unit-penthouse-light-1440.jpg"
+    },
+    {
+      "variant": "unit-penthouse",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.031,
+      "mismatchedPixels": 528,
+      "size": {
+        "reference": [
+          390,
+          4405
+        ],
+        "ours": [
+          390,
+          4405
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "unit-penthouse-light-390.jpg"
+    },
+    {
+      "variant": "plan-2bed",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 1,
+      "size": {
+        "reference": [
+          788,
+          646
+        ],
+        "ours": [
+          788,
+          646
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "plan-2bed-dark-1440.jpg"
+    },
+    {
+      "variant": "plan-2bed",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 3,
+      "size": {
+        "reference": [
+          350,
+          682
+        ],
+        "ours": [
+          350,
+          682
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "plan-2bed-dark-390.jpg"
+    },
+    {
+      "variant": "plan-2bed",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 1,
+      "size": {
+        "reference": [
+          788,
+          646
+        ],
+        "ours": [
+          788,
+          646
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "plan-2bed-light-1440.jpg"
+    },
+    {
+      "variant": "plan-2bed",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 2,
+      "size": {
+        "reference": [
+          350,
+          682
+        ],
+        "ours": [
+          350,
+          682
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "plan-2bed-light-390.jpg"
+    },
+    {
+      "variant": "plan-duplex",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 1,
+      "size": {
+        "reference": [
+          788,
+          646
+        ],
+        "ours": [
+          788,
+          646
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "plan-duplex-dark-1440.jpg"
+    },
+    {
+      "variant": "plan-duplex",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 3,
+      "size": {
+        "reference": [
+          350,
+          712
+        ],
+        "ours": [
+          350,
+          712
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "plan-duplex-dark-390.jpg"
+    },
+    {
+      "variant": "plan-duplex",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 1,
+      "size": {
+        "reference": [
+          788,
+          646
+        ],
+        "ours": [
+          788,
+          646
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "plan-duplex-light-1440.jpg"
+    },
+    {
+      "variant": "plan-duplex",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 2,
+      "size": {
+        "reference": [
+          350,
+          712
+        ],
+        "ours": [
+          350,
+          712
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "plan-duplex-light-390.jpg"
+    },
+    {
+      "variant": "plan-penthouse",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.134,
+      "mismatchedPixels": 683,
+      "size": {
+        "reference": [
+          788,
+          646
+        ],
+        "ours": [
+          788,
+          646
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "plan-penthouse-dark-1440.jpg"
+    },
+    {
+      "variant": "plan-penthouse",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.194,
+      "mismatchedPixels": 483,
+      "size": {
+        "reference": [
+          350,
+          712
+        ],
+        "ours": [
+          350,
+          712
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "plan-penthouse-dark-390.jpg"
+    },
+    {
+      "variant": "plan-penthouse",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.134,
+      "mismatchedPixels": 682,
+      "size": {
+        "reference": [
+          788,
+          646
+        ],
+        "ours": [
+          788,
+          646
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "plan-penthouse-light-1440.jpg"
+    },
+    {
+      "variant": "plan-penthouse",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.193,
+      "mismatchedPixels": 482,
+      "size": {
+        "reference": [
+          350,
+          712
+        ],
+        "ours": [
+          350,
+          712
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "plan-penthouse-light-390.jpg"
+    },
+    {
+      "variant": "gallery-thumb",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.339,
+      "mismatchedPixels": 2343,
+      "size": {
+        "reference": [
+          1280,
+          540
+        ],
+        "ours": [
+          1280,
+          540
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "gallery-thumb-dark-1440.jpg"
+    },
+    {
+      "variant": "gallery-thumb",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.142,
+      "mismatchedPixels": 312,
+      "size": {
+        "reference": [
+          390,
+          564
+        ],
+        "ours": [
+          390,
+          564
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "gallery-thumb-dark-390.jpg"
+    },
+    {
+      "variant": "gallery-thumb",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.362,
+      "mismatchedPixels": 2502,
+      "size": {
+        "reference": [
+          1280,
+          540
+        ],
+        "ours": [
+          1280,
+          540
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "gallery-thumb-light-1440.jpg"
+    },
+    {
+      "variant": "gallery-thumb",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.142,
+      "mismatchedPixels": 313,
+      "size": {
+        "reference": [
+          390,
+          564
+        ],
+        "ours": [
+          390,
+          564
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "gallery-thumb-light-390.jpg"
+    },
+    {
+      "variant": "enquiry-view",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 1,
+      "size": {
+        "reference": [
+          380,
+          750
+        ],
+        "ours": [
+          380,
+          750
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-view-dark-1440.jpg"
+    },
+    {
+      "variant": "enquiry-view",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          750
+        ],
+        "ours": [
+          350,
+          750
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-view-dark-390.jpg"
+    },
+    {
+      "variant": "enquiry-view",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          380,
+          750
+        ],
+        "ours": [
+          380,
+          750
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-view-light-1440.jpg"
+    },
+    {
+      "variant": "enquiry-view",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          750
+        ],
+        "ours": [
+          350,
+          750
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-view-light-390.jpg"
+    },
+    {
+      "variant": "enquiry-brochure",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          380,
+          572
+        ],
+        "ours": [
+          380,
+          572
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-brochure-dark-1440.jpg"
+    },
+    {
+      "variant": "enquiry-brochure",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          572
+        ],
+        "ours": [
+          350,
+          572
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-brochure-dark-390.jpg"
+    },
+    {
+      "variant": "enquiry-brochure",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          380,
+          572
+        ],
+        "ours": [
+          380,
+          572
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-brochure-light-1440.jpg"
+    },
+    {
+      "variant": "enquiry-brochure",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          572
+        ],
+        "ours": [
+          350,
+          572
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-brochure-light-390.jpg"
+    },
+    {
+      "variant": "enquiry-errors",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          380,
+          490
+        ],
+        "ours": [
+          380,
+          490
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-errors-dark-1440.jpg"
+    },
+    {
+      "variant": "enquiry-errors",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.013,
+      "mismatchedPixels": 23,
+      "size": {
+        "reference": [
+          350,
+          490
+        ],
+        "ours": [
+          350,
+          490
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-errors-dark-390.jpg"
+    },
+    {
+      "variant": "enquiry-errors",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          380,
+          490
+        ],
+        "ours": [
+          380,
+          490
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-errors-light-1440.jpg"
+    },
+    {
+      "variant": "enquiry-errors",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.012,
+      "mismatchedPixels": 21,
+      "size": {
+        "reference": [
+          350,
+          490
+        ],
+        "ours": [
+          350,
+          490
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-errors-light-390.jpg"
+    },
+    {
+      "variant": "enquiry-sent",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          380,
+          366
+        ],
+        "ours": [
+          380,
+          366
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-sent-dark-1440.jpg"
+    },
+    {
+      "variant": "enquiry-sent",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          366
+        ],
+        "ours": [
+          350,
+          366
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-sent-dark-390.jpg"
+    },
+    {
+      "variant": "enquiry-sent",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          380,
+          366
+        ],
+        "ours": [
+          380,
+          366
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-sent-light-1440.jpg"
+    },
+    {
+      "variant": "enquiry-sent",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          366
+        ],
+        "ours": [
+          350,
+          366
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-sent-light-390.jpg"
+    },
+    {
+      "variant": "enquiry-view-sent",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          380,
+          366
+        ],
+        "ours": [
+          380,
+          366
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-view-sent-dark-1440.jpg"
+    },
+    {
+      "variant": "enquiry-view-sent",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          366
+        ],
+        "ours": [
+          350,
+          366
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-view-sent-dark-390.jpg"
+    },
+    {
+      "variant": "enquiry-view-sent",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          380,
+          366
+        ],
+        "ours": [
+          380,
+          366
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-view-sent-light-1440.jpg"
+    },
+    {
+      "variant": "enquiry-view-sent",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          366
+        ],
+        "ours": [
+          350,
+          366
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "enquiry-view-sent-light-390.jpg"
+    },
+    {
+      "variant": "mbar",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.098,
+      "mismatchedPixels": 322,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "mbar-dark-390.jpg"
+    },
+    {
+      "variant": "mbar",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.098,
+      "mismatchedPixels": 322,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "mbar-light-390.jpg"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Galaxy Star CRM — Menu, about & careers</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../assets/css/crm-tokens.css">
+<link rel="stylesheet" href="../assets/css/crm-ui.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+a{color:var(--k-F3D48C);text-decoration:none}a:hover{color:var(--k-FFE7B0)}
+.lk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1.2fr) 32px;gap:8px;align-items:center;padding:6px 0}
+.lk input,.lk select{min-height:36px;padding:6px 10px;border-radius:9px;border:1px solid var(--k-26326A);background:var(--k-111A3A);color:var(--k-EDF0F7);font:600 12.5px Manrope,sans-serif;width:100%;min-width:0}
+.yr{display:flex;gap:4px;overflow-x:auto;padding-bottom:4px}
+.yr button{min-width:64px;min-height:40px;border-radius:10px;border:1px solid var(--k-26326A);background:var(--k-111A3A);color:var(--k-C9D0E6);font:500 13px Unbounded,Manrope,sans-serif;cursor:pointer}
+.yr button.on{background:var(--k-D9AE5F);border-color:var(--k-D9AE5F);color:var(--k-0A0F24)}
+.mono2{width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:rgb(var(--r-217-174-95) / .12);border:1px solid rgb(var(--r-217-174-95) / .4);color:var(--k-F3D48C);flex:none}
+</style>
+</helmet>
+<div class="{{rootCls}}">
+  <aside class="side" aria-label="CRM navigation">
+    <a href="{{CP.CrmDashboard}}" aria-label="Galaxy Star CRM — dashboard" style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 4px 8px 12px; position: relative"><img class="lg lg-d" src="../assets/brand/gs-lockup-dark.min.png" alt="Galaxy Star Real Estate"><img class="lg lg-l" src="../assets/brand/gs-lockup-light.min.png" alt="Galaxy Star Real Estate"><span style="font-size: 10px; font-weight: 800; letter-spacing: .3em; color: var(--k-8690B0)">CRM · CMS</span></a>
+    <sc-for list="{{nav}}" as="g" hint-placeholder-count="6">
+      <nav class="ng" aria-label="{{g.title}}">
+        <span class="ngt">{{g.title}}</span>
+        <sc-for list="{{g.items}}" as="it" hint-placeholder-count="2">
+          <a class="{{it.cls}}" href="{{it.href}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{it.icon}}"></path></svg><span>{{it.label}}</span><sc-if value="{{it.hasBadge}}" hint-placeholder-val="{{ false }}"><span class="{{it.badgeCls}}">{{it.badge}}</span></sc-if></a>
+        </sc-for>
+      </nav>
+    </sc-for>
+    <div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px; position: relative">
+      <a href="{{CP.Main}}" style="display: flex; gap: 10px; align-items: center; padding: 12px; border-radius: 12px; background: rgb(var(--r-75-227-154) / .06); border: 1px solid rgb(var(--r-75-227-154) / .25); color: var(--k-C9D0E6); font-size: 12px"><span class="live">Live</span><span>Website in sync · view site ↗</span></a>
+      <div style="display: flex; gap: 10px; align-items: center; padding: 10px 8px">
+        <span class="av" style="width: 36px; height: 36px; font-size: 12px">ST</span>
+        <span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><strong style="font-size: 13px">Selam Tesfaye</strong><span class="sub">Sales Manager</span></span>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><span class="sr">Search</span><input type="search" placeholder="Search leads, listings, projects, articles…"><span class="kbd">/</span></label>
+      <button type="button" class="ib" onClick="{{toggleTheme}}" aria-label="{{themeLabel}}"><sc-if value="{{isDarkT}}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg></sc-if><sc-if value="{{isLightT}}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"></path></svg></sc-if></button>
+      <button type="button" class="ib" aria-label="Notifications, 4 unread"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0"></path></svg><span class="dotn"></span></button>
+      <a class="btn btn-gold" href="{{CP.CrmLeads}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>New lead</a>
+    </header>
+
+    <main class="content">
+      <div class="pgh">
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <span class="live">Live on every page</span>
+          <h1>Menu, about &amp; careers</h1>
+          <span class="sub" style="font-size: 13px">The site menu and its dropdowns, the About page, open roles and applications, and meetings booked from the website.</span>
+        </div>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap"><a class="btn btn-ghost" href="{{CP.About}}">View About page ↗</a><button type="button" class="btn btn-gold" onClick="{{publishAll}}">Publish changes</button></div>
+      </div>
+      <div class="tabs2" role="tablist" aria-label="Section"><sc-for list="{{sec}}" as="t" hint-placeholder-count="4"><button type="button" role="tab" aria-selected="{{t.sel}}" class="{{t.cls}}" onClick="{{t.pick}}">{{t.label}}<span class="n">{{t.n}}</span></button></sc-for></div>
+
+      <sc-if value="{{sN}}" hint-placeholder-val="{{ true }}">
+        <div class="split">
+          <section class="l" style="display: flex; flex-direction: column; gap: 16px">
+            <div class="card">
+              <div class="ch"><h2 class="ct">Top menu</h2><span class="sub">Order, visibility and dropdowns · same on every page</span></div>
+              <sc-for list="{{items}}" as="m" hint-placeholder-count="6"><div class="{{m.rowCls}}" style="cursor: default"><span class="mv2"><button type="button" onClick="{{m.up}}" aria-label="{{m.upLabel}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 15l6-6 6 6"></path></svg></button><button type="button" onClick="{{m.down}}" aria-label="{{m.downLabel}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button></span><button type="button" onClick="{{m.pick}}" style="background: none; border: 0; padding: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; flex: 1; display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 14px">{{m.label}}</strong><span class="sub">{{m.sub}}</span></button><span class="{{m.kindCls}}">{{m.kind}}</span><button type="button" class="{{m.visCls}}" onClick="{{m.toggle}}" aria-pressed="{{m.visStr}}" aria-label="{{m.visLabel}}"></button></div></sc-for>
+            </div>
+            <div class="card">
+              <div class="ch"><h2 class="ct">Phone menu quick links</h2><span class="sub">Shown under the main links in the side drawer</span></div>
+              <div style="display: flex; flex-wrap: wrap; gap: 6px"><sc-for list="{{quick}}" as="q" hint-placeholder-count="8"><button type="button" class="{{q.cls}}" onClick="{{q.pick}}" aria-pressed="{{q.sel}}">{{q.label}}</button></sc-for></div>
+            </div>
+          </section>
+          <aside class="r">
+            <section class="card">
+              <div class="ch"><h2 class="ct">{{d.label}} · {{d.kindLong}}</h2></div>
+              <label class="f">Menu label<input type="text" value="{{d.label}}" onChange="{{setLabel}}"></label>
+              <sc-if value="{{d.isDrop}}" hint-placeholder-val="{{ true }}">
+                <div style="display: flex; flex-direction: column; gap: 10px">
+                  <sc-for list="{{d.cols}}" as="c" hint-placeholder-count="2"><div style="display: flex; flex-direction: column; gap: 2px"><strong class="sub" style="font-weight: 800; letter-spacing: .12em; text-transform: uppercase">{{c.title}}</strong><sc-for list="{{c.links}}" as="l" hint-placeholder-count="4"><div class="lk"><label><span class="sr">Label</span><input type="text" value="{{l.label}}" onChange="{{l.setLabel}}"></label><label><span class="sr">Description</span><input type="text" value="{{l.sub}}" onChange="{{l.setSub}}"></label><label><span class="sr">Opens</span><select value="{{l.to}}" onChange="{{l.setTo}}"><option value="props|">Properties · all</option><option value="props|t-apartment">Properties · Apartments</option><option value="props|t-villa">Properties · Villas</option><option value="props|t-townhouse">Properties · Townhouses</option><option value="props|t-penthouse">Properties · Penthouses</option><option value="props|t-office">Properties · Offices &amp; retail</option><option value="props|a-Bole">Properties · Bole</option><option value="props|a-CMC">Properties · CMC</option><option value="props|a-Ayat">Properties · Ayat</option><option value="props|a-Sarbet">Properties · Sarbet</option><option value="projs|s-uc">Projects · Under construction</option><option value="projs|s-rd">Projects · Ready to move</option><option value="projs|s-cs">Projects · Coming soon</option><option value="projs|s-so">Projects · Sold out</option><option value="projs|p-sarbet">Project · Sarbet Heights</option><option value="projs|p-plaza">Project · Galaxy Plaza</option><option value="projs|p-lebu">Project · Lebu Hillside Villas</option><option value="projs|p-summit">Project · Summit Park</option><option value="projs|record">Projects · Delivery record</option><option value="ins|c-market">Insights · Market reports</option><option value="ins|c-guides">Insights · Buyer guides</option><option value="ins|c-diaspora">Insights · Diaspora</option><option value="ins|c-news">Insights · Project news</option><option value="ins|c-press">Insights · Press releases</option><option value="ins|press">Insights · Media kit</option><option value="ins|subscribe">Insights · Monthly brief</option><option value="about|top">About · top</option><option value="about|story">About · Our story</option><option value="about|team">About · Leadership</option><option value="about|process">About · How we build</option><option value="about|careers">About · Careers</option><option value="about|visit">About · Book a meeting</option><option value="main|walk">Home · Walk-through</option><option value="main|contact">Home · Contact</option></select></label><button type="button" class="ib" onClick="{{l.del}}" aria-label="{{l.delLabel}}" style="width: 32px; height: 32px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div></sc-for><button type="button" class="cp" onClick="{{c.add}}" style="align-self: flex-start; margin-top: 4px">+ Add link</button></div></sc-for>
+                  <div class="fg"><label class="f">Photo card title<input type="text" value="{{d.fTitle}}" onChange="{{setFTitle}}"></label><label class="f">Photo card label<input type="text" value="{{d.fKicker}}" onChange="{{setFKicker}}"></label></div>
+                </div>
+              </sc-if>
+              <sc-if value="{{d.isLink}}" hint-placeholder-val="{{ false }}"><span class="sub">A single link. Turn it into a dropdown to add sub-links and a photo card.</span></sc-if>
+            </section>
+            <sc-if value="{{d.isDrop}}" hint-placeholder-val="{{ true }}">
+              <section class="card"><div class="ch"><h2 class="ct">Dropdown preview</h2><span class="sub">Desktop, on hover</span></div>
+                <div class="mm"><sc-for list="{{d.cols}}" as="c" hint-placeholder-count="2"><div><h6>{{c.title}}</h6><sc-for list="{{c.links}}" as="l" hint-placeholder-count="4"><a href="#preview">{{l.label}}<small>{{l.sub}}</small></a></sc-for></div></sc-for><div class="mf2"><img src="{{d.fImg}}" alt=""><span>{{d.fKicker}}</span><b>{{d.fTitle}}</b></div></div>
+              </section>
+            </sc-if>
+          </aside>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{sA}}" hint-placeholder-val="{{ false }}">
+        <div class="split">
+          <section class="l" style="display: flex; flex-direction: column; gap: 16px">
+            <div class="card"><div class="ch"><h2 class="ct">Headline figures</h2><span style="display: flex; gap: 10px; align-items: center"><span class="sub">Calculate from Projects</span><button type="button" class="{{autoCls}}" onClick="{{toggleAuto}}" aria-pressed="{{autoStr}}" aria-label="Calculate figures from Projects"></button></span></div>
+              <div class="fg"><sc-for list="{{figs}}" as="f" hint-placeholder-count="4"><div class="f">{{f.label}}<sc-if value="{{f.ro}}" hint-placeholder-val="{{ true }}"><span style="min-height: 42px; display: flex; align-items: center; padding: 0 12px; border-radius: 10px; border: 1px dashed var(--k-26326A); color: var(--k-EDF0F7); font: 600 14px Manrope, sans-serif; letter-spacing: 0; text-transform: none">{{f.v}} · auto</span></sc-if><sc-if value="{{f.rw}}" hint-placeholder-val="{{ false }}"><input type="text" value="{{f.v}}" onChange="{{f.set}}" aria-label="{{f.label}}"></sc-if></div></sc-for></div>
+              <span class="sub">{{autoNote}}</span>
+            </div>
+            <div class="card"><div class="ch"><h2 class="ct">Timeline</h2><button type="button" class="cp" onClick="{{addYear}}">+ Add year</button></div>
+              <div class="yr" role="tablist" aria-label="Timeline year"><sc-for list="{{years}}" as="y" hint-placeholder-count="8"><button type="button" role="tab" aria-selected="{{y.sel}}" class="{{y.cls}}" onClick="{{y.pick}}">{{y.y}}</button></sc-for></div>
+              <div class="fg"><label class="f">Year<input type="text" value="{{yr.y}}" onChange="{{yr.setY}}"></label><label class="f">Short label<input type="text" value="{{yr.s}}" onChange="{{yr.setS}}"></label><label class="f" style="grid-column: 1 / -1">Title<input type="text" value="{{yr.t}}" onChange="{{yr.setT}}"></label><label class="f" style="grid-column: 1 / -1">Text<textarea value="{{yr.x}}" onChange="{{yr.setX}}"></textarea></label></div>
+            </div>
+          </section>
+          <aside class="r">
+            <section class="card"><div class="ch"><h2 class="ct">Leadership</h2><span class="sub">Names and photos appear when filled</span></div>
+              <sc-for list="{{team}}" as="t" hint-placeholder-count="6"><div style="display: flex; gap: 12px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--k-1C2850)"><span class="mono2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21v-1a7 7 0 0 1 14 0v1"></path></svg></span><span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px"><span class="sub" style="font-weight: 800; color: var(--k-F3D48C)">{{t.role}}</span><label><span class="sr">Name for {{t.role}}</span><input type="text" value="{{t.name}}" onChange="{{t.set}}" placeholder="[Full name]" style="min-height: 34px; padding: 4px 10px; border-radius: 8px; border: 1px solid var(--k-26326A); background: var(--k-111A3A); color: var(--k-EDF0F7); font: 600 13px Manrope, sans-serif; width: 100%"></label></span><span class="{{t.stCls}}">{{t.st}}</span></div></sc-for>
+            </section>
+          </aside>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{sC}}" hint-placeholder-val="{{ false }}">
+        <div style="display: flex; flex-direction: column; gap: 16px">
+          <section class="card"><div class="ch"><h2 class="ct">Open roles</h2><button type="button" class="btn btn-gold" onClick="{{addRole}}">+ Add role</button></div>
+            <div class="tw" style="overflow-x: auto"><table class="tbl" style="width: 100%"><thead><tr><th>Role</th><th>Team</th><th>Location</th><th>Type</th><th>Applicants</th><th>On the site</th></tr></thead><tbody><sc-for list="{{roles}}" as="r" hint-placeholder-count="5"><tr><td><strong>{{r.t}}</strong></td><td>{{r.team}}</td><td>{{r.loc}}</td><td>{{r.type}}</td><td>{{r.n}}</td><td><button type="button" class="{{r.cls}}" onClick="{{r.toggle}}" aria-pressed="{{r.on}}" aria-label="{{r.aria}}"></button></td></tr></sc-for></tbody></table></div>
+          </section>
+          <section class="card"><div class="ch"><h2 class="ct">Applications</h2><span class="sub">From the About page · move candidates through the stages</span></div>
+            <div class="kan"><sc-for list="{{stages}}" as="k" hint-placeholder-count="4"><div class="kc"><div class="kh"><span>{{k.label}}</span><span>{{k.n}}</span></div><sc-for list="{{k.cards}}" as="c" hint-placeholder-count="2"><div class="ki"><strong>{{c.n}}</strong><span class="sub">{{c.role}} · {{c.d}}</span><sc-if value="{{c.canMove}}" hint-placeholder-val="{{ true }}"><button type="button" class="cp" onClick="{{c.move}}" style="align-self: flex-start">Move to {{c.next}} →</button></sc-if></div></sc-for></div></sc-for></div>
+          </section>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{sM}}" hint-placeholder-val="{{ false }}">
+        <section class="card"><div class="ch"><h2 class="ct">Meetings booked on the website</h2><span class="sub">About › Book a meeting · Diaspora › Consultation</span></div>
+          <div class="tw" style="overflow-x: auto"><table class="tbl" style="width: 100%"><thead><tr><th>Visitor</th><th>Topic</th><th>Type</th><th>When</th><th>Advisor</th><th>Status</th><th><span class="sr">Action</span></th></tr></thead><tbody><sc-for list="{{meets}}" as="m" hint-placeholder-count="5"><tr><td><strong>{{m.n}}</strong><br><span class="sub">{{m.id}}</span></td><td>{{m.topic}}</td><td>{{m.type}}</td><td>{{m.when}}</td><td><label><span class="sr">Advisor for {{m.n}}</span><select class="sel" value="{{m.adv}}" onChange="{{m.setAdv}}"><option value="">Unassigned</option><option>Selam T.</option><option>Hana G.</option><option>Yonas K.</option><option>Diaspora desk</option></select></label></td><td><span class="{{m.stCls}}">{{m.st}}</span></td><td><button type="button" class="btn btn-ghost" onClick="{{m.confirm}}">{{m.btn}}</button></td></tr></sc-for></tbody></table></div>
+        </section>
+      </sc-if>
+      <sc-if value="{{hasToast}}" hint-placeholder-val="{{ false }}"><div class="toast" role="status">{{toast}}</div></sc-if>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["dark","light"],"default":"dark","section":"Theme"},"motion":{"editor":"boolean","default":true,"section":"Motion"},"$preview":{"width":1440,"height":1700}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { theme: null, sec: 'n', item: 0, menu: null, quick: { 'Villas': true, 'Apartments': true, 'Under construction': true, 'Coming soon': true, 'Virtual walk-through': true, 'Press releases': true }, auto: true, figs: {}, yr: 5, years: null, team: {}, roles: null, apps: null, meets: {}, toast: '' };
+  }
+  get CPX() {
+    const l = (this.state && this.state.theme ? this.state.theme : (this.props.theme === 'light' ? 'light' : 'dark')) === 'light';
+    const o = {};
+    ['CrmDashboard', 'CrmLeads', 'CrmPipeline', 'CrmLead', 'CrmSchedule', 'CrmInventory', 'CrmListings', 'CrmProjects', 'CrmLeadGen', 'CrmWebsite', 'CrmContent', 'CrmCompany', 'CrmReports', 'Main', 'Properties', 'Projects', 'Property', 'Diaspora', 'Insights', 'About'].forEach((n) => { o[n] = (l ? n + 'Light' : n) + '.dc.html'; });
+    return o;
+  }
+  componentWillUnmount() { clearTimeout(this._tt); }
+  renderVals() {
+    const s = this.state;
+    const THEME = this.state.theme || (this.props.theme === 'light' ? 'light' : 'dark');
+    const CP = this.CPX;
+    const active = 'company';
+    const I = {
+      dash: 'M4 13h6V4H4zM14 20h6v-9h-6zM14 4v4h6V4zM4 20h6v-3H4z',
+      leads: 'M16 20v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M22 20v-1a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8',
+      user: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6',
+      cal: 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4',
+      bld: 'M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3',
+      form: 'M5 4h14v16H5zM9 9h6M9 13h6M9 17h3',
+      mega: 'M3 11v2a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1zM17 8a5 5 0 0 1 0 8',
+      globe: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z',
+      chart: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
+      shield: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z'
+    };
+    const N = (key, label, href, icon, badge, badgeCls) => ({ label, href, icon, cls: 'ni' + (key === active ? ' on' : ''), hasBadge: !!badge, badge: badge || '', badgeCls: badgeCls || 'badge' });
+    const nav = [
+      { title: 'Overview', items: [N('dash', 'Dashboard', CP.CrmDashboard, I.dash)] },
+      { title: 'Sales', items: [N('inbox', 'Leads inbox', CP.CrmLeads, 'M4 13h4l2 3h4l2-3h4M4 13l2-8h12l2 8v6H4z', '18', 'badge'), N('pipe', 'Pipeline', CP.CrmPipeline, I.leads, '12', 'badge g'), N('lead', 'Customers', CP.CrmLead, I.user), N('sched', 'Follow-ups & visits', CP.CrmSchedule, I.cal, '7')] },
+      { title: 'Inventory', items: [N('inv', 'Units & reservations', CP.CrmInventory, I.bld), N('listings', 'Website listings', CP.CrmListings, 'M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z'), N('projects', 'Projects', CP.CrmProjects, 'M4 21V9h7v12M11 13h9v8M2 21h20M6 9V4l9 3M15 7v6')] },
+      { title: 'Marketing', items: [N('gen', 'Lead capture & forms', CP.CrmLeadGen, I.form), N('camp', 'Campaigns & UTM', CP.CrmLeadGen, I.mega)] },
+      { title: 'Website CMS', items: [N('web', 'Home & pages', CP.CrmWebsite, I.globe), N('content', 'Insights & newsroom', CP.CrmContent, 'M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2zM17 9h3v10a2 2 0 0 1-2 2M8 9h5M8 13h5M8 17h3'), N('company', 'Menu, about & careers', CP.CrmCompany, 'M3 8h18v12H3zM8 8V5h8v3M3 13h18')] },
+      { title: 'Admin', items: [N('rep', 'Reports', CP.CrmReports, I.chart), N('roles', 'Users, roles & audit', CP.CrmReports, I.shield)] }
+    ];
+    const IMG = { villa: '../assets/img/gs-villa-pool.jpg', hero: '../assets/img/gs-hero.jpg', tower: '../assets/img/gs-tower.jpg', keys: '../assets/img/gs-keys.jpg' };
+    const K = (label, sub, to) => ({ label, sub, to });
+    const MENU0 = [
+      { label: 'Properties', kind: 'drop', vis: true, img: IMG.villa, fk: '18 listings · live availability', ft: 'Find your home', cols: [{ title: 'Browse by type', links: [K('Apartments', 'Studios to 4 bed duplexes', 'props|t-apartment'), K('Villas', 'Private pools and gardens', 'props|t-villa'), K('Townhouses', 'Gardens and parking for two', 'props|t-townhouse'), K('Penthouses', 'Top-floor terraces', 'props|t-penthouse'), K('Offices & retail', 'Buy or lease', 'props|t-office')] }, { title: 'Popular areas', links: [K('Bole', 'Airport corridor', 'props|a-Bole'), K('CMC', 'Gated family compounds', 'props|a-CMC'), K('Ayat', 'Schools and ring road', 'props|a-Ayat'), K('Sarbet', 'Entry prices from 5.9M', 'props|a-Sarbet'), K('Virtual walk-through', 'Tour a home room by room', 'main|walk')] }] },
+      { label: 'Projects', kind: 'drop', vis: true, img: IMG.hero, fk: 'Launching Jan 2027', ft: 'Summit Park Residences', cols: [{ title: 'By status', links: [K('Under construction', 'Follow progress month by month', 'projs|s-uc'), K('Ready to move', 'Move in this month', 'projs|s-rd'), K('Coming soon', 'Early-bird launch list', 'projs|s-cs'), K('Sold out', 'Delivered and fully sold', 'projs|s-so')] }, { title: 'Featured', links: [K('Sarbet Heights', 'From ETB 5.9M · Q3 2027', 'projs|p-sarbet'), K('Galaxy Plaza Megenagna', 'Homes, offices and retail', 'projs|p-plaza'), K('Lebu Hillside Villas', 'Private pools · Q4 2027', 'projs|p-lebu'), K('Delivery record', '8 of 8 handed over on time', 'projs|record')] }] },
+      { label: 'Diaspora & Investment', kind: 'link', vis: true, cols: [] },
+      { label: 'Insights', kind: 'drop', vis: true, img: IMG.tower, fk: 'Market report · 7 min read', ft: 'Addis Ababa homes market: Q3 2026 review', cols: [{ title: 'Read', links: [K('Market reports', 'Prices, demand and trends', 'ins|c-market'), K('Buyer guides', 'Title, payment plans, off-plan', 'ins|c-guides'), K('Diaspora', 'Buying from abroad', 'ins|c-diaspora'), K('Project news', 'Milestones and site updates', 'ins|c-news')] }, { title: 'Newsroom', links: [K('Press releases', 'Official company announcements', 'ins|c-press'), K('Media kit', 'Logos, photos and fact sheet', 'ins|press'), K('Monthly brief', 'Market news in your inbox', 'ins|subscribe')] }] },
+      { label: 'About', kind: 'drop', vis: true, img: IMG.keys, fk: 'Track record', ft: '8 of 8 projects handed over on time', cols: [{ title: 'Company', links: [K('About Galaxy Star', 'Who we are and what we stand for', 'about|top'), K('Our story', 'From 2017 to today', 'about|story'), K('Leadership', 'The people accountable to you', 'about|team'), K('How we build', 'Seven steps from title to keys', 'about|process')] }, { title: 'Work with us', links: [K('Careers', 'Open roles in Addis Ababa', 'about|careers'), K('Contact & sales gallery', 'Visit, call or WhatsApp', 'main|contact'), K('Book a meeting', 'With an advisor, in person or online', 'about|visit')] }] },
+      { label: 'Contact', kind: 'link', vis: true, cols: [] }
+    ];
+    const menu = s.menu || MENU0;
+    const mi = Math.min(s.item, menu.length - 1);
+    const cur = menu[mi];
+    const toast = (t) => { this.setState({ toast: t }); clearTimeout(this._tt); this._tt = setTimeout(() => this.setState({ toast: '' }), 2600); };
+    const clone = () => JSON.parse(JSON.stringify(menu));
+    const setMenu = (fn) => { const m = clone(); fn(m); this.setState({ menu: m }); };
+    const YEARS0 = [['2017', 'Founded', 'Galaxy Star is founded', 'Founded in Addis Ababa with one rule: never sell a home without a verified title.'], ['2019', 'First ground', 'First groundbreaking in Bole', 'Work begins on Bole Atlas Residences.'], ['2021', 'First keys', 'Bole Atlas handed over on time', 'Our first buyers collect their keys and title documents on the contract date.'], ['2022', 'Gerji', 'Gerji Garden Apartments delivered early', 'Eighty-four apartments, handed over three weeks ahead of schedule.'], ['2024', 'Offices', 'Into offices and family living', 'Kazanchis Business Tower and Ayat Family Residences hand over.'], ['2025', 'Record year', 'Our biggest year of handovers', 'Four projects hand over in the same year, all on time or early.'], ['2026', 'Four sites', 'Building four projects at once', 'Sarbet Heights, Galaxy Plaza, CMC Townhomes and Lebu Villas under construction.'], ['2027', 'Next', 'Summit Park Residences launches', '160 homes around a two-acre private park.']];
+    const years = s.years || YEARS0;
+    const yi = Math.min(s.yr, years.length - 1);
+    const setYear = (k) => (ev) => { const a = years.map((x) => x.slice()); a[yi][k] = ev.target.value; this.setState({ years: a }); };
+    const ROLES0 = [['Sales advisor', 'Sales', 'Bole sales gallery', 'Full-time', 14, true], ['Site engineer', 'Construction', 'Sarbet Heights site', 'Full-time', 9, true], ['Diaspora relationship manager', 'Sales', 'Hybrid · Addis Ababa', 'Full-time', 11, true], ['Digital marketing specialist', 'Marketing', 'Head office', 'Full-time', 23, true], ['Quantity surveyor', 'Construction', 'Head office', 'Contract', 4, true]];
+    const roles = s.roles || ROLES0;
+    const APPS0 = [['[Applicant A]', 'Sales advisor', '1 Nov', 0], ['[Applicant B]', 'Digital marketing specialist', '31 Oct', 0], ['[Applicant C]', 'Site engineer', '29 Oct', 1], ['[Applicant D]', 'Diaspora relationship manager', '27 Oct', 1], ['[Applicant E]', 'Sales advisor', '22 Oct', 2], ['[Applicant F]', 'Quantity surveyor', '15 Oct', 3]];
+    const apps = s.apps || APPS0;
+    const STG = ['New', 'Screening', 'Interview', 'Offer'];
+    const figs = [['Founded', '2017', 'founded'], ['Projects delivered', '8', 'proj'], ['Homes handed over', '532', 'homes'], ['Handed over on time', '8 / 8', 'ontime']];
+    const MEETS = [['Sara Bekele', 'GS-000134', 'Buying from abroad', 'Video call', 'Tue 3 Nov · 16:00'], ['Yared Wolde', 'GS-000122', 'Diaspora consultation', 'Video call', 'Sat 7 Nov · 11:00 GMT'], ['[Company name]', 'GS-000120', 'Partnership or media', 'At the sales gallery', 'Wed 4 Nov · 10:30'], ['Abebe Tadesse', 'GS-000131', 'Buying a home', 'At the sales gallery', 'Thu 5 Nov · 14:00']];
+
+    return {
+      rootCls: 'crm' + (THEME === 'light' ? ' light' : '') + (this.props.motion === false ? ' still' : ''), CP, isLightT: THEME === 'light', isDarkT: THEME !== 'light', themeLabel: THEME === 'light' ? 'Switch to dark theme' : 'Switch to light theme', toggleTheme: () => this.setState({ theme: THEME === 'light' ? 'dark' : 'light' }),
+      nav,
+      sec: [['n', 'Navigation', menu.filter((m) => m.vis).length + ' items'], ['a', 'About page', years.length + ' years'], ['c', 'Careers', apps.length + ' applicants'], ['m', 'Meetings', MEETS.length]].map(([k, label, n]) => ({ label, n, sel: s.sec === k ? 'true' : 'false', cls: s.sec === k ? 'on' : '', pick: () => this.setState({ sec: k }) })),
+      sN: s.sec === 'n', sA: s.sec === 'a', sC: s.sec === 'c', sM: s.sec === 'm',
+      items: menu.map((m, i) => ({ label: m.label, sub: m.kind === 'drop' ? m.cols.reduce((a, c) => a + c.links.length, 0) + ' links in ' + m.cols.length + ' columns + photo card' : 'Single link', kind: m.kind === 'drop' ? 'Dropdown' : 'Link', kindCls: m.kind === 'drop' ? 'cp g' : 'cp', rowCls: 'row' + (i === mi ? ' on' : ''), pick: () => this.setState({ item: i }), up: () => { if (!i) return; setMenu((a) => { const t = a[i - 1]; a[i - 1] = a[i]; a[i] = t; }); this.setState({ item: i - 1 }); }, down: () => { if (i === menu.length - 1) return; setMenu((a) => { const t = a[i + 1]; a[i + 1] = a[i]; a[i] = t; }); this.setState({ item: i + 1 }); }, upLabel: 'Move ' + m.label + ' left', downLabel: 'Move ' + m.label + ' right', visCls: 'sw2' + (m.vis ? ' on' : ''), visStr: m.vis ? 'true' : 'false', visLabel: (m.vis ? 'Hide ' : 'Show ') + m.label, toggle: () => setMenu((a) => { a[i].vis = !a[i].vis; }) })),
+      d: { label: cur.label, kindLong: cur.kind === 'drop' ? 'dropdown' : 'link', isDrop: cur.kind === 'drop', isLink: cur.kind !== 'drop', fTitle: cur.ft || '', fKicker: cur.fk || '', fImg: cur.img || IMG.villa,
+        cols: cur.cols.map((c, ci) => ({ title: c.title, add: () => setMenu((a) => { a[mi].cols[ci].links.push(K('New link', 'Short description', 'props|')); }), links: c.links.map((l, li) => ({ label: l.label, sub: l.sub, to: l.to, delLabel: 'Remove ' + l.label, setLabel: (ev) => setMenu((a) => { a[mi].cols[ci].links[li].label = ev.target.value; }), setSub: (ev) => setMenu((a) => { a[mi].cols[ci].links[li].sub = ev.target.value; }), setTo: (ev) => setMenu((a) => { a[mi].cols[ci].links[li].to = ev.target.value; }), del: () => setMenu((a) => { a[mi].cols[ci].links.splice(li, 1); }) })) })) },
+      setLabel: (ev) => setMenu((a) => { a[mi].label = ev.target.value; }), setFTitle: (ev) => setMenu((a) => { a[mi].ft = ev.target.value; }), setFKicker: (ev) => setMenu((a) => { a[mi].fk = ev.target.value; }),
+      quick: ['Villas', 'Apartments', 'Townhouses', 'Under construction', 'Coming soon', 'Virtual walk-through', 'Press releases', 'Book a meeting'].map((label) => ({ label, sel: s.quick[label] ? 'true' : 'false', cls: 'cp' + (s.quick[label] ? ' on' : ''), pick: () => this.setState({ quick: Object.assign({}, s.quick, { [label]: !s.quick[label] }) }) })),
+      autoCls: 'sw2' + (s.auto ? ' on' : ''), autoStr: s.auto ? 'true' : 'false', toggleAuto: () => this.setState({ auto: !s.auto }),
+      autoNote: s.auto ? 'Projects delivered, homes handed over and on-time handovers update automatically when a project is marked Ready or Sold out.' : 'Manual figures: remember to update them after each handover.',
+      figs: figs.map(([label, v, k]) => ({ label, v: s.figs[k] !== undefined ? s.figs[k] : v, ro: s.auto && k !== 'founded', rw: !(s.auto && k !== 'founded'), set: (ev) => this.setState({ figs: Object.assign({}, s.figs, { [k]: ev.target.value }) }) })),
+      years: years.map((y, i) => ({ y: y[0], sel: i === yi ? 'true' : 'false', cls: i === yi ? 'on' : '', pick: () => this.setState({ yr: i }) })),
+      yr: { y: years[yi][0], s: years[yi][1], t: years[yi][2], x: years[yi][3], setY: setYear(0), setS: setYear(1), setT: setYear(2), setX: setYear(3) },
+      addYear: () => { this.setState({ years: years.concat([['2028', 'Next', 'New milestone', 'Describe what happened.']]), yr: years.length }); },
+      team: ['Founder & Chief Executive', 'Chief Operating Officer', 'Head of Construction', 'Head of Sales & Diaspora', 'Head of Legal & Title', 'Head of Customer Care'].map((role) => { const nm = s.team[role] || ''; return { role, name: nm, st: nm ? 'Ready' : 'Placeholder', stCls: nm ? 'cp ok' : 'cp am', set: (ev) => this.setState({ team: Object.assign({}, s.team, { [role]: ev.target.value }) }) }; }),
+      roles: roles.map((r, i) => ({ t: r[0], team: r[1], loc: r[2], type: r[3], n: r[4], on: r[5] ? 'true' : 'false', cls: 'sw2' + (r[5] ? ' on' : ''), aria: (r[5] ? 'Close ' : 'Open ') + r[0], toggle: () => { const a = roles.map((x) => x.slice()); a[i][5] = !a[i][5]; this.setState({ roles: a }); } })),
+      addRole: () => { this.setState({ roles: roles.concat([['New role', 'Team', 'Addis Ababa', 'Full-time', 0, false]]) }); toast('Draft role added · switch it on to show it on the About page'); },
+      stages: STG.map((label, si) => { const cards = apps.map((a, i) => ({ a, i })).filter((x) => x.a[3] === si); return { label, n: cards.length, cards: cards.map(({ a, i }) => ({ n: a[0], role: a[1], d: a[2], canMove: si < 3, next: STG[si + 1] || '', move: () => { const b = apps.map((x) => x.slice()); b[i][3] = si + 1; this.setState({ apps: b }); toast(a[0] + ' moved to ' + STG[si + 1]); } })) }; }),
+      meets: MEETS.map(([n, id, topic, type, when], i) => { const m = s.meets[i] || {}; const adv = m.adv !== undefined ? m.adv : (i === 1 ? 'Diaspora desk' : ''); const ok = !!m.ok || i === 1; return { n, id, topic, type, when, adv, st: ok ? 'Confirmed' : 'Requested', stCls: ok ? 'cp ok' : 'cp am', btn: ok ? 'Reschedule' : 'Confirm', setAdv: (ev) => this.setState({ meets: Object.assign({}, s.meets, { [i]: Object.assign({}, m, { adv: ev.target.value }) }) }), confirm: () => { this.setState({ meets: Object.assign({}, s.meets, { [i]: Object.assign({}, m, { ok: true, adv: adv || 'Selam T.' }) }) }); toast('Confirmed · WhatsApp sent to ' + n + ' with the meeting link'); } }; }),
+      publishAll: () => toast(s.sec === 'n' ? 'Menu published · live on every page' : s.sec === 'a' ? 'About page published' : s.sec === 'c' ? 'Careers updated on the About page' : 'Saved'),
+      hasToast: !!s.toast, toast: s.toast
+    };
+  }
+}
+</script>
+</body>
+</html>

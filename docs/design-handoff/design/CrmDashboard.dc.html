@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Galaxy Star CRM — Dashboard</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../assets/css/crm-tokens.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:var(--k-070C1F)}
+*{box-sizing:border-box}
+a{color:var(--k-F3D48C);text-decoration:none}a:hover{color:var(--k-FFE7B0)}
+.crm{font-family:Manrope,system-ui,sans-serif;color:var(--k-EDF0F7);background:var(--k-070C1F);min-height:100vh;display:flex;flex-wrap:wrap;font-size:14px}
+.disp{font-family:Unbounded,Manrope,sans-serif}
+.side{flex:1 1 240px;background:var(--k-0A1028);border-right:1px solid var(--k-18224A);padding:20px 14px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.side::before{content:"";position:absolute;inset:0 0 auto 0;height:180px;pointer-events:none;background-image:radial-gradient(1px 1px at 20px 30px,var(--k-FFFFFF),transparent),radial-gradient(1px 1px at 120px 70px,var(--k-CFD8FF),transparent),radial-gradient(1.4px 1.4px at 200px 40px,var(--k-F3D48C),transparent),radial-gradient(1px 1px at 60px 120px,var(--k-FFFFFF),transparent);background-size:240px 160px;opacity:.5;animation:twinkle 4s ease-in-out infinite alternate}
+.ng{display:flex;flex-direction:column;gap:2px;position:relative}
+.ngt{font:800 10px/1 Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--k-7E89AD);padding:10px 12px 8px}
+.ni{display:flex;align-items:center;gap:12px;min-height:40px;padding:0 12px;border-radius:10px;color:var(--k-B7BFD8);font-weight:600;font-size:14px;position:relative;transition:background .2s,color .2s}
+.ni:hover{background:rgb(var(--r-255-255-255) / .05);color:var(--k-EDF0F7)}
+.ni.on{background:linear-gradient(90deg,rgb(var(--r-217-174-95) / .18),rgb(var(--r-217-174-95) / .02));color:var(--k-F3D48C)}
+.ni.on::before{content:"";position:absolute;left:-14px;top:8px;bottom:8px;width:3px;border-radius:0 3px 3px 0;background:var(--k-D9AE5F);box-shadow:0 0 12px rgb(var(--r-217-174-95) / .8)}
+.badge{margin-left:auto;min-width:22px;height:20px;padding:0 6px;border-radius:999px;background:rgb(var(--r-255-138-138) / .14);color:var(--k-FF9C9C);font:800 11px/20px Manrope,sans-serif;text-align:center}
+.badge.g{background:rgb(var(--r-217-174-95) / .16);color:var(--k-F3D48C)}
+.main{flex:999 1 640px;min-width:0;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px clamp(16px,2.5vw,32px);border-bottom:1px solid var(--k-18224A);background:rgb(var(--r-7-12-31) / .88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);position:sticky;top:0;z-index:20}
+.search{flex:1 1 280px;display:flex;align-items:center;gap:10px;height:44px;padding:0 14px;border-radius:12px;background:var(--k-0E1631);border:1px solid var(--k-1C2850);color:var(--k-8690B0)}
+.search input{flex:1;background:none;border:0;color:var(--k-EDF0F7);font:500 14px Manrope,sans-serif;outline:none;min-width:0}
+.search:focus-within{border-color:var(--k-D9AE5F)}
+.kbd{font:700 11px Manrope,sans-serif;color:var(--k-8690B0);border:1px solid var(--k-2A3666);border-radius:6px;padding:3px 6px}
+.content{padding:24px clamp(16px,2.5vw,32px) 48px;display:flex;flex-direction:column;gap:20px}
+.card{background:var(--k-0E1631);border:1px solid var(--k-1C2850);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:16px;min-width:0;position:relative}
+.ch{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ct{margin:0;font-size:15px;font-weight:800}
+.sub{font-size:12px;color:var(--k-8690B0)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border-radius:10px;font:700 13px Manrope,sans-serif;border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:.2s;color:var(--k-EDF0F7)}
+.btn-gold{background:var(--k-D9AE5F);color:var(--k-0A0F24)}.btn-gold:hover{background:var(--k-F3D48C);color:var(--k-0A0F24)}
+.btn-ghost{background:var(--k-111A3A);border-color:var(--k-26326A)}.btn-ghost:hover{border-color:var(--k-D9AE5F);color:var(--k-F3D48C)}
+.ib{width:42px;height:42px;border-radius:12px;border:1px solid var(--k-26326A);background:var(--k-111A3A);color:var(--k-C9D0E6);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;position:relative}
+.ib:hover{border-color:var(--k-D9AE5F);color:var(--k-F3D48C)}
+.dotn{position:absolute;top:8px;right:9px;width:8px;height:8px;border-radius:50%;background:var(--k-FF8A8A);box-shadow:0 0 0 2px var(--k-111A3A)}
+.sel{height:42px;border-radius:12px;border:1px solid var(--k-26326A);background:var(--k-111A3A);color:var(--k-EDF0F7);font:700 13px Manrope,sans-serif;padding:0 12px}
+.seg{display:inline-flex;padding:4px;border-radius:12px;background:var(--k-0A1028);border:1px solid var(--k-1C2850);gap:2px;flex-wrap:wrap}
+.seg button{min-height:34px;padding:0 12px;border:0;border-radius:8px;background:none;color:var(--k-A3ACC6);font:700 12px Manrope,sans-serif;cursor:pointer}
+.seg button.on{background:var(--k-1E2A5A);color:var(--k-F3D48C)}
+.p{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font:800 11px/1.4 Manrope,sans-serif;white-space:nowrap;border:1px solid}
+.p::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.p-new{color:var(--k-9FB0FF);border-color:rgb(var(--r-159-176-255) / .35);background:rgb(var(--r-159-176-255) / .08)}
+.p-con{color:var(--k-7FD3F7);border-color:rgb(var(--r-127-211-247) / .35);background:rgb(var(--r-127-211-247) / .08)}
+.p-qual{color:var(--k-C9A7FF);border-color:rgb(var(--r-201-167-255) / .35);background:rgb(var(--r-201-167-255) / .08)}
+.p-visit{color:var(--k-F3D48C);border-color:rgb(var(--r-243-212-140) / .35);background:rgb(var(--r-243-212-140) / .08)}
+.p-neg{color:var(--k-FFB38A);border-color:rgb(var(--r-255-179-138) / .35);background:rgb(var(--r-255-179-138) / .08)}
+.p-res{color:var(--k-F7C25A);border-color:rgb(var(--r-247-194-90) / .4);background:rgb(var(--r-247-194-90) / .1)}
+.p-sold,.p-ok{color:var(--k-4BE39A);border-color:rgb(var(--r-75-227-154) / .35);background:rgb(var(--r-75-227-154) / .08)}
+.p-lost{color:var(--k-A3ACC6);border-color:rgb(var(--r-163-172-198) / .3);background:rgb(var(--r-163-172-198) / .06)}
+.p-late{color:var(--k-FF9C9C);border-color:rgb(var(--r-255-156-156) / .4);background:rgb(var(--r-255-156-156) / .08)}
+.av{width:28px;height:28px;border-radius:50%;flex:none;font:800 10px Manrope,sans-serif;display:inline-flex;align-items:center;justify-content:center;color:var(--k-0A0F24);background:var(--k-D9AE5F)}
+.av.a2{background:var(--k-9FB0FF)}.av.a3{background:var(--k-4BE39A)}.av.a4{background:var(--k-F7A8C8)}.av.a5{background:var(--k-7FD3F7)}
+.tw{overflow-x:auto;margin:0 -20px;padding:0 20px}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th{font:800 10px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--k-8690B0);text-align:left;padding:10px 12px;border-bottom:1px solid var(--k-1C2850);white-space:nowrap}
+.tbl td{padding:12px;border-bottom:1px solid var(--k-151F44);vertical-align:middle;white-space:nowrap}
+.tbl tr:last-child td{border-bottom:0}
+.tbl tbody tr{transition:background .2s}
+.tbl tbody tr:hover{background:rgb(var(--r-255-255-255) / .025)}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.span2{grid-column:span 2}
+@media (max-width:1100px){.g3{grid-template-columns:minmax(0,1fr)}.span2{grid-column:auto}}
+.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.kpi{background:var(--k-0E1631);border:1px solid var(--k-1C2850);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;position:relative;overflow:hidden;animation:rise .7s cubic-bezier(.2,.7,.2,1) both;transition:border-color .3s,transform .3s;color:var(--k-EDF0F7)}
+.kpi:hover{border-color:rgb(var(--r-217-174-95) / .5);transform:translateY(-2px);color:var(--k-EDF0F7)}
+.kpi::after{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--k-D9AE5F),transparent);transform:translateX(-100%);animation:scan 5s ease-in-out infinite}
+.kl{font:800 11px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--k-8690B0)}
+.kv{font:500 26px/1.1 Unbounded,sans-serif;letter-spacing:-.01em}
+.kd{font-size:12px;font-weight:700;color:var(--k-A3ACC6)}
+.up{color:var(--k-4BE39A)}.down{color:var(--k-FF9C9C)}
+.kpi.alert{border-color:rgb(var(--r-255-156-156) / .45);background:linear-gradient(180deg,rgb(var(--r-255-138-138) / .08),var(--k-0E1631))}
+.qchip{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--k-26326A);background:var(--k-0A1028);color:var(--k-C9D0E6);font-size:12px;font-weight:700;transition:.2s}
+.qchip:hover{border-color:var(--k-D9AE5F);color:var(--k-F3D48C)}
+.chart{position:relative;height:220px;margin-left:34px}
+.gl{position:absolute;left:0;right:0;border-top:1px dashed rgb(var(--r-255-255-255) / .07)}
+.gl span{position:absolute;left:-34px;top:-8px;font-size:11px;color:var(--k-8690B0);width:28px;text-align:right}
+.reveal{position:absolute;inset:0;animation:wipe 1.8s cubic-bezier(.3,.7,.2,1) .2s both}
+.hit{position:absolute;top:0;bottom:0;cursor:crosshair}
+.xh{position:absolute;top:0;bottom:0;width:1px;background:rgb(var(--r-243-212-140) / .5);pointer-events:none}
+.mk{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;box-shadow:0 0 0 2px var(--k-0E1631);pointer-events:none}
+.tip{position:absolute;top:8px;z-index:3;min-width:150px;padding:10px 12px;border-radius:10px;background:var(--k-1A2350);border:1px solid var(--k-2E3A72);box-shadow:0 12px 30px -10px rgb(var(--r-0-0-0) / .7);font-size:12px;display:flex;flex-direction:column;gap:6px;pointer-events:none}
+.sw{display:inline-block;width:10px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.dl{position:absolute;right:-4px;font:800 11px Manrope,sans-serif;transform:translate(100%,-50%);white-space:nowrap;color:var(--k-C9D0E6)}
+.frow{display:grid;grid-template-columns:92px minmax(0,1fr) 70px;gap:12px;align-items:center;font-size:13px;position:relative}
+.ftrack{height:12px;border-radius:0 4px 4px 0;position:relative}
+.fbar{position:absolute;left:0;top:0;bottom:0;border-radius:0 4px 4px 0;transform-origin:left;animation:grow 1.2s cubic-bezier(.2,.7,.2,1) both}
+.frow .tipb{position:absolute;left:104px;bottom:calc(100% + 4px);z-index:3;padding:6px 10px;border-radius:8px;background:var(--k-1A2350);border:1px solid var(--k-2E3A72);font-size:12px;opacity:0;transform:translateY(4px);transition:.2s;pointer-events:none;white-space:nowrap}
+.frow:hover .tipb{opacity:1;transform:none}
+.frow:hover .fbar{filter:brightness(1.2)}
+.stack{display:flex;gap:2px;height:14px;border-radius:4px;overflow:hidden}
+.stack span{display:block;height:100%;transform-origin:left;animation:grow 1.2s cubic-bezier(.2,.7,.2,1) both}
+.fu{display:flex;gap:12px;align-items:flex-start;padding:12px;border-radius:12px;background:var(--k-0A1028);border:1px solid var(--k-18224A);transition:.3s}
+.fu.done{opacity:.55}
+.fu.done .fut{text-decoration:line-through}
+.cb{width:24px;height:24px;flex:none;border-radius:7px;border:1.5px solid var(--k-3A4577);background:none;color:var(--k-0A0F24);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;margin-top:1px}
+.cb.on{background:var(--k-4BE39A);border-color:var(--k-4BE39A)}
+.vis{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--k-151F44)}
+.vis:last-child{border-bottom:0}
+.dateb{width:52px;flex:none;border-radius:12px;background:var(--k-0A1028);border:1px solid var(--k-26326A);display:flex;flex-direction:column;align-items:center;padding:6px 0;gap:2px}
+.dateb b{font:500 18px Unbounded,sans-serif;color:var(--k-F3D48C)}
+.dateb span{font:800 10px Manrope,sans-serif;letter-spacing:.12em;color:var(--k-8690B0);text-transform:uppercase}
+.feed{display:flex;flex-direction:column;gap:10px}
+.fi{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.5;color:var(--k-C9D0E6)}
+.fi i{width:8px;height:8px;border-radius:50%;margin-top:6px;flex:none;background:var(--k-3A4577)}
+.fi.first{animation:slidein .7s cubic-bezier(.2,.7,.2,1) both;color:var(--k-EDF0F7)}
+.fi.first i{background:var(--k-4BE39A);animation:pulseGr 1.6s infinite}
+.live{display:inline-flex;align-items:center;gap:6px;font:800 11px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--k-4BE39A)}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--k-4BE39A);animation:pulseGr 1.6s infinite}
+.banner{display:flex;gap:12px;align-items:center;padding:12px 16px;border-radius:12px;background:rgb(var(--r-159-176-255) / .08);border:1px solid rgb(var(--r-159-176-255) / .3);color:var(--k-C9D2FF);font-size:13px;font-weight:600;animation:rise .5s ease both}
+.minibar{height:6px;border-radius:0 3px 3px 0;background:var(--k-B8873A);transform-origin:left;animation:grow 1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes twinkle{from{opacity:.25}to{opacity:.7}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes scan{0%{transform:translateX(-100%)}60%,100%{transform:translateX(100%)}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes slidein{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+@keyframes pulseGr{0%{box-shadow:0 0 0 0 rgb(var(--r-75-227-154) / .7)}100%{box-shadow:0 0 0 8px rgb(var(--r-75-227-154) / 0)}}
+.still *,.still *::before,.still *::after{animation:none!important}
+@media (prefers-reduced-motion:reduce){.crm *,.crm *::before,.crm *::after{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div class="{{rootCls}}">
+  <aside class="side" aria-label="CRM navigation">
+    <a href="{{CP.CrmDashboard}}" aria-label="Galaxy Star CRM — dashboard" style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 4px 8px 12px; position: relative"><img class="lg lg-d" src="../assets/brand/gs-lockup-dark.min.png" alt="Galaxy Star Real Estate"><img class="lg lg-l" src="../assets/brand/gs-lockup-light.min.png" alt="Galaxy Star Real Estate"><span style="font-size: 10px; font-weight: 800; letter-spacing: .3em; color: var(--k-8690B0)">CRM · CMS</span></a>
+    <sc-for list="{{nav}}" as="g" hint-placeholder-count="6">
+      <nav class="ng" aria-label="{{g.title}}">
+        <span class="ngt">{{g.title}}</span>
+        <sc-for list="{{g.items}}" as="it" hint-placeholder-count="2">
+          <a class="{{it.cls}}" href="{{it.href}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{it.icon}}"></path></svg><span>{{it.label}}</span><sc-if value="{{it.hasBadge}}" hint-placeholder-val="{{ false }}"><span class="{{it.badgeCls}}">{{it.badge}}</span></sc-if></a>
+        </sc-for>
+      </nav>
+    </sc-for>
+    <div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px; position: relative">
+      <a href="{{CP.Main}}" style="display: flex; gap: 10px; align-items: center; padding: 12px; border-radius: 12px; background: rgb(var(--r-75-227-154) / .06); border: 1px solid rgb(var(--r-75-227-154) / .25); color: var(--k-C9D0E6); font-size: 12px"><span class="live">Live</span><span>Website in sync · view site ↗</span></a>
+      <div style="display: flex; gap: 10px; align-items: center; padding: 10px 8px">
+        <span class="av" style="width: 36px; height: 36px; font-size: 12px">ST</span>
+        <span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><strong style="font-size: 13px">Selam Tesfaye</strong><span class="sub">{{role}}</span></span>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search</span><input type="search" placeholder="Search leads, properties, IDs (GS-000125)…"><span class="kbd">/</span></label>
+      <label style="display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--k-8690B0); font-weight: 700">View as
+        <select class="sel" onChange="{{setRole}}">
+          <option>Sales Manager</option><option>Super Admin</option><option>Sales Agent</option><option>Marketing</option><option>Content Editor</option><option>Viewer / Management</option>
+        </select>
+      </label>
+      <button type="button" class="ib" onClick="{{toggleTheme}}" aria-label="{{themeLabel}}"><sc-if value="{{isDarkT}}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg></sc-if><sc-if value="{{isLightT}}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"></path></svg></sc-if></button>
+      <button type="button" class="ib" aria-label="Notifications, 4 unread"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0"></path></svg><span class="dotn"></span></button>
+      <a class="btn btn-gold" href="{{CP.CrmLead}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>New lead</a>
+    </header>
+
+    <main class="content">
+      <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <span class="live">Live · updated 1 min ago</span>
+          <h1 class="disp" style="margin: 0; font-size: clamp(22px, 2.2vw, 30px); font-weight: 400">Sales command center</h1>
+          <span class="sub" style="font-size: 13px">Sunday 1 November 2026 · All projects · {{rangeLabel}}</span>
+        </div>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center">
+          <div class="seg" role="group" aria-label="Date range">
+            <sc-for list="{{ranges}}" as="r" hint-placeholder-count="4"><button type="button" class="{{r.cls}}" onClick="{{r.pick}}">{{r.label}}</button></sc-for>
+          </div>
+          <a class="btn btn-ghost" href="{{CP.CrmReports}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></svg>Export</a>
+        </div>
+      </div>
+
+      <sc-if value="{{showBanner}}" hint-placeholder-val="{{ false }}">
+        <div class="banner" role="status"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path></svg>{{bannerText}}</div>
+      </sc-if>
+
+      <nav aria-label="Answer in minutes" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+        <span class="sub" style="font-weight: 800; letter-spacing: .12em; text-transform: uppercase; margin-right: 4px">Answer in minutes</span>
+        <a class="qchip" href="#kpis">How many leads?</a>
+        <a class="qchip" href="#sources">Where from?</a>
+        <a class="qchip" href="#top">Which properties?</a>
+        <a class="qchip" href="#team">Who is following up?</a>
+        <a class="qchip" href="#visits">Visits scheduled?</a>
+        <a class="qchip" href="#inventory">Reserved &amp; sold?</a>
+        <a class="qchip" href="{{CP.CrmLeadGen}}">Which campaigns?</a>
+      </nav>
+
+      <section id="kpis" class="kpis" aria-label="Key figures">
+        <sc-for list="{{kpis}}" as="k" hint-placeholder-count="9">
+          <a class="{{k.cls}}" href="{{k.href}}" style="animation-delay: {{k.d}}s">
+            <span class="kl">{{k.label}}</span>
+            <span class="kv" style="color: {{k.color}}">{{k.value}}</span>
+            <span class="kd"><span class="{{k.deltaCls}}">{{k.delta}}</span> {{k.note}}</span>
+          </a>
+        </sc-for>
+      </section>
+
+      <div class="g3">
+        <section class="card span2" aria-labelledby="trend-h">
+          <div class="ch">
+            <div style="display: flex; flex-direction: column; gap: 4px"><h2 id="trend-h" class="ct">New vs qualified leads</h2><span class="sub">Weekly · last 12 weeks · all sources</span></div>
+            <div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap">
+              <span style="font-size: 12px; color: var(--k-C9D0E6); font-weight: 700"><span class="sw" style="background: var(--k-B8873A)"></span>New leads</span>
+              <span style="font-size: 12px; color: var(--k-C9D0E6); font-weight: 700"><span class="sw" style="background: var(--k-6F86F0)"></span>Qualified</span>
+              <div class="seg" role="group" aria-label="View"><button type="button" class="{{chartCls}}" onClick="{{showChart}}">Chart</button><button type="button" class="{{tableCls}}" onClick="{{showTable}}">Table</button></div>
+            </div>
+          </div>
+          <sc-if value="{{isChart}}" hint-placeholder-val="{{ true }}">
+            <div style="padding: 8px 80px 26px 0">
+              <div class="chart" onMouseLeave="{{clearHover}}">
+                <div class="gl" style="top: 0"><span>40</span></div>
+                <div class="gl" style="top: 25%"><span>30</span></div>
+                <div class="gl" style="top: 50%"><span>20</span></div>
+                <div class="gl" style="top: 75%"><span>10</span></div>
+                <div class="gl" style="top: 100%; border-top: 1px solid var(--k-26326A)"><span>0</span></div>
+                <div class="reveal">
+                  <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none" style="position: absolute; inset: 0; overflow: visible" aria-hidden="true">
+                    <polyline points="{{newPts}}" fill="none" stroke="#B8873A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"></polyline>
+                    <polyline points="{{qualPts}}" fill="none" stroke="#6F86F0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"></polyline>
+                  </svg>
+                  <span class="dl" style="top: {{newEnd}}%">New {{newLast}}</span>
+                  <span class="dl" style="top: {{qualEnd}}%">Qualified {{qualLast}}</span>
+                </div>
+                <sc-if value="{{hasHover}}" hint-placeholder-val="{{ false }}">
+                  <div class="xh" style="left: {{hv.x}}%"></div>
+                  <div class="mk" style="left: {{hv.x}}%; top: {{hv.ny}}%; background: var(--k-B8873A)"></div>
+                  <div class="mk" style="left: {{hv.x}}%; top: {{hv.qy}}%; background: var(--k-6F86F0)"></div>
+                  <div class="tip" style="left: {{hv.tx}}%"><strong>{{hv.label}}</strong><span><span class="sw" style="background: var(--k-B8873A)"></span>New leads · {{hv.n}}</span><span><span class="sw" style="background: var(--k-6F86F0)"></span>Qualified · {{hv.q}} ({{hv.rate}}%)</span></div>
+                </sc-if>
+                <sc-for list="{{hits}}" as="h" hint-placeholder-count="12">
+                  <div class="hit" style="left: {{h.l}}%; width: {{h.w}}%" onMouseEnter="{{h.enter}}"></div>
+                </sc-for>
+                <div style="position: absolute; left: 0; right: 0; top: calc(100% + 8px); display: flex; justify-content: space-between; font-size: 11px; color: var(--k-8690B0)">
+                  <span>17 Aug</span><span>31 Aug</span><span>14 Sep</span><span>28 Sep</span><span>12 Oct</span><span>26 Oct</span>
+                </div>
+              </div>
+            </div>
+          </sc-if>
+          <sc-if value="{{isTable}}" hint-placeholder-val="{{ false }}">
+            <div class="tw" style="max-height: 260px; overflow-y: auto">
+              <table class="tbl"><thead><tr><th scope="col">Week of</th><th scope="col">New leads</th><th scope="col">Qualified</th><th scope="col">Rate</th></tr></thead>
+                <tbody><sc-for list="{{weeks}}" as="w" hint-placeholder-count="12"><tr><td>{{w.label}}</td><td>{{w.n}}</td><td>{{w.q}}</td><td>{{w.rate}}%</td></tr></sc-for></tbody>
+              </table>
+            </div>
+          </sc-if>
+        </section>
+
+        <section class="card" aria-labelledby="fun-h">
+          <div class="ch"><div style="display: flex; flex-direction: column; gap: 4px"><h2 id="fun-h" class="ct">Sales funnel</h2><span class="sub">{{rangeLabel}} · stage-to-stage conversion</span></div><a href="{{CP.CrmPipeline}}" style="font-size: 12px; font-weight: 800">Pipeline →</a></div>
+          <div style="display: flex; flex-direction: column; gap: 14px; padding-top: 6px">
+            <sc-for list="{{funnel}}" as="f" hint-placeholder-count="7">
+              <div class="frow">
+                <span style="color: var(--k-C9D0E6); font-weight: 700">{{f.label}}</span>
+                <span class="ftrack"><span class="fbar" style="width: {{f.w}}%; background: var(--k-B8873A); animation-delay: {{f.d}}s"></span></span>
+                <span style="text-align: right"><strong>{{f.v}}</strong> <span class="sub">{{f.conv}}</span></span>
+                <span class="tipb">{{f.label}}: {{f.v}} leads · {{f.full}}</span>
+              </div>
+            </sc-for>
+          </div>
+          <div style="display: flex; justify-content: space-between; padding-top: 12px; border-top: 1px solid var(--k-1C2850); font-size: 12px; color: var(--k-A3ACC6)"><span>Lost this period: <strong style="color: var(--k-EDF0F7)">{{lost}}</strong></span><a href="{{CP.CrmReports}}" style="font-weight: 800">Loss reasons →</a></div>
+        </section>
+      </div>
+
+      <div class="g3">
+        <section id="sources" class="card" aria-labelledby="src-h">
+          <div class="ch"><div style="display: flex; flex-direction: column; gap: 4px"><h2 id="src-h" class="ct">Lead sources</h2><span class="sub">{{rangeLabel}} · leads and qualified rate</span></div><a href="{{CP.CrmLeadGen}}" style="font-size: 12px; font-weight: 800">Attribution →</a></div>
+          <div style="display: flex; flex-direction: column; gap: 12px">
+            <sc-for list="{{sources}}" as="s" hint-placeholder-count="8">
+              <div class="frow" style="grid-template-columns: 96px minmax(0,1fr) 78px">
+                <span style="color: var(--k-C9D0E6); font-weight: 700">{{s.label}}</span>
+                <span class="ftrack"><span class="fbar" style="width: {{s.w}}%; background: var(--k-6F86F0); animation-delay: {{s.d}}s"></span></span>
+                <span style="text-align: right"><strong>{{s.v}}</strong> <span class="sub">· {{s.rate}}%</span></span>
+                <span class="tipb">{{s.label}}: {{s.v}} leads ({{s.share}}% of total) · {{s.q}} qualified</span>
+              </div>
+            </sc-for>
+          </div>
+        </section>
+
+        <section class="card span2" aria-labelledby="rl-h">
+          <div class="ch"><div style="display: flex; flex-direction: column; gap: 4px"><h2 id="rl-h" class="ct">Recent leads</h2><span class="sub">Website enquiries arrive here automatically with property, source and campaign</span></div><a href="{{CP.CrmPipeline}}" style="font-size: 12px; font-weight: 800">All leads →</a></div>
+          <div class="tw">
+            <table class="tbl">
+              <thead><tr><th scope="col">Lead</th><th scope="col">Interested in</th><th scope="col">Source</th><th scope="col">Agent</th><th scope="col">Status</th><th scope="col">Next follow-up</th></tr></thead>
+              <tbody>
+                <sc-for list="{{recent}}" as="l" hint-placeholder-count="6">
+                  <tr>
+                    <td><a href="{{CP.CrmLead}}" style="display: flex; flex-direction: column; gap: 2px; color: var(--k-EDF0F7)"><strong>{{l.name}}</strong><span class="sub">{{l.id}} · {{l.when}}</span></a></td>
+                    <td style="color: var(--k-C9D0E6)">{{l.prop}}</td>
+                    <td><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700">{{l.src}}</span><span class="sub">{{l.camp}}</span></span></td>
+                    <td><span style="display: inline-flex; gap: 8px; align-items: center"><span class="{{l.avCls}}">{{l.ini}}</span>{{l.agent}}</span></td>
+                    <td><span class="{{l.stCls}}">{{l.status}}</span></td>
+                    <td style="color: {{l.dueColor}}; font-weight: 700">{{l.due}}</td>
+                  </tr>
+                </sc-for>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <div class="g3">
+        <section class="card" aria-labelledby="fu-h">
+          <div class="ch"><div style="display: flex; flex-direction: column; gap: 4px"><h2 id="fu-h" class="ct">Follow-ups due</h2><span class="sub"><span style="color: var(--k-FF9C9C); font-weight: 800">{{overdueCount}} overdue</span> · {{todayCount}} today</span></div><a href="{{CP.CrmSchedule}}" style="font-size: 12px; font-weight: 800">All tasks →</a></div>
+          <div style="display: flex; flex-direction: column; gap: 8px">
+            <sc-for list="{{tasks}}" as="t" hint-placeholder-count="5">
+              <div class="{{t.cls}}">
+                <button type="button" class="{{t.cbCls}}" onClick="{{t.toggle}}" aria-label="{{t.aria}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></button>
+                <span style="display: flex; flex-direction: column; gap: 4px; flex: 1; min-width: 0"><span class="fut" style="font-weight: 700; font-size: 13px">{{t.title}}</span><span class="sub">{{t.who}} · {{t.agent}}</span></span>
+                <span class="{{t.pCls}}">{{t.due}}</span>
+              </div>
+            </sc-for>
+          </div>
+        </section>
+
+        <section id="visits" class="card" aria-labelledby="vs-h">
+          <div class="ch"><div style="display: flex; flex-direction: column; gap: 4px"><h2 id="vs-h" class="ct">Upcoming site visits</h2><span class="sub">Next 7 days · linked to lead + property + agent</span></div><a href="{{CP.CrmSchedule}}" style="font-size: 12px; font-weight: 800">Calendar →</a></div>
+          <div>
+            <sc-for list="{{visits}}" as="v" hint-placeholder-count="4">
+              <div class="vis">
+                <span class="dateb"><span>{{v.dow}}</span><b>{{v.day}}</b></span>
+                <span style="display: flex; flex-direction: column; gap: 3px; flex: 1; min-width: 0"><strong style="font-size: 13px">{{v.who}}</strong><span class="sub">{{v.time}} · {{v.prop}}</span><span class="sub">{{v.agent}}</span></span>
+                <span class="{{v.pCls}}">{{v.status}}</span>
+              </div>
+            </sc-for>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="af-h">
+          <div class="ch"><h2 id="af-h" class="ct">Live activity</h2><span class="live">Streaming</span></div>
+          <sc-if value="{{even}}" hint-placeholder-val="{{ true }}">
+            <div class="feed" aria-live="polite">
+              <sc-for list="{{feed}}" as="a" hint-placeholder-count="5"><div class="{{a.cls}}"><i></i><span><strong>{{a.t}}</strong><br><span class="sub">{{a.s}}</span></span></div></sc-for>
+            </div>
+          </sc-if>
+          <sc-if value="{{odd}}" hint-placeholder-val="{{ false }}">
+            <div class="feed" aria-live="polite">
+              <sc-for list="{{feed}}" as="a" hint-placeholder-count="5"><div class="{{a.cls}}"><i></i><span><strong>{{a.t}}</strong><br><span class="sub">{{a.s}}</span></span></div></sc-for>
+            </div>
+          </sc-if>
+        </section>
+      </div>
+
+      <div class="g3">
+        <section id="top" class="card span2" aria-labelledby="tp-h">
+          <div class="ch"><div style="display: flex; flex-direction: column; gap: 4px"><h2 id="tp-h" class="ct">Top performing properties</h2><span class="sub">{{rangeLabel}} · by enquiries</span></div><a href="{{CP.CrmInventory}}" style="font-size: 12px; font-weight: 800">Inventory →</a></div>
+          <div class="tw">
+            <table class="tbl">
+              <thead><tr><th scope="col">Property</th><th scope="col">Status</th><th scope="col">Enquiries</th><th scope="col" style="width: 30%">Share of enquiries</th><th scope="col">Site visits</th><th scope="col">Reserved</th></tr></thead>
+              <tbody>
+                <sc-for list="{{top}}" as="t" hint-placeholder-count="5">
+                  <tr>
+                    <td><strong>{{t.name}}</strong></td>
+                    <td><span class="{{t.pCls}}">{{t.status}}</span></td>
+                    <td><strong>{{t.e}}</strong></td>
+                    <td><div class="minibar" style="width: {{t.w}}%"></div></td>
+                    <td>{{t.v}}</td>
+                    <td>{{t.r}}</td>
+                  </tr>
+                </sc-for>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="inventory" class="card" aria-labelledby="inv-h">
+          <div class="ch"><div style="display: flex; flex-direction: column; gap: 4px"><h2 id="inv-h" class="ct">Inventory status</h2><span class="sub">142 units · same record as the website</span></div></div>
+          <div class="stack" role="img" aria-label="86 available, 21 reserved, 35 sold">
+            <span style="width: 60.6%; background: var(--k-2FA86F)"></span>
+            <span style="width: 14.8%; background: var(--k-D39A2C); animation-delay: .15s"></span>
+            <span style="width: 24.6%; background: var(--k-4A5480); animation-delay: .3s"></span>
+          </div>
+          <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; font-size: 12px">
+            <span style="display: flex; flex-direction: column; gap: 4px"><span style="color: var(--k-A3ACC6)"><span class="sw" style="background: var(--k-2FA86F); width: 8px; height: 8px; border-radius: 2px"></span>Available</span><strong style="font-size: 18px">86</strong></span>
+            <span style="display: flex; flex-direction: column; gap: 4px"><span style="color: var(--k-A3ACC6)"><span class="sw" style="background: var(--k-D39A2C); width: 8px; height: 8px; border-radius: 2px"></span>Reserved</span><strong style="font-size: 18px">21</strong></span>
+            <span style="display: flex; flex-direction: column; gap: 4px"><span style="color: var(--k-A3ACC6)"><span class="sw" style="background: var(--k-4A5480); width: 8px; height: 8px; border-radius: 2px"></span>Sold</span><strong style="font-size: 18px">35</strong></span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 4px; padding-top: 12px; border-top: 1px solid var(--k-1C2850)">
+            <span class="sub" style="font-weight: 800; letter-spacing: .12em; text-transform: uppercase">Latest properties</span>
+            <div class="vis"><span style="flex: 1"><strong style="font-size: 13px">Sarbet Heights · B-0804</strong><br><span class="sub">2 bed · ETB 12.9M · added today</span></span><span class="p p-sold">Available</span></div>
+            <div class="vis"><span style="flex: 1"><strong style="font-size: 13px">Bole Sky · PH-1801</strong><br><span class="sub">Penthouse · ETB 58.5M · yesterday</span></span><span class="p p-sold">Available</span></div>
+            <div class="vis"><span style="flex: 1"><strong style="font-size: 13px">CMC Garden Villas · V-07</strong><br><span class="sub">4 bed villa · ETB 48.0M · 3 days ago</span></span><span class="p p-res">Reserved</span></div>
+          </div>
+        </section>
+      </div>
+
+      <section id="team" class="card" aria-labelledby="tm-h">
+        <div class="ch"><div style="display: flex; flex-direction: column; gap: 4px"><h2 id="tm-h" class="ct">Who is following up?</h2><span class="sub">Active leads, overdue tasks and visits per agent · this week</span></div><a href="{{CP.CrmSchedule}}" style="font-size: 12px; font-weight: 800">Team schedule →</a></div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px">
+          <sc-for list="{{team}}" as="a" hint-placeholder-count="5">
+            <div style="display: flex; flex-direction: column; gap: 12px; padding: 14px; border-radius: 14px; background: var(--k-0A1028); border: 1px solid var(--k-18224A)">
+              <span style="display: flex; gap: 10px; align-items: center"><span class="{{a.avCls}}" style="width: 34px; height: 34px">{{a.ini}}</span><span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 13px">{{a.name}}</strong><span class="sub">{{a.role}}</span></span></span>
+              <span style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; font-size: 11px; color: var(--k-8690B0)">
+                <span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 16px; color: var(--k-EDF0F7)">{{a.leads}}</strong>Leads</span>
+                <span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 16px; color: {{a.odColor}}">{{a.od}}</strong>Overdue</span>
+                <span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 16px; color: var(--k-EDF0F7)">{{a.vis}}</strong>Visits</span>
+              </span>
+            </div>
+          </sc-for>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["dark","light"],"default":"dark","section":"Theme"},"motion":{"editor":"boolean","default":true,"section":"Motion"},"$preview":{"width":1440,"height":2450}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { p: 0, range: 2, role: 'Sales Manager', view: 'chart', hx: -1, tick: 0, done: {} };
+  }
+  componentDidMount() {
+    const start = performance.now();
+    const step = (now) => {
+      const p = Math.min(1, (now - start) / 1400);
+      this.setState({ p });
+      if (p < 1) this._raf = requestAnimationFrame(step);
+    };
+    this._raf = requestAnimationFrame(step);
+    this._iv = setInterval(() => this.setState((s) => ({ tick: s.tick + 1 })), 3600);
+  }
+  componentWillUnmount() { cancelAnimationFrame(this._raf); clearInterval(this._iv); }
+  get CPX() {
+    const l = (this.state && this.state.theme ? this.state.theme : (this.props.theme === 'light' ? 'light' : 'dark')) === 'light';
+    const o = {};
+    ['CrmDashboard', 'CrmLeads', 'CrmPipeline', 'CrmLead', 'CrmSchedule', 'CrmInventory', 'CrmListings', 'CrmProjects', 'CrmLeadGen', 'CrmWebsite', 'CrmContent', 'CrmCompany', 'CrmReports', 'Main', 'Properties', 'Projects', 'Property', 'Diaspora', 'Insights', 'About'].forEach((n) => { o[n] = (l ? n + 'Light' : n) + '.dc.html'; });
+    return o;
+  }
+  renderVals() {
+    const THEME = this.state.theme || (this.props.theme === 'light' ? 'light' : 'dark');
+    const CP = this.CPX;
+    const s = this.state;
+    const I = {
+      dash: 'M4 13h6V4H4zM14 20h6v-9h-6zM14 4v4h6V4zM4 20h6v-3H4z',
+      leads: 'M16 20v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M22 20v-1a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8',
+      user: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6',
+      cal: 'M3 6.5A2.5 2.5 0 0 1 5.5 4h13A2.5 2.5 0 0 1 21 6.5v12a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5zM16 2.5v3M8 2.5v3M3 10h18',
+      bld: 'M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3',
+      grid: 'M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z',
+      form: 'M4 4h16v6H4zM4 14h10v6H4zM18 14v6M15 17h6',
+      mega: 'M3 11v3a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM15 8a5 5 0 0 1 0 8M18 5a9 9 0 0 1 0 14',
+      globe: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18',
+      img: 'M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15.5 9.5h.01',
+      chart: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
+      shield: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4'
+    };
+    const active = 'dash';
+    const N = (key, label, href, icon, badge, badgeCls) => ({ label, href, icon, cls: 'ni' + (key === active ? ' on' : ''), hasBadge: !!badge, badge: badge || '', badgeCls: badgeCls || 'badge' });
+    const nav = [
+      { title: 'Overview', items: [N('dash', 'Dashboard', CP.CrmDashboard, I.dash)] },
+      { title: 'Sales', items: [N('inbox', 'Leads inbox', CP.CrmLeads, 'M4 13h4l2 3h4l2-3h4M4 13l2-8h12l2 8v6H4z', '18', 'badge'), N('pipe', 'Pipeline', CP.CrmPipeline, I.leads, '12', 'badge g'), N('lead', 'Customers', CP.CrmLead, I.user), N('sched', 'Follow-ups & visits', CP.CrmSchedule, I.cal, '7')] },
+      { title: 'Inventory', items: [N('inv', 'Units & reservations', CP.CrmInventory, I.bld), N('listings', 'Website listings', CP.CrmListings, 'M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z'), N('projects', 'Projects', CP.CrmProjects, 'M4 21V9h7v12M11 13h9v8M2 21h20M6 9V4l9 3M15 7v6')] },
+      { title: 'Marketing', items: [N('gen', 'Lead capture & forms', CP.CrmLeadGen, I.form), N('camp', 'Campaigns & UTM', CP.CrmLeadGen, I.mega)] },
+      { title: 'Website CMS', items: [N('web', 'Home & pages', CP.CrmWebsite, I.globe), N('content', 'Insights & newsroom', CP.CrmContent, 'M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2zM17 9h3v10a2 2 0 0 1-2 2M8 9h5M8 13h5M8 17h3'), N('company', 'Menu, about & careers', CP.CrmCompany, 'M3 8h18v12H3zM8 8V5h8v3M3 13h18')] },
+      { title: 'Admin', items: [N('rep', 'Reports', CP.CrmReports, I.chart), N('roles', 'Users, roles & audit', CP.CrmReports, I.shield)] }
+    ];
+    const ranges = [['Today', 0.05], ['7 days', 0.26], ['30 days', 1], ['Quarter', 2.8]];
+    const m = ranges[s.range][1];
+    const ease = 1 - Math.pow(1 - s.p, 3);
+    const sc = (v) => Math.round(v * m);
+    const cnt = (v) => Math.round(v * ease);
+    const tasks0 = [
+      { id: 1, title: 'Call Abel Girma — negotiation follow-up', who: 'GS-000123', agent: 'Yonas K.', due: 'Overdue 1d', late: true },
+      { id: 2, title: 'Send payment schedule', who: 'Bethlehem Assefa · GS-000117', agent: 'Hana G.', due: 'Overdue 2d', late: true },
+      { id: 3, title: 'Confirm site visit time', who: 'Natnael Worku · GS-000119', agent: 'Dawit M.', due: 'Overdue 4h', late: true },
+      { id: 4, title: 'Send Bole Sky brochure', who: 'Meron Alemu · GS-000126', agent: 'Selam T.', due: 'Today 16:30', late: false },
+      { id: 5, title: 'Follow up after viewing', who: 'Hiwot & Samuel Tadesse · GS-000124', agent: 'Hana G.', due: 'Today 17:00', late: false }
+    ];
+    const overdueLeft = tasks0.filter((t) => t.late && !s.done[t.id]).length + 4;
+    const roleLimited = s.role === 'Sales Agent' || s.role === 'Content Editor';
+    const kpiDefs = [
+      { label: 'Total properties', v: 142, fmt: (x) => x, note: '86 available · 21 reserved · 35 sold', delta: '', href: this.CPX.CrmInventory },
+      { label: 'New leads', v: sc(214), fmt: (x) => x, delta: '+18%', note: 'vs previous period', href: this.CPX.CrmPipeline },
+      { label: 'Qualified leads', v: sc(76), fmt: (x) => x, delta: '+9%', note: '35% of new leads', href: this.CPX.CrmPipeline },
+      { label: 'Site visits', v: sc(38), fmt: (x) => x, delta: '', note: '12 upcoming this week', href: this.CPX.CrmSchedule },
+      { label: 'Reservations', v: 21, fmt: (x) => x, delta: '', note: 'active · 3 expire in 7 days', href: this.CPX.CrmInventory },
+      { label: 'Sales', v: sc(9), fmt: (x) => x, delta: '+2', note: 'ETB ' + (214.6 * m).toFixed(1) + 'M completed', href: this.CPX.CrmReports },
+      { label: 'Pipeline value', v: 1420, fmt: (x) => 'ETB ' + (x / 1000).toFixed(2) + 'B', delta: '', note: 'active opportunities', href: this.CPX.CrmPipeline, hide: roleLimited },
+      { label: 'Overdue follow-ups', v: overdueLeft, fmt: (x) => x, delta: '', note: 'need action now →', href: this.CPX.CrmSchedule, alert: true }
+    ];
+    const kpis = kpiDefs.filter((k) => !k.hide).map((k, i) => ({ label: k.label, value: k.fmt(cnt(k.v)), note: k.note, delta: k.delta, deltaCls: k.delta.indexOf('-') === 0 ? 'down' : 'up', href: k.href, cls: 'kpi' + (k.alert ? ' alert' : ''), color: k.alert ? 'var(--k-FF9C9C)' : 'var(--k-EDF0F7)', d: (i * 0.05).toFixed(2) }));
+    const nW = [12, 15, 14, 18, 16, 21, 19, 23, 20, 26, 24, 29];
+    const qW = [4, 5, 5, 7, 6, 8, 7, 9, 8, 10, 9, 12];
+    const wl = ['17 Aug', '24 Aug', '31 Aug', '7 Sep', '14 Sep', '21 Sep', '28 Sep', '5 Oct', '12 Oct', '19 Oct', '26 Oct', '2 Nov'];
+    const X = (i) => (i / (nW.length - 1)) * 100;
+    const Y = (v) => 100 - (v / 40) * 100;
+    const pts = (arr) => arr.map((v, i) => X(i).toFixed(2) + ',' + Y(v).toFixed(2)).join(' ');
+    const hv = s.hx >= 0 ? { x: X(s.hx), ny: Y(nW[s.hx]), qy: Y(qW[s.hx]), tx: Math.min(Math.max(X(s.hx) - 12, 0), 70), label: 'Week of ' + wl[s.hx], n: nW[s.hx], q: qW[s.hx], rate: Math.round((qW[s.hx] / nW[s.hx]) * 100) } : { x: 0, ny: 0, qy: 0, tx: 0 };
+    const fun = [['New', 214], ['Contacted', 168], ['Qualified', 76], ['Site visit', 38], ['Negotiation', 24], ['Reserved', 15], ['Sold', 9]];
+    const funnel = fun.map(([label, v], i) => { const val = sc(v); const prev = i ? sc(fun[i - 1][1]) : 0; const conv = i && prev ? Math.round((val / prev) * 100) + '%' : ''; return { label, v: val, w: Math.max(2, (v / 214) * 100).toFixed(1), conv, full: i ? conv + ' of ' + fun[i - 1][0].toLowerCase() : 'all new enquiries', d: (i * 0.08).toFixed(2) }; });
+    const src = [['Website', 58, 24], ['Facebook', 41, 13], ['Instagram', 37, 12], ['TikTok', 26, 6], ['Google', 22, 10], ['WhatsApp', 18, 8], ['Referral', 8, 5], ['Walk-in / Phone', 4, 2]];
+    const sources = src.map(([label, v, q], i) => ({ label, v: sc(v), q: sc(q), rate: Math.round((q / v) * 100), share: Math.round((v / 214) * 100), w: ((v / 58) * 100).toFixed(1), d: (i * 0.06).toFixed(2) }));
+    const st = { New: 'p p-new', Contacted: 'p p-con', Qualified: 'p p-qual', 'Site visit': 'p p-visit', Negotiation: 'p p-neg', Reserved: 'p p-res', Sold: 'p p-sold', Lost: 'p p-lost' };
+    const recent = [
+      ['GS-000126', 'Meron Alemu', '12 min ago', 'Bole Sky Residences · 3 bed', 'Website', 'Property enquiry form', 'Selam T.', 'ST', 'av', 'New', 'Today 16:30', 'var(--k-F3D48C)'],
+      ['GS-000125', 'Daniel Bekele', '2 h ago', 'Sarbet Heights · 2 bed', 'Instagram', 'Lead Ad · Sky Living', 'Dawit M.', 'DM', 'av a2', 'Contacted', 'Tomorrow 10:00', 'var(--k-C9D0E6)'],
+      ['GS-000124', 'Hiwot & Samuel Tadesse', 'Yesterday', 'CMC Garden Villas', 'Referral', 'Existing customer', 'Hana G.', 'HG', 'av a3', 'Site visit', 'Tue 3 Nov', 'var(--k-C9D0E6)'],
+      ['GS-000123', 'Abel Girma · Washington DC', '3 days ago', 'Bole Sky Penthouse', 'Facebook', 'Diaspora · Lead Ad', 'Yonas K.', 'YK', 'av a4', 'Negotiation', 'Overdue 1 day', 'var(--k-FF9C9C)'],
+      ['GS-000122', 'Ruth Mekonnen', '3 days ago', 'Kazanchis Business Tower', 'Google', 'Search · Office space', 'Liya A.', 'LA', 'av a5', 'Qualified', 'Wed 4 Nov', 'var(--k-C9D0E6)'],
+      ['GS-000121', 'Kidus Haile', '4 days ago', 'Ayat Family Residences', 'TikTok', 'Property video', 'Dawit M.', 'DM', 'av a2', 'Lost', 'Budget · closed', 'var(--k-8690B0)']
+    ].map(([id, name, when, prop, src2, camp, agent, ini, avCls, status, due, dueColor]) => ({ id, name, when, prop, src: src2, camp, agent, ini, avCls, status, stCls: st[status], due, dueColor }));
+    const tasks = tasks0.map((t) => { const d = !!s.done[t.id]; return { ...t, cls: 'fu' + (d ? ' done' : ''), cbCls: 'cb' + (d ? ' on' : ''), pCls: d ? 'p p-ok' : t.late ? 'p p-late' : 'p p-visit', due: d ? 'Done' : t.due, aria: (d ? 'Mark not done: ' : 'Mark done: ') + t.title, toggle: () => this.setState({ done: { ...s.done, [t.id]: !d } }) }; });
+    const feedAll = [
+      ['New lead · website form', 'Bole Sky 3 bed → auto-assigned to Selam T.'],
+      ['Brochure downloaded', 'Sarbet Heights · Instagram Lead Ad · Sky Living'],
+      ['Unit B-1204 reserved', 'by Hana G. · website status set to Reserved'],
+      ['WhatsApp click', 'Bole Sky Penthouse · visitor from Washington DC'],
+      ['Site visit completed', 'CMC Garden Villas · Hiwot & Samuel Tadesse'],
+      ['Follow-up overdue', 'Abel Girma · Yonas K. and manager notified'],
+      ['Virtual consultation booked', 'Diaspora page · Toronto · Thu 5 Nov']
+    ];
+    const off = s.tick % feedAll.length;
+    const feed = [0, 1, 2, 3, 4].map((i) => { const f = feedAll[(off + i) % feedAll.length]; return { t: f[0], s: (i === 0 ? 'just now · ' : (i * 4 + 2) + ' min ago · ') + f[1], cls: 'fi' + (i === 0 ? ' first' : '') }; });
+    const topP = [['Bole Sky Residences', 'Available', 64, 14, 5], ['Sarbet Heights', 'Available', 51, 9, 4], ['Bole Sky Penthouse', 'Available', 33, 6, 2], ['CMC Garden Villas', 'Reserved', 28, 5, 3], ['Kazanchis Business Tower', 'Available', 19, 4, 1]];
+    const top = topP.map(([name, status, e, v, r]) => ({ name, status, pCls: status === 'Reserved' ? 'p p-res' : 'p p-sold', e: sc(e), v: sc(v), r: sc(r), w: ((e / 64) * 100).toFixed(1) }));
+    const team = [['Selam Tesfaye', 'ST', 'av', 'Sales Manager', 18, 1, 3], ['Dawit Mengistu', 'DM', 'av a2', 'Sales Agent', 22, 2, 4], ['Hana Girma', 'HG', 'av a3', 'Sales Agent', 16, 1, 3], ['Yonas Kebede', 'YK', 'av a4', 'Diaspora desk', 14, 3, 2], ['Liya Abebe', 'LA', 'av a5', 'Commercial', 11, 0, 1]].map(([name, ini, avCls, role, leads, od, vis]) => ({ name, ini, avCls, role, leads, od, vis, odColor: od > 1 ? 'var(--k-FF9C9C)' : 'var(--k-EDF0F7)' }));
+    const banners = { 'Sales Agent': 'Sales Agent view — only leads, follow-ups and visits assigned to you are shown. Pipeline value is hidden.', 'Content Editor': 'Content Editor view — sales figures are read-only and customer contact details are masked.', 'Viewer / Management': 'Read-only management view — no edits, exports are logged in the audit trail.', 'Marketing': 'Marketing view — leads, sources and campaigns; reservations are read-only.' };
+    return {
+      rootCls: 'crm' + (THEME === 'light' ? ' light' : '') + (this.props.motion === false ? ' still' : ''), CP, isLightT: THEME === 'light', isDarkT: THEME !== 'light', themeLabel: THEME === 'light' ? 'Switch to dark theme' : 'Switch to light theme', toggleTheme: () => this.setState({ theme: THEME === 'light' ? 'dark' : 'light' }),
+      nav, role: s.role,
+      setRole: (e) => this.setState({ role: e.target.value }),
+      showBanner: !!banners[s.role], bannerText: banners[s.role] || '',
+      ranges: ranges.map(([label], i) => ({ label, cls: i === s.range ? 'on' : '', pick: () => this.setState({ range: i }) })),
+      rangeLabel: ['Today', 'Last 7 days', 'Last 30 days', 'This quarter'][s.range],
+      kpis,
+      isChart: s.view === 'chart', isTable: s.view === 'table',
+      chartCls: s.view === 'chart' ? 'on' : '', tableCls: s.view === 'table' ? 'on' : '',
+      showChart: () => this.setState({ view: 'chart' }), showTable: () => this.setState({ view: 'table' }),
+      newPts: pts(nW), qualPts: pts(qW), newEnd: Y(nW[11]).toFixed(1), qualEnd: Y(qW[11]).toFixed(1), newLast: nW[11], qualLast: qW[11],
+      hits: nW.map((_, i) => ({ l: Math.max(0, X(i) - 100 / 22).toFixed(2), w: (100 / 11).toFixed(2), enter: () => this.setState({ hx: i }) })),
+      clearHover: () => this.setState({ hx: -1 }),
+      hasHover: s.hx >= 0, hv,
+      weeks: nW.map((n, i) => ({ label: wl[i], n, q: qW[i], rate: Math.round((qW[i] / n) * 100) })),
+      funnel, lost: sc(41), sources, recent, tasks,
+      overdueCount: tasks0.filter((t) => t.late && !s.done[t.id]).length, todayCount: tasks0.filter((t) => !t.late && !s.done[t.id]).length,
+      visits: [['Mon', '2', '10:00', 'Daniel Bekele', 'Sarbet Heights · 2 bed', 'Dawit M.', 'Confirmed'], ['Mon', '2', '14:00', 'Natnael Worku', 'Bole Sky · 3 bed', 'Selam T.', 'Scheduled'], ['Tue', '3', '11:30', 'Hiwot & Samuel Tadesse', 'CMC Garden Villas', 'Hana G.', 'Confirmed'], ['Wed', '4', '18:00 · video', 'Abel Girma (DC)', 'Bole Sky Penthouse', 'Yonas K.', 'Scheduled']].map(([dow, day, time, who, prop, agent, status]) => ({ dow, day, time, who, prop, agent, status, pCls: status === 'Confirmed' ? 'p p-ok' : 'p p-new' })),
+      even: s.tick % 2 === 0, odd: s.tick % 2 === 1, feed,
+      top, team
+    };
+  }
+}
+</script>
+</body>
+</html>

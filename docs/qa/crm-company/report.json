@@ -1,0 +1,1044 @@
+{
+  "page": "crm-company",
+  "design": "CrmCompany",
+  "path": "/admin/company",
+  "generatedAt": "2026-11-08T02:12:00.741Z",
+  "passMarkDefault": 0.5,
+  "summary": {
+    "variants": 28,
+    "passing": 28,
+    "review": 20,
+    "domDifferences": 0,
+    "worstMismatchPercent": 0.037
+  },
+  "results": [
+    {
+      "variant": "page",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.023,
+      "mismatchedPixels": 555,
+      "size": {
+        "reference": [
+          1440,
+          1660
+        ],
+        "ours": [
+          1440,
+          1660
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "page-dark-1440.jpg"
+    },
+    {
+      "variant": "page",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.036,
+      "mismatchedPixels": 550,
+      "size": {
+        "reference": [
+          390,
+          3926
+        ],
+        "ours": [
+          390,
+          3926
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "page-dark-390.jpg"
+    },
+    {
+      "variant": "page",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.023,
+      "mismatchedPixels": 557,
+      "size": {
+        "reference": [
+          1440,
+          1660
+        ],
+        "ours": [
+          1440,
+          1660
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "page-light-1440.jpg"
+    },
+    {
+      "variant": "page",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.037,
+      "mismatchedPixels": 563,
+      "size": {
+        "reference": [
+          390,
+          3926
+        ],
+        "ours": [
+          390,
+          3926
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "page-light-390.jpg"
+    },
+    {
+      "variant": "menu-projects",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 47,
+      "size": {
+        "reference": [
+          1199,
+          1445
+        ],
+        "ours": [
+          1199,
+          1445
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "menu-projects-dark-1440.jpg"
+    },
+    {
+      "variant": "menu-projects",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          2537
+        ],
+        "ours": [
+          390,
+          2537
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "menu-projects-dark-390.jpg"
+    },
+    {
+      "variant": "menu-projects",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.007,
+      "mismatchedPixels": 124,
+      "size": {
+        "reference": [
+          1199,
+          1445
+        ],
+        "ours": [
+          1199,
+          1445
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "menu-projects-light-1440.jpg"
+    },
+    {
+      "variant": "menu-projects",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 2,
+      "size": {
+        "reference": [
+          390,
+          2537
+        ],
+        "ours": [
+          390,
+          2537
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "menu-projects-light-390.jpg"
+    },
+    {
+      "variant": "menu-link",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.004,
+      "mismatchedPixels": 47,
+      "size": {
+        "reference": [
+          1199,
+          937
+        ],
+        "ours": [
+          1199,
+          937
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "menu-link-dark-1440.jpg"
+    },
+    {
+      "variant": "menu-link",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          1507
+        ],
+        "ours": [
+          390,
+          1507
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "menu-link-dark-390.jpg"
+    },
+    {
+      "variant": "menu-link",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 55,
+      "size": {
+        "reference": [
+          1199,
+          937
+        ],
+        "ours": [
+          1199,
+          937
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "menu-link-light-1440.jpg"
+    },
+    {
+      "variant": "menu-link",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 2,
+      "size": {
+        "reference": [
+          390,
+          1507
+        ],
+        "ours": [
+          390,
+          1507
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "menu-link-light-390.jpg"
+    },
+    {
+      "variant": "about",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.004,
+      "mismatchedPixels": 41,
+      "size": {
+        "reference": [
+          1199,
+          935
+        ],
+        "ours": [
+          1199,
+          935
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "about-dark-1440.jpg"
+    },
+    {
+      "variant": "about",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          1876
+        ],
+        "ours": [
+          390,
+          1876
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "about-dark-390.jpg"
+    },
+    {
+      "variant": "about",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 58,
+      "size": {
+        "reference": [
+          1199,
+          935
+        ],
+        "ours": [
+          1199,
+          935
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "about-light-1440.jpg"
+    },
+    {
+      "variant": "about",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          1876
+        ],
+        "ours": [
+          390,
+          1876
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "about-light-390.jpg"
+    },
+    {
+      "variant": "about-manual",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 30,
+      "size": {
+        "reference": [
+          1199,
+          918
+        ],
+        "ours": [
+          1199,
+          918
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "about-manual-dark-1440.jpg"
+    },
+    {
+      "variant": "about-manual",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          1859
+        ],
+        "ours": [
+          390,
+          1859
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "about-manual-dark-390.jpg"
+    },
+    {
+      "variant": "about-manual",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 37,
+      "size": {
+        "reference": [
+          1199,
+          918
+        ],
+        "ours": [
+          1199,
+          918
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "about-manual-light-1440.jpg"
+    },
+    {
+      "variant": "about-manual",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          1859
+        ],
+        "ours": [
+          390,
+          1859
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "about-manual-light-390.jpg"
+    },
+    {
+      "variant": "careers",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.004,
+      "mismatchedPixels": 42,
+      "size": {
+        "reference": [
+          1199,
+          977
+        ],
+        "ours": [
+          1199,
+          977
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "careers-dark-1440.jpg"
+    },
+    {
+      "variant": "careers",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          1122
+        ],
+        "ours": [
+          390,
+          1122
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "careers-dark-390.jpg"
+    },
+    {
+      "variant": "careers",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.004,
+      "mismatchedPixels": 49,
+      "size": {
+        "reference": [
+          1199,
+          977
+        ],
+        "ours": [
+          1199,
+          977
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "careers-light-1440.jpg"
+    },
+    {
+      "variant": "careers",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          1122
+        ],
+        "ours": [
+          390,
+          1122
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "careers-light-390.jpg"
+    },
+    {
+      "variant": "meetings",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.004,
+      "mismatchedPixels": 30,
+      "size": {
+        "reference": [
+          1199,
+          660
+        ],
+        "ours": [
+          1199,
+          660
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "meetings-dark-1440.jpg"
+    },
+    {
+      "variant": "meetings",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          771
+        ],
+        "ours": [
+          390,
+          771
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "meetings-dark-390.jpg"
+    },
+    {
+      "variant": "meetings",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 36,
+      "size": {
+        "reference": [
+          1199,
+          660
+        ],
+        "ours": [
+          1199,
+          660
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "meetings-light-1440.jpg"
+    },
+    {
+      "variant": "meetings",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          771
+        ],
+        "ours": [
+          390,
+          771
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "meetings-light-390.jpg"
+    },
+    {
+      "variant": "publish-nothing",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          1199,
+          1587
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "publish-nothing-dark-1440.jpg",
+      "review": true
+    },
+    {
+      "variant": "publish-nothing",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          390,
+          2675
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "publish-nothing-dark-390.jpg",
+      "review": true
+    },
+    {
+      "variant": "publish-nothing",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          1199,
+          1587
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "publish-nothing-light-1440.jpg",
+      "review": true
+    },
+    {
+      "variant": "publish-nothing",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          390,
+          2675
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "publish-nothing-light-390.jpg",
+      "review": true
+    },
+    {
+      "variant": "role-added",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          1199,
+          1031
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "role-added-dark-1440.jpg",
+      "review": true
+    },
+    {
+      "variant": "role-added",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          390,
+          1176
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "role-added-dark-390.jpg",
+      "review": true
+    },
+    {
+      "variant": "role-added",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          1199,
+          1031
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "role-added-light-1440.jpg",
+      "review": true
+    },
+    {
+      "variant": "role-added",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          390,
+          1176
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "role-added-light-390.jpg",
+      "review": true
+    },
+    {
+      "variant": "meetings-data",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          1135,
+          178
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "meetings-data-dark-1440.jpg",
+      "review": true
+    },
+    {
+      "variant": "meetings-data",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          358,
+          207
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "meetings-data-dark-390.jpg",
+      "review": true
+    },
+    {
+      "variant": "meetings-data",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          1135,
+          178
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "meetings-data-light-1440.jpg",
+      "review": true
+    },
+    {
+      "variant": "meetings-data",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          358,
+          207
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "meetings-data-light-390.jpg",
+      "review": true
+    },
+    {
+      "variant": "viewer-view",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          1440,
+          1134
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "viewer-view-dark-1440.jpg",
+      "review": true
+    },
+    {
+      "variant": "viewer-view",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          390,
+          2484
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "viewer-view-dark-390.jpg",
+      "review": true
+    },
+    {
+      "variant": "viewer-view",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          1440,
+          1134
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "viewer-view-light-1440.jpg",
+      "review": true
+    },
+    {
+      "variant": "viewer-view",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          390,
+          2484
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "viewer-view-light-390.jpg",
+      "review": true
+    },
+    {
+      "variant": "card-photo",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          380,
+          1558
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "card-photo-dark-1440.jpg",
+      "review": true
+    },
+    {
+      "variant": "card-photo",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          358,
+          1585
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "card-photo-dark-390.jpg",
+      "review": true
+    },
+    {
+      "variant": "card-photo",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          380,
+          1558
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "card-photo-light-1440.jpg",
+      "review": true
+    },
+    {
+      "variant": "card-photo",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          358,
+          1585
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "card-photo-light-390.jpg",
+      "review": true
+    }
+  ]
+}

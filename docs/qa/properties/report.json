@@ -1,0 +1,1336 @@
+{
+  "page": "properties",
+  "design": "Properties",
+  "path": "/properties",
+  "generatedAt": "2026-11-10T13:17:32.085Z",
+  "passMarkDefault": 0.5,
+  "summary": {
+    "variants": 52,
+    "passing": 36,
+    "review": 6,
+    "domDifferences": 80,
+    "worstMismatchPercent": 0.075
+  },
+  "results": [
+    {
+      "variant": "page",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 54,
+      "size": {
+        "reference": [
+          1440,
+          3167
+        ],
+        "ours": [
+          1440,
+          3167
+        ]
+      },
+      "domDifferences": [
+        "- missing div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[3] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[3] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "page-dark-1440.jpg"
+    },
+    {
+      "variant": "page",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 9,
+      "size": {
+        "reference": [
+          390,
+          6758
+        ],
+        "ours": [
+          390,
+          6758
+        ]
+      },
+      "domDifferences": [
+        "- missing div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[3] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[3] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "page-dark-390.jpg"
+    },
+    {
+      "variant": "page",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 63,
+      "size": {
+        "reference": [
+          1440,
+          3167
+        ],
+        "ours": [
+          1440,
+          3167
+        ]
+      },
+      "domDifferences": [
+        "- missing div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[3] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[3] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "page-light-1440.jpg"
+    },
+    {
+      "variant": "page",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 16,
+      "size": {
+        "reference": [
+          390,
+          6758
+        ],
+        "ours": [
+          390,
+          6758
+        ]
+      },
+      "domDifferences": [
+        "- missing div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[3] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[3] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "page-light-390.jpg"
+    },
+    {
+      "variant": "type-villa",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 37,
+      "size": {
+        "reference": [
+          1440,
+          2151
+        ],
+        "ours": [
+          1440,
+          2151
+        ]
+      },
+      "domDifferences": [
+        "- missing div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "type-villa-dark-1440.jpg"
+    },
+    {
+      "variant": "type-villa",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 3,
+      "size": {
+        "reference": [
+          390,
+          3770
+        ],
+        "ours": [
+          390,
+          3770
+        ]
+      },
+      "domDifferences": [
+        "- missing div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.dark.gs > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "type-villa-dark-390.jpg"
+    },
+    {
+      "variant": "type-villa",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 29,
+      "size": {
+        "reference": [
+          1440,
+          2151
+        ],
+        "ours": [
+          1440,
+          2151
+        ]
+      },
+      "domDifferences": [
+        "- missing div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "type-villa-light-1440.jpg"
+    },
+    {
+      "variant": "type-villa",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          3770
+        ],
+        "ours": [
+          390,
+          3770
+        ]
+      },
+      "domDifferences": [
+        "- missing div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.gs.light > section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "type-villa-light-390.jpg"
+    },
+    {
+      "variant": "more-filters",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 33,
+      "size": {
+        "reference": [
+          1440,
+          419
+        ],
+        "ours": [
+          1440,
+          419
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "more-filters-dark-1440.jpg"
+    },
+    {
+      "variant": "more-filters",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.021,
+      "mismatchedPixels": 74,
+      "size": {
+        "reference": [
+          390,
+          890
+        ],
+        "ours": [
+          390,
+          890
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "more-filters-dark-390.jpg"
+    },
+    {
+      "variant": "more-filters",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.006,
+      "mismatchedPixels": 35,
+      "size": {
+        "reference": [
+          1440,
+          419
+        ],
+        "ours": [
+          1440,
+          419
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "more-filters-light-1440.jpg"
+    },
+    {
+      "variant": "more-filters",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.021,
+      "mismatchedPixels": 72,
+      "size": {
+        "reference": [
+          390,
+          890
+        ],
+        "ours": [
+          390,
+          890
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "more-filters-light-390.jpg"
+    },
+    {
+      "variant": "list-view",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 8,
+      "size": {
+        "reference": [
+          1440,
+          2733
+        ],
+        "ours": [
+          1440,
+          2733
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-list > article.card[1] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-list > article.card[1] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-list > article.card[2] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-list > article.card[2] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-list > article.card[3] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-list > article.card[3] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "list-view-dark-1440.jpg"
+    },
+    {
+      "variant": "list-view",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 6,
+      "size": {
+        "reference": [
+          390,
+          4763
+        ],
+        "ours": [
+          390,
+          4763
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-list > article.card[1] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-list > article.card[1] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-list > article.card[2] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-list > article.card[2] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-list > article.card[3] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-list > article.card[3] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "list-view-dark-390.jpg"
+    },
+    {
+      "variant": "list-view",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 6,
+      "size": {
+        "reference": [
+          1440,
+          2733
+        ],
+        "ours": [
+          1440,
+          2733
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-list > article.card[1] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-list > article.card[1] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-list > article.card[2] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-list > article.card[2] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-list > article.card[3] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-list > article.card[3] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "list-view-light-1440.jpg"
+    },
+    {
+      "variant": "list-view",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 6,
+      "size": {
+        "reference": [
+          390,
+          4763
+        ],
+        "ours": [
+          390,
+          4763
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-list > article.card[1] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-list > article.card[1] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-list > article.card[2] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-list > article.card[2] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-list > article.card[3] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-list > article.card[3] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "list-view-light-390.jpg"
+    },
+    {
+      "variant": "map-view",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          1440,
+          8491
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "map-view-dark-1440.jpg",
+      "review": true
+    },
+    {
+      "variant": "map-view",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          390,
+          8985
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "map-view-dark-390.jpg",
+      "review": true
+    },
+    {
+      "variant": "map-view",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          1440,
+          8491
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "map-view-light-1440.jpg",
+      "review": true
+    },
+    {
+      "variant": "map-view",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          390,
+          8985
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "map-view-light-390.jpg",
+      "review": true
+    },
+    {
+      "variant": "map-hover",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "map-hover-dark-1440.jpg",
+      "review": true
+    },
+    {
+      "variant": "map-hover",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          0,
+          0
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0,
+      "pass": true,
+      "image": "map-hover-light-1440.jpg",
+      "review": true
+    },
+    {
+      "variant": "filters-url",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 13,
+      "size": {
+        "reference": [
+          1440,
+          1235
+        ],
+        "ours": [
+          1440,
+          1235
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "filters-url-dark-1440.jpg"
+    },
+    {
+      "variant": "filters-url",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          2285
+        ],
+        "ours": [
+          390,
+          2285
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "filters-url-dark-390.jpg"
+    },
+    {
+      "variant": "filters-url",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 18,
+      "size": {
+        "reference": [
+          1440,
+          1235
+        ],
+        "ours": [
+          1440,
+          1235
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "filters-url-light-1440.jpg"
+    },
+    {
+      "variant": "filters-url",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          2285
+        ],
+        "ours": [
+          390,
+          2285
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[1] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)",
+        "- missing section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.sec > div.wide.wrap > div[2] > div.res-grid > article.card[2] > div.cbody > div.rule > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "filters-url-light-390.jpg"
+    },
+    {
+      "variant": "compare",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "compare-dark-1440.jpg"
+    },
+    {
+      "variant": "compare",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 8,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "compare-dark-390.jpg"
+    },
+    {
+      "variant": "compare",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 1,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "compare-light-1440.jpg"
+    },
+    {
+      "variant": "compare",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 1,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "compare-light-390.jpg"
+    },
+    {
+      "variant": "compare-tray",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.068,
+      "mismatchedPixels": 877,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "compare-tray-dark-1440.jpg"
+    },
+    {
+      "variant": "compare-tray",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.075,
+      "mismatchedPixels": 974,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "compare-tray-light-1440.jpg"
+    },
+    {
+      "variant": "quick-view",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 11,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "quick-view-dark-1440.jpg"
+    },
+    {
+      "variant": "quick-view",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "quick-view-dark-390.jpg"
+    },
+    {
+      "variant": "quick-view",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 8,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "quick-view-light-1440.jpg"
+    },
+    {
+      "variant": "quick-view",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "quick-view-light-390.jpg"
+    },
+    {
+      "variant": "quick-view-plan",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 8,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "quick-view-plan-dark-1440.jpg"
+    },
+    {
+      "variant": "quick-view-plan",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "quick-view-plan-dark-390.jpg"
+    },
+    {
+      "variant": "quick-view-plan",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 11,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "quick-view-plan-light-1440.jpg"
+    },
+    {
+      "variant": "quick-view-plan",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 2,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "quick-view-plan-light-390.jpg"
+    },
+    {
+      "variant": "quick-view-sent",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "quick-view-sent-dark-1440.jpg"
+    },
+    {
+      "variant": "quick-view-sent",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 22,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "quick-view-sent-light-1440.jpg"
+    },
+    {
+      "variant": "save-search",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 31,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "save-search-dark-1440.jpg"
+    },
+    {
+      "variant": "save-search",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.004,
+      "mismatchedPixels": 13,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "save-search-dark-390.jpg"
+    },
+    {
+      "variant": "save-search",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 35,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "save-search-light-1440.jpg"
+    },
+    {
+      "variant": "save-search",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.004,
+      "mismatchedPixels": 13,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "save-search-light-390.jpg"
+    },
+    {
+      "variant": "empty",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 18,
+      "size": {
+        "reference": [
+          1440,
+          635
+        ],
+        "ours": [
+          1440,
+          635
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "empty-dark-1440.jpg"
+    },
+    {
+      "variant": "empty",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 4,
+      "size": {
+        "reference": [
+          390,
+          762
+        ],
+        "ours": [
+          390,
+          762
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "empty-dark-390.jpg"
+    },
+    {
+      "variant": "empty",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 18,
+      "size": {
+        "reference": [
+          1440,
+          635
+        ],
+        "ours": [
+          1440,
+          635
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "empty-light-1440.jpg"
+    },
+    {
+      "variant": "empty",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 4,
+      "size": {
+        "reference": [
+          390,
+          762
+        ],
+        "ours": [
+          390,
+          762
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "empty-light-390.jpg"
+    },
+    {
+      "variant": "brief-errors",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 12,
+      "size": {
+        "reference": [
+          630,
+          374
+        ],
+        "ours": [
+          630,
+          374
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-errors-dark-1440.jpg"
+    },
+    {
+      "variant": "brief-errors",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          487
+        ],
+        "ours": [
+          350,
+          487
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-errors-dark-390.jpg"
+    },
+    {
+      "variant": "brief-errors",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.008,
+      "mismatchedPixels": 18,
+      "size": {
+        "reference": [
+          630,
+          374
+        ],
+        "ours": [
+          630,
+          374
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-errors-light-1440.jpg"
+    },
+    {
+      "variant": "brief-errors",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          487
+        ],
+        "ours": [
+          350,
+          487
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-errors-light-390.jpg"
+    },
+    {
+      "variant": "brief-sent",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          630,
+          318
+        ],
+        "ours": [
+          630,
+          318
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-sent-dark-1440.jpg"
+    },
+    {
+      "variant": "brief-sent",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          298
+        ],
+        "ours": [
+          350,
+          298
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-sent-dark-390.jpg"
+    },
+    {
+      "variant": "brief-sent",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          630,
+          318
+        ],
+        "ours": [
+          630,
+          318
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-sent-light-1440.jpg"
+    },
+    {
+      "variant": "brief-sent",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          298
+        ],
+        "ours": [
+          350,
+          298
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-sent-light-390.jpg"
+    }
+  ]
+}

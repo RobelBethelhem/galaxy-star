@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Galaxy Star CRM — Website content</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../assets/css/crm-tokens.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Noto+Sans+Ethiopic:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:var(--k-070C1F)}
+*{box-sizing:border-box}
+a{color:var(--k-F3D48C);text-decoration:none}a:hover{color:var(--k-FFE7B0)}
+.crm{font-family:Manrope,system-ui,sans-serif;color:var(--k-EDF0F7);background:var(--k-070C1F);min-height:100vh;display:flex;flex-wrap:wrap;font-size:14px}
+.disp{font-family:Unbounded,Manrope,sans-serif}
+.am{font-family:"Noto Sans Ethiopic",Manrope,sans-serif}
+.side{flex:1 1 240px;background:var(--k-0A1028);border-right:1px solid var(--k-18224A);padding:20px 14px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.side::before{content:"";position:absolute;inset:0 0 auto 0;height:180px;pointer-events:none;background-image:radial-gradient(1px 1px at 20px 30px,var(--k-FFFFFF),transparent),radial-gradient(1px 1px at 120px 70px,var(--k-CFD8FF),transparent),radial-gradient(1.4px 1.4px at 200px 40px,var(--k-F3D48C),transparent),radial-gradient(1px 1px at 60px 120px,var(--k-FFFFFF),transparent);background-size:240px 160px;opacity:.5;animation:twinkle 4s ease-in-out infinite alternate}
+.ng{display:flex;flex-direction:column;gap:2px;position:relative}
+.ngt{font:800 10px/1 Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--k-7E89AD);padding:10px 12px 8px}
+.ni{display:flex;align-items:center;gap:12px;min-height:40px;padding:0 12px;border-radius:10px;color:var(--k-B7BFD8);font-weight:600;font-size:14px;position:relative;transition:background .2s,color .2s}
+.ni:hover{background:rgb(var(--r-255-255-255) / .05);color:var(--k-EDF0F7)}
+.ni.on{background:linear-gradient(90deg,rgb(var(--r-217-174-95) / .18),rgb(var(--r-217-174-95) / .02));color:var(--k-F3D48C)}
+.ni.on::before{content:"";position:absolute;left:-14px;top:8px;bottom:8px;width:3px;border-radius:0 3px 3px 0;background:var(--k-D9AE5F);box-shadow:0 0 12px rgb(var(--r-217-174-95) / .8)}
+.badge{margin-left:auto;min-width:22px;height:20px;padding:0 6px;border-radius:999px;background:rgb(var(--r-255-138-138) / .14);color:var(--k-FF9C9C);font:800 11px/20px Manrope,sans-serif;text-align:center}
+.badge.g{background:rgb(var(--r-217-174-95) / .16);color:var(--k-F3D48C)}
+.main{flex:999 1 640px;min-width:0;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px clamp(16px,2.5vw,32px);border-bottom:1px solid var(--k-18224A);background:rgb(var(--r-7-12-31) / .88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);position:sticky;top:0;z-index:20}
+.content{padding:22px clamp(16px,2.5vw,32px) 48px;display:flex;flex-direction:column;gap:18px;min-width:0}
+.card{background:var(--k-0E1631);border:1px solid var(--k-1C2850);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.ct{margin:0;font-size:15px;font-weight:800}
+.sub{font-size:12px;color:var(--k-8690B0)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 14px;border-radius:10px;font:700 13px Manrope,sans-serif;border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:.2s;color:var(--k-EDF0F7)}
+.btn-gold{background:var(--k-D9AE5F);color:var(--k-0A0F24)}.btn-gold:hover{background:var(--k-F3D48C);color:var(--k-0A0F24)}
+.btn-ghost{background:var(--k-111A3A);border-color:var(--k-26326A)}.btn-ghost:hover{border-color:var(--k-D9AE5F);color:var(--k-F3D48C)}
+.btn-ok{background:rgb(var(--r-75-227-154) / .12);border-color:rgb(var(--r-75-227-154) / .45);color:var(--k-4BE39A)}
+.sel,.inp{height:40px;border-radius:10px;border:1px solid var(--k-26326A);background:var(--k-111A3A);color:var(--k-EDF0F7);font:600 13px Manrope,"Noto Sans Ethiopic",sans-serif;padding:0 10px;width:100%;letter-spacing:0;text-transform:none}
+textarea.inp{height:76px;padding:10px 12px;line-height:1.5;resize:vertical}
+.inp:focus,.sel:focus{outline:none;border-color:var(--k-D9AE5F);box-shadow:0 0 0 3px rgb(var(--r-217-174-95) / .18)}
+.lbl{display:flex;flex-direction:column;gap:6px;font:800 10px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--k-8690B0)}
+.lbl .cnt{float:right;letter-spacing:0;text-transform:none;font-weight:700}
+.seg{display:inline-flex;padding:4px;border-radius:12px;background:var(--k-0A1028);border:1px solid var(--k-1C2850);gap:2px;flex-wrap:wrap}
+.seg button{min-height:32px;padding:0 12px;border:0;border-radius:8px;background:none;color:var(--k-A3ACC6);font:700 12px Manrope,"Noto Sans Ethiopic",sans-serif;cursor:pointer}
+.seg button.on{background:var(--k-1E2A5A);color:var(--k-F3D48C)}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;border-bottom:1px solid var(--k-1C2850)}
+.tabs button{min-height:42px;padding:0 14px;border:0;background:none;color:var(--k-8690B0);font:700 13px Manrope,sans-serif;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button.on{color:var(--k-F3D48C);border-color:var(--k-D9AE5F)}
+.tree{display:flex;flex-direction:column;gap:2px}
+.tn{display:flex;align-items:center;gap:10px;min-height:38px;padding:0 10px;border-radius:9px;color:var(--k-C9D0E6);font-size:13px;font-weight:600;background:none;border:0;text-align:left;cursor:pointer;font-family:Manrope,sans-serif;width:100%}
+.tn:hover{background:rgb(var(--r-255-255-255) / .04)}
+.tn.on{background:rgb(var(--r-217-174-95) / .12);color:var(--k-F3D48C)}
+.tn .c{margin-left:auto;font-size:11px;color:var(--k-8690B0)}
+.sec{display:grid;grid-template-columns:20px minmax(0,1fr) auto auto 40px;gap:12px;align-items:center;padding:10px 12px;border-radius:12px;background:var(--k-0A1028);border:1px solid var(--k-18224A);transition:border-color .2s,background .2s;animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
+.sec:hover{border-color:rgb(var(--r-217-174-95) / .4)}
+.sec.on{border-color:var(--k-D9AE5F);background:rgb(var(--r-217-174-95) / .07)}
+.sec.hidden{opacity:.5}
+.grip{color:var(--k-3A4577);cursor:grab}
+.secbtn{display:flex;flex-direction:column;gap:3px;min-width:0;background:none;border:0;padding:0;text-align:left;color:var(--k-EDF0F7);font-family:Manrope,sans-serif;cursor:pointer;min-height:36px;justify-content:center}
+.secbtn:hover strong{color:var(--k-F3D48C)}
+.srcb{display:inline-flex;align-items:center;gap:5px;padding:3px 8px;border-radius:6px;font-size:11px;font-weight:800;white-space:nowrap}
+.srcb.auto{background:rgb(var(--r-75-227-154) / .08);color:var(--k-4BE39A)}
+.srcb.col{background:rgb(var(--r-159-176-255) / .1);color:var(--k-B9C6FF)}
+.srcb.form{background:rgb(var(--r-217-174-95) / .12);color:var(--k-F3D48C)}
+.srcb.man{background:var(--k-151F44);color:var(--k-C9D0E6)}
+.lang2{display:inline-flex;gap:4px}
+.lang2 span{font:800 10px Manrope,"Noto Sans Ethiopic",sans-serif;padding:3px 6px;border-radius:5px}
+.lang2 .ok{background:rgb(var(--r-75-227-154) / .1);color:var(--k-4BE39A)}
+.lang2 .miss{background:rgb(var(--r-255-156-156) / .1);color:var(--k-FF9C9C)}
+.tog{width:40px;height:24px;border-radius:999px;border:0;background:var(--k-26326A);position:relative;cursor:pointer;padding:0;transition:background .25s}
+.tog::after{content:"";position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:var(--k-EDF0F7);transition:transform .25s}
+.tog.on{background:var(--k-2FA86F)}
+.tog.on::after{transform:translateX(16px)}
+.pv{position:relative;height:200px;border-radius:14px;overflow:hidden;background:var(--k-050816);border:1px solid var(--k-1C2850);display:flex;align-items:center;padding:20px 22px}
+.pv .stars{position:absolute;inset:0;background-image:radial-gradient(1px 1px at 20px 30px,var(--k-FFFFFF),transparent),radial-gradient(1px 1px at 120px 80px,var(--k-CFD8FF),transparent),radial-gradient(1.4px 1.4px at 210px 50px,var(--k-F3D48C),transparent),radial-gradient(1px 1px at 300px 120px,var(--k-FFFFFF),transparent);background-size:340px 170px;opacity:.6;animation:twinkle 4s ease-in-out infinite alternate}
+.pv .orb{position:absolute;right:-40px;top:50%;width:260px;height:260px;margin-top:-130px;border-radius:50%;border:1px solid rgb(var(--r-217-174-95) / .35);transform:perspective(600px) rotateX(70deg);animation:spin3 14s linear infinite}
+.pv .orb::before{content:"";position:absolute;top:-4px;left:50%;width:8px;height:8px;border-radius:50%;background:var(--k-F3D48C);box-shadow:0 0 12px 4px rgb(var(--r-243-212-140) / .6)}
+.pv .tw{position:absolute;bottom:0;background-color:var(--k-0E1838);background-image:linear-gradient(90deg,var(--k-070E28) 2px,transparent 2px),linear-gradient(0deg,var(--k-070E28) 3px,transparent 3px),linear-gradient(180deg,rgb(var(--r-243-212-140) / .6),rgb(var(--r-217-174-95) / .1));background-size:8px 10px,8px 10px,100% 100%;border-radius:3px 3px 0 0}
+.pv.static .orb,.pv.static .stars{animation:none}
+.shine{background:linear-gradient(100deg,var(--k-D9AE5F) 20%,var(--k-FFF1C9) 40%,var(--k-D9AE5F) 60%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+.pbtn{display:inline-flex;align-items:center;min-height:26px;padding:0 10px;border-radius:999px;font:800 10px Manrope,"Noto Sans Ethiopic",sans-serif}
+.colc{display:flex;flex-direction:column;gap:8px;padding:16px;border-radius:14px;background:var(--k-0A1028);border:1px solid var(--k-18224A);color:var(--k-EDF0F7);transition:.25s}
+.colc:hover{border-color:rgb(var(--r-217-174-95) / .45);transform:translateY(-2px);color:var(--k-EDF0F7)}
+.prog{height:6px;border-radius:3px;background:var(--k-1C2850);overflow:hidden}
+.prog span{display:block;height:100%;background:linear-gradient(90deg,var(--k-D9AE5F),var(--k-F3D48C));transition:width .3s}
+.serp{padding:14px;border-radius:12px;background:var(--k-F7F8FB);color:var(--k-1A1A2E);display:flex;flex-direction:column;gap:4px;font-family:Arial,sans-serif}
+.serp .u{font-size:12px;color:var(--k-3A5A40)}
+.serp .t{font-size:17px;color:var(--k-1A3FA0)}
+.serp .d{font-size:13px;color:var(--k-4A4A5A);line-height:1.45}
+.live{display:inline-flex;align-items:center;gap:6px;font:800 11px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--k-4BE39A)}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--k-4BE39A);animation:pulseGr 1.6s infinite}
+@keyframes twinkle{from{opacity:.25}to{opacity:.7}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spin3{to{transform:perspective(600px) rotateX(70deg) rotate(360deg)}}
+@keyframes shine{to{background-position:-220% 0}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes pulseGr{0%{box-shadow:0 0 0 0 rgb(var(--r-75-227-154) / .7)}100%{box-shadow:0 0 0 8px rgb(var(--r-75-227-154) / 0)}}
+.still *,.still *::before,.still *::after{animation:none!important}
+@media (prefers-reduced-motion:reduce){.crm *,.crm *::before,.crm *::after{animation:none!important;transition:none!important}}
+@media (max-width:760px){.sec{grid-template-columns:minmax(0,1fr) auto 40px}.sec .grip,.sec .lang2{display:none}}
+</style>
+</helmet>
+<div class="{{rootCls}}">
+  <aside class="side" aria-label="CRM navigation">
+    <a href="{{CP.CrmDashboard}}" aria-label="Galaxy Star CRM — dashboard" style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 4px 8px 12px; position: relative"><img class="lg lg-d" src="../assets/brand/gs-lockup-dark.min.png" alt="Galaxy Star Real Estate"><img class="lg lg-l" src="../assets/brand/gs-lockup-light.min.png" alt="Galaxy Star Real Estate"><span style="font-size: 10px; font-weight: 800; letter-spacing: .3em; color: var(--k-8690B0)">CRM · CMS</span></a>
+    <sc-for list="{{nav}}" as="g" hint-placeholder-count="6">
+      <nav class="ng" aria-label="{{g.title}}">
+        <span class="ngt">{{g.title}}</span>
+        <sc-for list="{{g.items}}" as="it" hint-placeholder-count="2">
+          <a class="{{it.cls}}" href="{{it.href}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{it.icon}}"></path></svg><span>{{it.label}}</span><sc-if value="{{it.hasBadge}}" hint-placeholder-val="{{ false }}"><span class="{{it.badgeCls}}">{{it.badge}}</span></sc-if></a>
+        </sc-for>
+      </nav>
+    </sc-for>
+    <div style="margin-top: auto; display: flex; gap: 10px; align-items: center; padding: 10px 8px; position: relative">
+      <span style="width: 36px; height: 36px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: var(--k-C9A7FF); color: var(--k-0A0F24); font: 800 12px Manrope, sans-serif">RA</span>
+      <span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 13px">Rahel Assefa</strong><span class="sub">Content Editor</span></span>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <div style="display: flex; flex-direction: column; gap: 2px; flex: 1 1 260px; min-width: 0">
+        <span class="sub" style="font-weight: 800; letter-spacing: .12em; text-transform: uppercase">Website CMS</span>
+        <strong style="font-size: 15px">Home page · {{pubState}}</strong>
+      </div>
+      <div class="seg" role="group" aria-label="Editing language"><button type="button" class="{{enCls}}" onClick="{{toEn}}">English</button><button type="button" class="{{amCls}}" onClick="{{toAm}}">አማርኛ</button></div>
+      <a class="btn btn-ghost" href="{{CP.Main}}">Preview ↗</a>
+      <button type="button" class="{{pubBtnCls}}" onClick="{{publish}}">{{pubLabel}}</button><button type="button" class="ib" onClick="{{toggleTheme}}" aria-label="{{themeLabel}}"><sc-if value="{{isDarkT}}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg></sc-if><sc-if value="{{isLightT}}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"></path></svg></sc-if></button>
+      
+    </header>
+
+    <main class="content">
+      <div class="tabs" role="tablist" aria-label="CMS area">
+        <sc-for list="{{tabs}}" as="t" hint-placeholder-count="6"><button type="button" role="tab" aria-selected="{{t.sel}}" class="{{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-start">
+        <nav class="card" aria-label="Site pages" style="flex: 1 1 220px; padding: 12px; gap: 4px">
+          <span class="sub" style="font-weight: 800; letter-spacing: .14em; text-transform: uppercase; padding: 6px 10px">Pages</span>
+          <div class="tree">
+            <sc-for list="{{pages}}" as="p" hint-placeholder-count="8"><button type="button" class="{{p.cls}}" onClick="{{p.pick}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7zM14 3v5h5"></path></svg>{{p.label}}<span class="c">{{p.c}}</span></button></sc-for>
+          </div>
+          <span class="sub" style="font-weight: 800; letter-spacing: .14em; text-transform: uppercase; padding: 14px 10px 6px">Global</span>
+          <div class="tree">
+            <button type="button" class="tn">Header &amp; navigation</button>
+            <button type="button" class="tn">Footer &amp; social links</button>
+            <button type="button" class="tn">WhatsApp &amp; phone numbers</button>
+            <a class="tn" href="{{CP.CrmLeadGen}}">Forms &amp; capture points ↗</a>
+          </div>
+        </nav>
+
+        <section class="card" style="flex: 3 1 460px" aria-labelledby="s-h">
+          <div style="display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center">
+            <div style="display: flex; flex-direction: column; gap: 4px"><h2 id="s-h" class="ct">{{pageName}} — sections</h2><span class="sub">Drag to reorder · toggle to hide · every block on the public page is listed here</span></div>
+            <button type="button" class="btn btn-ghost">+ Add section</button>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px; font-size: 11px; font-weight: 800">
+            <span class="srcb auto">Auto · inventory</span><span class="srcb col">Collection</span><span class="srcb form">Lead form → CRM</span><span class="srcb man">Manual content</span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <sc-for list="{{sections}}" as="x" hint-placeholder-count="14">
+              <div class="{{x.cls}}" style="animation-delay: {{x.d}}s">
+                <span class="grip" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.6"></circle><circle cx="15" cy="6" r="1.6"></circle><circle cx="9" cy="12" r="1.6"></circle><circle cx="15" cy="12" r="1.6"></circle><circle cx="9" cy="18" r="1.6"></circle><circle cx="15" cy="18" r="1.6"></circle></svg></span>
+                <button type="button" class="secbtn" onClick="{{x.pick}}"><strong style="font-size: 13px">{{x.n}}. {{x.name}}</strong><span class="sub">{{x.desc}}</span></button>
+                <span class="{{x.srcCls}}">{{x.src}}</span>
+                <span class="lang2"><span class="ok">EN</span><span class="{{x.amCls}}">አማ</span></span>
+                <button type="button" class="{{x.togCls}}" onClick="{{x.toggle}}" aria-label="{{x.togLabel}}" aria-pressed="{{x.vis}}"></button>
+              </div>
+            </sc-for>
+          </div>
+        </section>
+
+        <section class="card" style="flex: 2 1 360px" aria-labelledby="e-h">
+          <div style="display: flex; justify-content: space-between; gap: 10px; align-items: center"><h2 id="e-h" class="ct">Edit · {{cur.name}}</h2><span class="sub">{{langName}}</span></div>
+          <sc-if value="{{isHero}}" hint-placeholder-val="{{ true }}">
+            <div style="display: flex; flex-direction: column; gap: 14px">
+              <div class="{{pvCls}}" aria-label="Live preview">
+                <div class="stars"></div><div class="orb"></div>
+                <span class="tw" style="right: 70px; width: 34px; height: 120px"></span><span class="tw" style="right: 30px; width: 30px; height: 84px"></span><span class="tw" style="right: 108px; width: 24px; height: 70px"></span>
+                <div class="{{pvTextCls}}" style="position: relative; display: flex; flex-direction: column; gap: 8px; max-width: 70%">
+                  <span style="font: 800 9px Manrope, sans-serif; letter-spacing: .2em; text-transform: uppercase; color: var(--k-D9AE5F)">{{h.kicker}}</span>
+                  <span class="{{pvHeadCls}}" style="font-size: 20px; line-height: 1.15">{{h.head}} <span class="shine">{{h.accent}}</span></span>
+                  <span style="display: flex; gap: 6px; flex-wrap: wrap"><span class="pbtn" style="background: var(--k-D9AE5F); color: var(--k-0A0F24)">{{h.cta1}}</span><span class="pbtn" style="border: 1px solid rgb(var(--r-255-255-255) / .3)">{{h.cta2}}</span><span class="pbtn" style="background: var(--k-25D366); color: var(--k-052712)">{{h.cta3}}</span></span>
+                </div>
+              </div>
+              <label class="lbl">Kicker<input class="inp" type="text" value="{{h.kicker}}" onChange="{{set.kicker}}"></label>
+              <div style="display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 8px">
+                <label class="lbl">Headline <span class="cnt">{{headCount}}/60</span><input class="inp" type="text" value="{{h.head}}" onChange="{{set.head}}"></label>
+                <label class="lbl">Gold accent word<input class="inp" type="text" value="{{h.accent}}" onChange="{{set.accent}}"></label>
+              </div>
+              <label class="lbl">Supporting text<textarea class="inp" value="{{h.body}}" onChange="{{set.body}}"></textarea></label>
+              <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+                <label class="lbl">CTA 1<input class="inp" type="text" value="{{h.cta1}}" onChange="{{set.cta1}}"></label>
+                <label class="lbl">CTA 2<input class="inp" type="text" value="{{h.cta2}}" onChange="{{set.cta2}}"></label>
+                <label class="lbl">CTA 3<input class="inp" type="text" value="{{h.cta3}}" onChange="{{set.cta3}}"></label>
+              </div>
+              <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+                <label class="lbl">CTA 1 action<select class="sel"><option>Scroll to search</option><option>Open: Book a viewing</option><option>WhatsApp advisor</option><option>Link…</option></select></label>
+                <label class="lbl">CTA 2 action<select class="sel"><option>Open: Book a viewing</option><option>Open: Request info</option><option>Link…</option></select></label>
+                <label class="lbl">CTA 3 action<select class="sel"><option>WhatsApp advisor</option><option>Open: Brochure</option><option>Link…</option></select></label>
+              </div>
+              <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+                <label class="lbl">Background scene<select class="sel"><option>Orbit skyline (animated)</option><option>Video from Media library</option><option>Photo from Media library</option></select></label>
+                <div class="lbl">Motion<div class="seg" role="group" aria-label="Motion intensity"><sc-for list="{{motions}}" as="m" hint-placeholder-count="3"><button type="button" class="{{m.cls}}" onClick="{{m.pick}}">{{m.label}}</button></sc-for></div></div>
+              </div>
+            </div>
+          </sc-if>
+          <sc-if value="{{notHero}}" hint-placeholder-val="{{ false }}">
+            <div style="display: flex; flex-direction: column; gap: 14px">
+              <label class="lbl">Section title<input class="inp" type="text" value="{{cur.title}}" onChange="{{setSecTitle}}"></label>
+              <label class="lbl">Subtitle<textarea class="inp" value="{{cur.desc}}" onChange="{{setSecDesc}}"></textarea></label>
+              <div style="display: flex; flex-direction: column; gap: 8px; padding: 14px; border-radius: 12px; background: var(--k-0A1028); border: 1px solid var(--k-18224A)">
+                <span class="lbl">Content source</span>
+                <span style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap"><span class="{{cur.srcCls}}">{{cur.src}}</span><strong style="font-size: 13px">{{cur.feed}}</strong></span>
+                <span class="sub" style="line-height: 1.6">{{cur.how}}</span>
+                <a href="{{cur.link}}" style="font-size: 12px; font-weight: 800">{{cur.linkLabel}} →</a>
+              </div>
+              <label class="lbl">Show on<select class="sel"><option>All devices</option><option>Desktop only</option><option>Mobile only</option></select></label>
+            </div>
+          </sc-if>
+        </section>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-start">
+        <section class="card" style="flex: 1 1 420px" aria-labelledby="seo-h">
+          <div style="display: flex; justify-content: space-between; gap: 10px; align-items: center"><h2 id="seo-h" class="ct">SEO · Home ({{langShort}})</h2><span class="sub">/{{langShort}}/</span></div>
+          <label class="lbl">Page title <span class="cnt" style="color: {{titleColor}}">{{titleCount}}/60</span><input class="inp" type="text" value="{{seoTitle}}" onChange="{{setSeoTitle}}"></label>
+          <label class="lbl">Meta description <span class="cnt" style="color: {{descColor}}">{{descCount}}/160</span><textarea class="inp" value="{{seoDesc}}" onChange="{{setSeoDesc}}"></textarea></label>
+          <div class="serp" aria-label="Search result preview"><span class="u">galaxystar.et › {{langShort}}</span><span class="t">{{seoTitle}}</span><span class="d">{{seoDesc}}</span></div>
+          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+            <label class="lbl">Share image<select class="sel"><option>Bole Sky · dusk exterior</option><option>Orbit skyline render</option></select></label>
+            <label class="lbl">Image alt text<select class="sel"><option>All 38 images have alt text ✓</option></select></label>
+          </div>
+        </section>
+
+        <section class="card" style="flex: 1 1 380px" aria-labelledby="lk-h">
+          <div style="display: flex; justify-content: space-between; gap: 10px; align-items: center"><h2 id="lk-h" class="ct">Links &amp; CTAs check</h2><button type="button" class="btn btn-ghost" onClick="{{runCheck}}">{{checkLabel}}</button></div>
+          <div class="prog" aria-hidden="true"><span style="width: {{checkPct}}%"></span></div>
+          <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+            <div style="display: flex; flex-direction: column; gap: 4px"><span class="sub">Links checked</span><strong class="disp" style="font-size: 20px; font-weight: 400">{{checked}}</strong></div>
+            <div style="display: flex; flex-direction: column; gap: 4px"><span class="sub">Broken</span><strong class="disp" style="font-size: 20px; font-weight: 400; color: {{brokenColor}}">{{broken}}</strong></div>
+            <div style="display: flex; flex-direction: column; gap: 4px"><span class="sub">CTAs → CRM</span><strong class="disp" style="font-size: 20px; font-weight: 400; color: var(--k-4BE39A)">{{ctas}}</strong></div>
+          </div>
+          <sc-if value="{{hasBroken}}" hint-placeholder-val="{{ false }}">
+            <div style="display: flex; flex-direction: column; gap: 6px; font-size: 12px">
+              <span style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px; border-radius: 10px; background: rgb(var(--r-255-156-156) / .08); border: 1px solid rgb(var(--r-255-156-156) / .3)"><span>Insights › “Ayat price guide 2024” → 404</span><a href="{{CP.CrmWebsite}}" style="font-weight: 800">Fix</a></span>
+              <span style="display: flex; justify-content: space-between; gap: 8px; padding: 10px 12px; border-radius: 10px; background: rgb(var(--r-255-156-156) / .08); border: 1px solid rgb(var(--r-255-156-156) / .3)"><span>Projects › old brochure PDF link</span><a href="{{CP.CrmWebsite}}" style="font-weight: 800">Fix</a></span>
+            </div>
+          </sc-if>
+          <span class="sub">Runs nightly and before every publish. Required before production release.</span>
+        </section>
+      </div>
+
+      <section class="card" aria-labelledby="col-h">
+        <div style="display: flex; justify-content: space-between; gap: 10px; align-items: center"><h2 id="col-h" class="ct">Collections &amp; media</h2><span class="sub">Reusable content that feeds the website sections above</span></div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 12px">
+          <a class="colc" href="{{CP.CrmWebsite}}"><strong>Trust figures</strong><span class="sub">4 figures · each needs a source document</span><span style="font-size: 12px; color: var(--k-F7C25A); font-weight: 800">4 awaiting verified numbers</span></a>
+          <a class="colc" href="{{CP.CrmWebsite}}"><strong>Testimonials</strong><span class="sub">Shown only when verified &amp; approved</span><span style="font-size: 12px; color: var(--k-F7C25A); font-weight: 800">3 drafts · 0 approved</span></a>
+          <a class="colc" href="{{CP.CrmInventory}}"><strong>Delivered projects</strong><span class="sub">Real photography + handover date</span><span style="font-size: 12px; color: var(--k-A3ACC6); font-weight: 800">3 slots · linked to Projects</span></a>
+          <a class="colc" href="{{CP.CrmWebsite}}"><strong>Insights</strong><span class="sub">Linked to properties &amp; projects</span><span style="font-size: 12px; color: var(--k-4BE39A); font-weight: 800">12 published · 2 drafts</span></a>
+          <a class="colc" href="{{CP.CrmWebsite}}"><strong>FAQs</strong><span class="sub">Diaspora, verification, payments</span><span style="font-size: 12px; color: var(--k-4BE39A); font-weight: 800">5 EN · 5 አማ</span></a>
+          <a class="colc" href="{{CP.CrmWebsite}}"><strong>Media library</strong><span class="sub">Folders by project · property · campaign</span><span style="font-size: 12px; color: var(--k-F7C25A); font-weight: 800">684 assets · 12 not approved</span></a>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["dark","light"],"default":"dark","section":"Theme"},"motion":{"editor":"boolean","default":true,"section":"Motion"},"$preview":{"width":1440,"height":2100}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = {
+      tab: 0, page: 0, sec: 1, secEd: {}, lang: 'en', hide: {}, motion: 2, dirty: 3, published: false, check: 100, broken: 2,
+      hero: {
+        en: { kicker: 'Addis Ababa · Verified real estate', head: 'Live higher. Own with', accent: 'certainty.', body: 'Apartments, villas and commercial space across Addis Ababa — every title checked, every payment plan in writing.', cta1: 'Find a property', cta2: 'Book a viewing', cta3: 'WhatsApp an advisor' },
+        am: { kicker: 'አዲስ አበባ · የተረጋገጠ ሪል እስቴት', head: 'ከፍ ብለው ይኑሩ። በ', accent: 'እርግጠኝነት', body: 'በአዲስ አበባ የሚገኙ አፓርትመንቶች፣ ቪላዎች እና የንግድ ቦታዎች።', cta1: 'ንብረት ይፈልጉ', cta2: 'ጉብኝት ያስይዙ', cta3: 'በዋትስአፕ ያነጋግሩ' }
+      },
+      seo: { en: ['Verified Apartments & Villas in Addis Ababa | Galaxy Star', 'Verified apartments, villas and offices in Bole, CMC, Sarbet and Ayat. Title-checked, written payment plans, diaspora-ready. Book a viewing today.'], am: ['የተረጋገጡ አፓርትመንቶች በአዲስ አበባ | ጋላክሲ ስታር', 'በቦሌ፣ ሲኤምሲ፣ ሳርቤት እና አያት የተረጋገጡ አፓርትመንቶች እና ቪላዎች። ዛሬ ጉብኝት ያስይዙ።'] }
+    };
+  }
+  componentWillUnmount() { clearInterval(this._iv); }
+  get CPX() {
+    const l = (this.state && this.state.theme ? this.state.theme : (this.props.theme === 'light' ? 'light' : 'dark')) === 'light';
+    const o = {};
+    ['CrmDashboard', 'CrmLeads', 'CrmPipeline', 'CrmLead', 'CrmSchedule', 'CrmInventory', 'CrmListings', 'CrmProjects', 'CrmLeadGen', 'CrmWebsite', 'CrmContent', 'CrmCompany', 'CrmReports', 'Main', 'Properties', 'Projects', 'Property', 'Diaspora', 'Insights', 'About'].forEach((n) => { o[n] = (l ? n + 'Light' : n) + '.dc.html'; });
+    return o;
+  }
+  renderVals() {
+    const THEME = this.state.theme || (this.props.theme === 'light' ? 'light' : 'dark');
+    const CP = this.CPX;
+    const s = this.state;
+    const I = {
+      dash: 'M4 13h6V4H4zM14 20h6v-9h-6zM14 4v4h6V4zM4 20h6v-3H4z',
+      leads: 'M16 20v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M22 20v-1a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8',
+      user: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6',
+      cal: 'M3 6.5A2.5 2.5 0 0 1 5.5 4h13A2.5 2.5 0 0 1 21 6.5v12a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5zM16 2.5v3M8 2.5v3M3 10h18',
+      bld: 'M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3',
+      grid: 'M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z',
+      form: 'M4 4h16v6H4zM4 14h10v6H4zM18 14v6M15 17h6',
+      mega: 'M3 11v3a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM15 8a5 5 0 0 1 0 8M18 5a9 9 0 0 1 0 14',
+      globe: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18',
+      img: 'M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15.5 9.5h.01',
+      chart: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
+      shield: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4'
+    };
+    const active = 'web';
+    const N = (key, label, href, icon, badge, badgeCls) => ({ label, href, icon, cls: 'ni' + (key === active ? ' on' : ''), hasBadge: !!badge, badge: badge || '', badgeCls: badgeCls || 'badge' });
+    const nav = [
+      { title: 'Overview', items: [N('dash', 'Dashboard', CP.CrmDashboard, I.dash)] },
+      { title: 'Sales', items: [N('inbox', 'Leads inbox', CP.CrmLeads, 'M4 13h4l2 3h4l2-3h4M4 13l2-8h12l2 8v6H4z', '18', 'badge'), N('pipe', 'Pipeline', CP.CrmPipeline, I.leads, '12', 'badge g'), N('lead', 'Customers', CP.CrmLead, I.user), N('sched', 'Follow-ups & visits', CP.CrmSchedule, I.cal, '7')] },
+      { title: 'Inventory', items: [N('inv', 'Units & reservations', CP.CrmInventory, I.bld), N('listings', 'Website listings', CP.CrmListings, 'M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z'), N('projects', 'Projects', CP.CrmProjects, 'M4 21V9h7v12M11 13h9v8M2 21h20M6 9V4l9 3M15 7v6')] },
+      { title: 'Marketing', items: [N('gen', 'Lead capture & forms', CP.CrmLeadGen, I.form), N('camp', 'Campaigns & UTM', CP.CrmLeadGen, I.mega)] },
+      { title: 'Website CMS', items: [N('web', 'Home & pages', CP.CrmWebsite, I.globe), N('content', 'Insights & newsroom', CP.CrmContent, 'M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2zM17 9h3v10a2 2 0 0 1-2 2M8 9h5M8 13h5M8 17h3'), N('company', 'Menu, about & careers', CP.CrmCompany, 'M3 8h18v12H3zM8 8V5h8v3M3 13h18')] },
+      { title: 'Admin', items: [N('rep', 'Reports', CP.CrmReports, I.chart), N('roles', 'Users, roles & audit', CP.CrmReports, I.shield)] }
+    ];
+    const tabs = ['Pages & sections', 'Collections', 'Insights', 'Media library', 'SEO & links', 'Navigation & settings'].map((label, i) => ({ label, sel: i === s.tab ? 'true' : 'false', cls: i === s.tab ? 'on' : '', pick: () => this.setState({ tab: i }) }));
+    const pageDefs = [['Home', '14'], ['Properties listing', '5'], ['Property detail template', '11'], ['Projects', '6'], ['Diaspora & Investment', '8'], ['Insights', '4'], ['Why Galaxy Star', '7'], ['Contact', '4']];
+    const pages = pageDefs.map(([label, c], i) => ({ label, c, cls: 'tn' + (i === s.page ? ' on' : ''), pick: () => this.setState({ page: i }) }));
+    const S = (name, desc, kind, src, feed, how, link, linkLabel, am) => ({ name, desc, kind, src, feed, how, link, linkLabel, am });
+    const secDefs = [
+      S('Header & navigation', 'Logo, menu, language switch, Book a viewing', 'man', 'Global', 'Global header', 'Shared across every page. Menu items link to pages managed here.', this.CPX.CrmWebsite, 'Edit global header', 1),
+      S('Hero', 'Headline, three CTAs, brochure link, animated scene', 'man', 'Manual', 'Hero content', '', this.CPX.CrmWebsite, '', 1),
+      S('Property search', 'Location, type, bedrooms, budget', 'auto', 'Auto · inventory', 'Areas & types from inventory', 'Filter options are built from units marked Available in Properties & reservations.', this.CPX.CrmInventory, 'Open inventory', 1),
+      S('Neighbourhood ticker', 'Animated list of areas', 'auto', 'Auto · inventory', 'Areas with live units', 'Areas appear automatically when a project there has available units.', this.CPX.CrmInventory, 'Open inventory', 1),
+      S('Why Galaxy Star — evidence', 'Four verified figures with sources', 'col', 'Collection', 'Trust figures (4)', 'Each figure must carry a source document before it can be published.', this.CPX.CrmWebsite, 'Open Trust figures', 0),
+      S('Verification process', 'Four steps, animated progress', 'man', 'Manual', 'Process steps', 'Edit step titles and descriptions in both languages.', this.CPX.CrmWebsite, 'Edit steps', 1),
+      S('Live inventory — featured', 'Six cards with live status & filters', 'auto', 'Auto · inventory', 'Featured units (6)', 'Status badges (Available / Reserved / Sold) come from the central property record. Pick which units are featured.', this.CPX.CrmInventory, 'Choose featured units', 1),
+      S('Price alert banner', 'Get new listings first', 'form', 'Lead form', 'Price alert form', 'Submissions create a lead and join the new-listing broadcast list.', this.CPX.CrmLeadGen, 'Open form settings', 1),
+      S('Delivered projects', 'Proof of execution · real photos', 'col', 'Collection', 'Projects with status Delivered', 'Only projects marked Delivered with approved photography appear.', this.CPX.CrmInventory, 'Open Projects', 1),
+      S('Handover stories', 'Verified testimonials', 'col', 'Collection', 'Testimonials · approved only', 'Hidden until at least one testimonial is verified and approved by Marketing.', this.CPX.CrmWebsite, 'Open Testimonials', 0),
+      S('Payment plan calculator', 'Sliders + send plan on WhatsApp', 'form', 'Lead form', 'Payment plan form', 'Homes and prices come from inventory; “Send me this plan” creates a lead with the plan attached.', this.CPX.CrmLeadGen, 'Open form settings', 1),
+      S('Insights', 'Latest three articles', 'col', 'Collection', 'Insights · latest 3', 'Articles link to related properties and projects for internal SEO links.', this.CPX.CrmWebsite, 'Open Insights', 1),
+      S('Contact & enquiry form', 'Request info, viewing, brochure, consultation', 'form', 'Lead form', 'Property enquiry form', 'Creates a CRM lead with property, source and UTM; assigns by routing rules.', this.CPX.CrmLeadGen, 'Open form settings', 1),
+      S('Footer', 'Links, social, legal', 'man', 'Global', 'Global footer', 'Shared across every page.', this.CPX.CrmWebsite, 'Edit global footer', 1)
+    ];
+    const srcCls = { man: 'srcb man', auto: 'srcb auto', col: 'srcb col', form: 'srcb form' };
+    const sections = secDefs.map((x, i) => { const vis = !s.hide[i]; return { ...x, n: i + 1, srcCls: srcCls[x.kind], amCls: x.am ? 'ok' : 'miss', vis, d: (i * 0.03).toFixed(2), cls: 'sec' + (i === s.sec ? ' on' : '') + (vis ? '' : ' hidden'), togCls: 'tog' + (vis ? ' on' : ''), togLabel: (vis ? 'Hide ' : 'Show ') + x.name, pick: () => this.setState({ sec: i }), toggle: () => this.setState({ hide: { ...s.hide, [i]: vis }, dirty: s.dirty + 1, published: false }) }; });
+    const c = secDefs[s.sec];
+    const h = s.hero[s.lang];
+    const setField = (k) => (e) => this.setState({ hero: { ...s.hero, [s.lang]: { ...h, [k]: e.target.value } }, dirty: s.dirty + 1, published: false });
+    const seo = s.seo[s.lang];
+    const setSeo = (i) => (e) => { const v = seo.slice(); v[i] = e.target.value; this.setState({ seo: { ...s.seo, [s.lang]: v }, dirty: s.dirty + 1, published: false }); };
+    const runCheck = () => {
+      clearInterval(this._iv);
+      this.setState({ check: 0 });
+      this._iv = setInterval(() => {
+        const n = Math.min(100, this.state.check + 7);
+        this.setState({ check: n, broken: n >= 100 ? 0 : this.state.broken });
+        if (n >= 100) clearInterval(this._iv);
+      }, 90);
+    };
+    return {
+      rootCls: 'crm' + (THEME === 'light' ? ' light' : '') + (this.props.motion === false ? ' still' : ''), CP, isLightT: THEME === 'light', isDarkT: THEME !== 'light', themeLabel: THEME === 'light' ? 'Switch to dark theme' : 'Switch to light theme', toggleTheme: () => this.setState({ theme: THEME === 'light' ? 'dark' : 'light' }),
+      nav, tabs, pages, sections,
+      pageName: pageDefs[s.page][0],
+      enCls: s.lang === 'en' ? 'on' : '', amCls: s.lang === 'am' ? 'on' : '',
+      toEn: () => this.setState({ lang: 'en' }), toAm: () => this.setState({ lang: 'am' }),
+      langName: s.lang === 'en' ? 'Editing English' : 'Editing Amharic · አማርኛ', langShort: s.lang,
+      pubState: s.published ? 'published just now' : s.dirty + ' unpublished changes',
+      pubLabel: s.published ? 'Published ✓' : 'Publish ' + s.dirty + ' changes',
+      pubBtnCls: s.published ? 'btn btn-ok' : 'btn btn-gold',
+      publish: () => this.setState({ published: true, dirty: 0 }),
+      isHero: s.sec === 1, notHero: s.sec !== 1,
+      cur: { ...c, title: (s.secEd[s.sec] && s.secEd[s.sec].title != null) ? s.secEd[s.sec].title : c.name, desc: (s.secEd[s.sec] && s.secEd[s.sec].desc != null) ? s.secEd[s.sec].desc : c.desc, srcCls: srcCls[c.kind] },
+      setSecTitle: (e) => this.setState({ secEd: { ...s.secEd, [s.sec]: { ...(s.secEd[s.sec] || {}), title: e.target.value } }, dirty: s.dirty + 1, published: false }),
+      setSecDesc: (e) => this.setState({ secEd: { ...s.secEd, [s.sec]: { ...(s.secEd[s.sec] || {}), desc: e.target.value } }, dirty: s.dirty + 1, published: false }),
+      h, headCount: (h.head + ' ' + h.accent).length,
+      set: { kicker: setField('kicker'), head: setField('head'), accent: setField('accent'), body: setField('body'), cta1: setField('cta1'), cta2: setField('cta2'), cta3: setField('cta3') },
+      pvCls: 'pv' + (s.motion === 0 ? ' static' : ''),
+      pvTextCls: s.lang === 'am' ? 'am' : '',
+      pvHeadCls: s.lang === 'am' ? 'am' : 'disp',
+      motions: ['Off', 'Subtle', 'Full'].map((label, i) => ({ label, cls: i === s.motion ? 'on' : '', pick: () => this.setState({ motion: i, dirty: s.dirty + 1, published: false }) })),
+      seoTitle: seo[0], seoDesc: seo[1], titleCount: seo[0].length, descCount: seo[1].length,
+      titleColor: seo[0].length > 60 ? 'var(--k-FF9C9C)' : 'var(--k-4BE39A)', descColor: seo[1].length > 160 ? 'var(--k-FF9C9C)' : 'var(--k-4BE39A)',
+      setSeoTitle: setSeo(0), setSeoDesc: setSeo(1),
+      runCheck, checkPct: s.check, checkLabel: s.check < 100 ? 'Checking… ' + s.check + '%' : 'Run check now',
+      checked: Math.round(148 * s.check / 100), broken: s.broken, brokenColor: s.broken ? 'var(--k-FF9C9C)' : 'var(--k-4BE39A)', hasBroken: s.broken > 0, ctas: '9 / 9'
+    };
+  }
+}
+</script>
+</body>
+</html>

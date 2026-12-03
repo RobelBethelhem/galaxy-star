@@ -1,0 +1,2044 @@
+{
+  "page": "insights",
+  "design": "Insights",
+  "path": "/insights",
+  "generatedAt": "2026-11-10T13:10:42.265Z",
+  "passMarkDefault": 0.5,
+  "summary": {
+    "variants": 80,
+    "passing": 28,
+    "review": 0,
+    "domDifferences": 296,
+    "worstMismatchPercent": 0.198
+  },
+  "results": [
+    {
+      "variant": "page",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.058,
+      "mismatchedPixels": 3825,
+      "size": {
+        "reference": [
+          1440,
+          4542
+        ],
+        "ours": [
+          1440,
+          4542
+        ]
+      },
+      "domDifferences": [
+        "- missing div.dark.gs > section.sec[1] > div.wide.wrap > article.pj-feat.reveal > div.fbody > div > button.btn.btn-gold  (button.btn.btn-gold)",
+        "+ extra   div.dark.gs > section.sec[1] > div.wide.wrap > article.pj-feat.reveal > div.fbody > div > a.btn.btn-gold  (a.btn.btn-gold)",
+        "- missing div.dark.gs > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   div.dark.gs > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing div.dark.gs > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   div.dark.gs > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing div.dark.gs > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   div.dark.gs > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)",
+        "- missing div.dark.gs > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.dark.gs > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "page-dark-1440.jpg"
+    },
+    {
+      "variant": "page",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.107,
+      "mismatchedPixels": 3768,
+      "size": {
+        "reference": [
+          390,
+          8994
+        ],
+        "ours": [
+          390,
+          8994
+        ]
+      },
+      "domDifferences": [
+        "- missing div.dark.gs > section.sec[1] > div.wide.wrap > article.pj-feat.reveal > div.fbody > div > button.btn.btn-gold  (button.btn.btn-gold)",
+        "+ extra   div.dark.gs > section.sec[1] > div.wide.wrap > article.pj-feat.reveal > div.fbody > div > a.btn.btn-gold  (a.btn.btn-gold)",
+        "- missing div.dark.gs > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   div.dark.gs > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing div.dark.gs > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   div.dark.gs > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing div.dark.gs > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   div.dark.gs > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)",
+        "- missing div.dark.gs > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.dark.gs > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "page-dark-390.jpg"
+    },
+    {
+      "variant": "page",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.056,
+      "mismatchedPixels": 3659,
+      "size": {
+        "reference": [
+          1440,
+          4542
+        ],
+        "ours": [
+          1440,
+          4542
+        ]
+      },
+      "domDifferences": [
+        "- missing div.gs.light > section.sec[1] > div.wide.wrap > article.pj-feat.reveal > div.fbody > div > button.btn.btn-gold  (button.btn.btn-gold)",
+        "+ extra   div.gs.light > section.sec[1] > div.wide.wrap > article.pj-feat.reveal > div.fbody > div > a.btn.btn-gold  (a.btn.btn-gold)",
+        "- missing div.gs.light > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   div.gs.light > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing div.gs.light > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   div.gs.light > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing div.gs.light > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   div.gs.light > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)",
+        "- missing div.gs.light > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.gs.light > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "page-light-1440.jpg"
+    },
+    {
+      "variant": "page",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.102,
+      "mismatchedPixels": 3578,
+      "size": {
+        "reference": [
+          390,
+          8994
+        ],
+        "ours": [
+          390,
+          8994
+        ]
+      },
+      "domDifferences": [
+        "- missing div.gs.light > section.sec[1] > div.wide.wrap > article.pj-feat.reveal > div.fbody > div > button.btn.btn-gold  (button.btn.btn-gold)",
+        "+ extra   div.gs.light > section.sec[1] > div.wide.wrap > article.pj-feat.reveal > div.fbody > div > a.btn.btn-gold  (a.btn.btn-gold)",
+        "- missing div.gs.light > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   div.gs.light > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing div.gs.light > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   div.gs.light > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing div.gs.light > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   div.gs.light > section.sec[2] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)",
+        "- missing div.gs.light > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.gs.light > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "page-light-390.jpg"
+    },
+    {
+      "variant": "cat-market",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.019,
+      "mismatchedPixels": 779,
+      "size": {
+        "reference": [
+          1440,
+          2831
+        ],
+        "ours": [
+          1440,
+          2831
+        ]
+      },
+      "domDifferences": [
+        "- missing div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)",
+        "- missing div.dark.gs > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.dark.gs > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-market-dark-1440.jpg"
+    },
+    {
+      "variant": "cat-market",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.053,
+      "mismatchedPixels": 899,
+      "size": {
+        "reference": [
+          390,
+          4390
+        ],
+        "ours": [
+          390,
+          4390
+        ]
+      },
+      "domDifferences": [
+        "- missing div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)",
+        "- missing div.dark.gs > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.dark.gs > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-market-dark-390.jpg"
+    },
+    {
+      "variant": "cat-market",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.018,
+      "mismatchedPixels": 747,
+      "size": {
+        "reference": [
+          1440,
+          2831
+        ],
+        "ours": [
+          1440,
+          2831
+        ]
+      },
+      "domDifferences": [
+        "- missing div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)",
+        "- missing div.gs.light > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.gs.light > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-market-light-1440.jpg"
+    },
+    {
+      "variant": "cat-market",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.05,
+      "mismatchedPixels": 854,
+      "size": {
+        "reference": [
+          390,
+          4390
+        ],
+        "ours": [
+          390,
+          4390
+        ]
+      },
+      "domDifferences": [
+        "- missing div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)",
+        "- missing div.gs.light > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.gs.light > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-market-light-390.jpg"
+    },
+    {
+      "variant": "cat-guides",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.105,
+      "mismatchedPixels": 1122,
+      "size": {
+        "reference": [
+          1440,
+          740
+        ],
+        "ours": [
+          1440,
+          740
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-guides-dark-1440.jpg"
+    },
+    {
+      "variant": "cat-guides",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.18,
+      "mismatchedPixels": 1290,
+      "size": {
+        "reference": [
+          390,
+          1835
+        ],
+        "ours": [
+          390,
+          1835
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-guides-dark-390.jpg"
+    },
+    {
+      "variant": "cat-guides",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.1,
+      "mismatchedPixels": 1068,
+      "size": {
+        "reference": [
+          1440,
+          740
+        ],
+        "ours": [
+          1440,
+          740
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-guides-light-1440.jpg"
+    },
+    {
+      "variant": "cat-guides",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.171,
+      "mismatchedPixels": 1221,
+      "size": {
+        "reference": [
+          390,
+          1835
+        ],
+        "ours": [
+          390,
+          1835
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-guides-light-390.jpg"
+    },
+    {
+      "variant": "cat-diaspora",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.068,
+      "mismatchedPixels": 728,
+      "size": {
+        "reference": [
+          1440,
+          741
+        ],
+        "ours": [
+          1440,
+          741
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-diaspora-dark-1440.jpg"
+    },
+    {
+      "variant": "cat-diaspora",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.172,
+      "mismatchedPixels": 861,
+      "size": {
+        "reference": [
+          390,
+          1283
+        ],
+        "ours": [
+          390,
+          1283
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-diaspora-dark-390.jpg"
+    },
+    {
+      "variant": "cat-diaspora",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.066,
+      "mismatchedPixels": 699,
+      "size": {
+        "reference": [
+          1440,
+          741
+        ],
+        "ours": [
+          1440,
+          741
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-diaspora-light-1440.jpg"
+    },
+    {
+      "variant": "cat-diaspora",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.163,
+      "mismatchedPixels": 814,
+      "size": {
+        "reference": [
+          390,
+          1283
+        ],
+        "ours": [
+          390,
+          1283
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-diaspora-light-390.jpg"
+    },
+    {
+      "variant": "cat-news",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.12,
+      "mismatchedPixels": 1238,
+      "size": {
+        "reference": [
+          1440,
+          715
+        ],
+        "ours": [
+          1440,
+          715
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-news-dark-1440.jpg"
+    },
+    {
+      "variant": "cat-news",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.181,
+      "mismatchedPixels": 1260,
+      "size": {
+        "reference": [
+          390,
+          1784
+        ],
+        "ours": [
+          390,
+          1784
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-news-dark-390.jpg"
+    },
+    {
+      "variant": "cat-news",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.115,
+      "mismatchedPixels": 1180,
+      "size": {
+        "reference": [
+          1440,
+          715
+        ],
+        "ours": [
+          1440,
+          715
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-news-light-1440.jpg"
+    },
+    {
+      "variant": "cat-news",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.171,
+      "mismatchedPixels": 1193,
+      "size": {
+        "reference": [
+          390,
+          1784
+        ],
+        "ours": [
+          390,
+          1784
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-news-light-390.jpg"
+    },
+    {
+      "variant": "cat-press",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.122,
+      "mismatchedPixels": 1344,
+      "size": {
+        "reference": [
+          1440,
+          766
+        ],
+        "ours": [
+          1440,
+          766
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-press-dark-1440.jpg"
+    },
+    {
+      "variant": "cat-press",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.188,
+      "mismatchedPixels": 1345,
+      "size": {
+        "reference": [
+          390,
+          1835
+        ],
+        "ours": [
+          390,
+          1835
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-press-dark-390.jpg"
+    },
+    {
+      "variant": "cat-press",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.118,
+      "mismatchedPixels": 1298,
+      "size": {
+        "reference": [
+          1440,
+          766
+        ],
+        "ours": [
+          1440,
+          766
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-press-light-1440.jpg"
+    },
+    {
+      "variant": "cat-press",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.183,
+      "mismatchedPixels": 1309,
+      "size": {
+        "reference": [
+          390,
+          1835
+        ],
+        "ours": [
+          390,
+          1835
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "cat-press-light-390.jpg"
+    },
+    {
+      "variant": "search",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.019,
+      "mismatchedPixels": 792,
+      "size": {
+        "reference": [
+          1440,
+          2832
+        ],
+        "ours": [
+          1440,
+          2832
+        ]
+      },
+      "domDifferences": [
+        "- missing div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)",
+        "- missing div.dark.gs > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.dark.gs > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "search-dark-1440.jpg"
+    },
+    {
+      "variant": "search",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.052,
+      "mismatchedPixels": 896,
+      "size": {
+        "reference": [
+          390,
+          4392
+        ],
+        "ours": [
+          390,
+          4392
+        ]
+      },
+      "domDifferences": [
+        "- missing div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   div.dark.gs > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)",
+        "- missing div.dark.gs > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.dark.gs > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "search-dark-390.jpg"
+    },
+    {
+      "variant": "search",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.019,
+      "mismatchedPixels": 762,
+      "size": {
+        "reference": [
+          1440,
+          2832
+        ],
+        "ours": [
+          1440,
+          2832
+        ]
+      },
+      "domDifferences": [
+        "- missing div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)",
+        "- missing div.gs.light > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.gs.light > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "search-light-1440.jpg"
+    },
+    {
+      "variant": "search",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.05,
+      "mismatchedPixels": 850,
+      "size": {
+        "reference": [
+          390,
+          4392
+        ],
+        "ours": [
+          390,
+          4392
+        ]
+      },
+      "domDifferences": [
+        "- missing div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   div.gs.light > section.sec[1] > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)",
+        "- missing div.gs.light > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   div.gs.light > section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "search-light-390.jpg"
+    },
+    {
+      "variant": "search-empty",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 1,
+      "size": {
+        "reference": [
+          1440,
+          562
+        ],
+        "ours": [
+          1440,
+          562
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "search-empty-dark-1440.jpg"
+    },
+    {
+      "variant": "search-empty",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          576
+        ],
+        "ours": [
+          390,
+          576
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "search-empty-dark-390.jpg"
+    },
+    {
+      "variant": "search-empty",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 2,
+      "size": {
+        "reference": [
+          1440,
+          562
+        ],
+        "ours": [
+          1440,
+          562
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "search-empty-light-1440.jpg"
+    },
+    {
+      "variant": "search-empty",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          576
+        ],
+        "ours": [
+          390,
+          576
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "search-empty-light-390.jpg"
+    },
+    {
+      "variant": "sort-read",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.132,
+      "mismatchedPixels": 3654,
+      "size": {
+        "reference": [
+          1440,
+          1927
+        ],
+        "ours": [
+          1440,
+          1927
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "sort-read-dark-1440.jpg"
+    },
+    {
+      "variant": "sort-read",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.194,
+      "mismatchedPixels": 3813,
+      "size": {
+        "reference": [
+          390,
+          5052
+        ],
+        "ours": [
+          390,
+          5052
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "sort-read-dark-390.jpg"
+    },
+    {
+      "variant": "sort-read",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.126,
+      "mismatchedPixels": 3499,
+      "size": {
+        "reference": [
+          1440,
+          1927
+        ],
+        "ours": [
+          1440,
+          1927
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "sort-read-light-1440.jpg"
+    },
+    {
+      "variant": "sort-read",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.184,
+      "mismatchedPixels": 3626,
+      "size": {
+        "reference": [
+          390,
+          5052
+        ],
+        "ours": [
+          390,
+          5052
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "sort-read-light-390.jpg"
+    },
+    {
+      "variant": "load-more",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.147,
+      "mismatchedPixels": 4928,
+      "size": {
+        "reference": [
+          1440,
+          2324
+        ],
+        "ours": [
+          1440,
+          2324
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "load-more-dark-1440.jpg"
+    },
+    {
+      "variant": "load-more",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.198,
+      "mismatchedPixels": 5032,
+      "size": {
+        "reference": [
+          390,
+          6528
+        ],
+        "ours": [
+          390,
+          6528
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "load-more-dark-390.jpg"
+    },
+    {
+      "variant": "load-more",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.141,
+      "mismatchedPixels": 4719,
+      "size": {
+        "reference": [
+          1440,
+          2324
+        ],
+        "ours": [
+          1440,
+          2324
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "load-more-light-1440.jpg"
+    },
+    {
+      "variant": "load-more",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.188,
+      "mismatchedPixels": 4783,
+      "size": {
+        "reference": [
+          390,
+          6528
+        ],
+        "ours": [
+          390,
+          6528
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "load-more-light-390.jpg"
+    },
+    {
+      "variant": "press",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 26,
+      "size": {
+        "reference": [
+          1440,
+          694
+        ],
+        "ours": [
+          1440,
+          694
+        ]
+      },
+      "domDifferences": [
+        "- missing section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "press-dark-1440.jpg"
+    },
+    {
+      "variant": "press",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 5,
+      "size": {
+        "reference": [
+          390,
+          1431
+        ],
+        "ours": [
+          390,
+          1431
+        ]
+      },
+      "domDifferences": [
+        "- missing section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "press-dark-390.jpg"
+    },
+    {
+      "variant": "press",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 29,
+      "size": {
+        "reference": [
+          1440,
+          694
+        ],
+        "ours": [
+          1440,
+          694
+        ]
+      },
+      "domDifferences": [
+        "- missing section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "press-light-1440.jpg"
+    },
+    {
+      "variant": "press",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 5,
+      "size": {
+        "reference": [
+          390,
+          1431
+        ],
+        "ours": [
+          390,
+          1431
+        ]
+      },
+      "domDifferences": [
+        "- missing section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "press-light-390.jpg"
+    },
+    {
+      "variant": "media-kit-errors",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.011,
+      "mismatchedPixels": 10,
+      "size": {
+        "reference": [
+          320,
+          290
+        ],
+        "ours": [
+          320,
+          290
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "media-kit-errors-dark-1440.jpg"
+    },
+    {
+      "variant": "media-kit-errors",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          290
+        ],
+        "ours": [
+          350,
+          290
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "media-kit-errors-dark-390.jpg"
+    },
+    {
+      "variant": "media-kit-errors",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.014,
+      "mismatchedPixels": 13,
+      "size": {
+        "reference": [
+          320,
+          290
+        ],
+        "ours": [
+          320,
+          290
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "media-kit-errors-light-1440.jpg"
+    },
+    {
+      "variant": "media-kit-errors",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          290
+        ],
+        "ours": [
+          350,
+          290
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "media-kit-errors-light-390.jpg"
+    },
+    {
+      "variant": "media-kit-sent",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.007,
+      "mismatchedPixels": 4,
+      "size": {
+        "reference": [
+          320,
+          185
+        ],
+        "ours": [
+          320,
+          185
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "media-kit-sent-dark-1440.jpg"
+    },
+    {
+      "variant": "media-kit-sent",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          185
+        ],
+        "ours": [
+          350,
+          185
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "media-kit-sent-dark-390.jpg"
+    },
+    {
+      "variant": "media-kit-sent",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.012,
+      "mismatchedPixels": 7,
+      "size": {
+        "reference": [
+          320,
+          185
+        ],
+        "ours": [
+          320,
+          185
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "media-kit-sent-light-1440.jpg"
+    },
+    {
+      "variant": "media-kit-sent",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          185
+        ],
+        "ours": [
+          350,
+          185
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "media-kit-sent-light-390.jpg"
+    },
+    {
+      "variant": "brief-errors",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          628,
+          430
+        ],
+        "ours": [
+          628,
+          430
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-errors-dark-1440.jpg"
+    },
+    {
+      "variant": "brief-errors",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          456
+        ],
+        "ours": [
+          350,
+          456
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-errors-dark-390.jpg"
+    },
+    {
+      "variant": "brief-errors",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          628,
+          430
+        ],
+        "ours": [
+          628,
+          430
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-errors-light-1440.jpg"
+    },
+    {
+      "variant": "brief-errors",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          456
+        ],
+        "ours": [
+          350,
+          456
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-errors-light-390.jpg"
+    },
+    {
+      "variant": "brief-sent",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          628,
+          318
+        ],
+        "ours": [
+          628,
+          318
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-sent-dark-1440.jpg"
+    },
+    {
+      "variant": "brief-sent",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          298
+        ],
+        "ours": [
+          350,
+          298
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-sent-dark-390.jpg"
+    },
+    {
+      "variant": "brief-sent",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          628,
+          318
+        ],
+        "ours": [
+          628,
+          318
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-sent-light-1440.jpg"
+    },
+    {
+      "variant": "brief-sent",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          350,
+          298
+        ],
+        "ours": [
+          350,
+          298
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-sent-light-390.jpg"
+    },
+    {
+      "variant": "hero-am",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 1,
+      "size": {
+        "reference": [
+          1440,
+          583
+        ],
+        "ours": [
+          1440,
+          583
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "hero-am-dark-1440.jpg"
+    },
+    {
+      "variant": "hero-am",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          560
+        ],
+        "ours": [
+          390,
+          560
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "hero-am-dark-390.jpg"
+    },
+    {
+      "variant": "hero-am",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          1440,
+          583
+        ],
+        "ours": [
+          1440,
+          583
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "hero-am-light-1440.jpg"
+    },
+    {
+      "variant": "hero-am",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          560
+        ],
+        "ours": [
+          390,
+          560
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "hero-am-light-390.jpg"
+    },
+    {
+      "variant": "featured-am",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 2,
+      "size": {
+        "reference": [
+          1440,
+          524
+        ],
+        "ours": [
+          1440,
+          524
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > article.pj-feat.reveal > div.fbody > div > button.btn.btn-gold  (button.btn.btn-gold)",
+        "+ extra   section.sec > div.wide.wrap > article.pj-feat.reveal > div.fbody > div > a.btn.btn-gold  (a.btn.btn-gold)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "featured-am-dark-1440.jpg"
+    },
+    {
+      "variant": "featured-am",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          783
+        ],
+        "ours": [
+          390,
+          783
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > article.pj-feat.reveal > div.fbody > div > button.btn.btn-gold  (button.btn.btn-gold)",
+        "+ extra   section.sec > div.wide.wrap > article.pj-feat.reveal > div.fbody > div > a.btn.btn-gold  (a.btn.btn-gold)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "featured-am-dark-390.jpg"
+    },
+    {
+      "variant": "featured-am",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          1440,
+          524
+        ],
+        "ours": [
+          1440,
+          524
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > article.pj-feat.reveal > div.fbody > div > button.btn.btn-gold  (button.btn.btn-gold)",
+        "+ extra   section.sec > div.wide.wrap > article.pj-feat.reveal > div.fbody > div > a.btn.btn-gold  (a.btn.btn-gold)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "featured-am-light-1440.jpg"
+    },
+    {
+      "variant": "featured-am",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          783
+        ],
+        "ours": [
+          390,
+          783
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > article.pj-feat.reveal > div.fbody > div > button.btn.btn-gold  (button.btn.btn-gold)",
+        "+ extra   section.sec > div.wide.wrap > article.pj-feat.reveal > div.fbody > div > a.btn.btn-gold  (a.btn.btn-gold)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "featured-am-light-390.jpg"
+    },
+    {
+      "variant": "results-am",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.135,
+      "mismatchedPixels": 3741,
+      "size": {
+        "reference": [
+          1440,
+          1927
+        ],
+        "ours": [
+          1440,
+          1927
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "results-am-dark-1440.jpg"
+    },
+    {
+      "variant": "results-am",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.188,
+      "mismatchedPixels": 3732,
+      "size": {
+        "reference": [
+          390,
+          5102
+        ],
+        "ours": [
+          390,
+          5102
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "results-am-dark-390.jpg"
+    },
+    {
+      "variant": "results-am",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.13,
+      "mismatchedPixels": 3595,
+      "size": {
+        "reference": [
+          1440,
+          1927
+        ],
+        "ours": [
+          1440,
+          1927
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "results-am-light-1440.jpg"
+    },
+    {
+      "variant": "results-am",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.178,
+      "mismatchedPixels": 3543,
+      "size": {
+        "reference": [
+          390,
+          5102
+        ],
+        "ours": [
+          390,
+          5102
+        ]
+      },
+      "domDifferences": [
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > button.cimg-btn  (button.cimg-btn (+1 inside))",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div.cimg > a.cimg-btn  (a.cimg-btn (+1 inside))",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > button  (button)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > h3.h3 > a  (a)",
+        "- missing section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > button.lnk  (button.lnk)",
+        "+ extra   section.sec > div.wide.wrap > div.res-grid > article.acard.card > div > div.rule > a.lnk  (a.lnk)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "results-am-light-390.jpg"
+    },
+    {
+      "variant": "press-am",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 26,
+      "size": {
+        "reference": [
+          1440,
+          694
+        ],
+        "ours": [
+          1440,
+          694
+        ]
+      },
+      "domDifferences": [
+        "- missing section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "press-am-dark-1440.jpg"
+    },
+    {
+      "variant": "press-am",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 5,
+      "size": {
+        "reference": [
+          390,
+          1431
+        ],
+        "ours": [
+          390,
+          1431
+        ]
+      },
+      "domDifferences": [
+        "- missing section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "press-am-dark-390.jpg"
+    },
+    {
+      "variant": "press-am",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 29,
+      "size": {
+        "reference": [
+          1440,
+          694
+        ],
+        "ours": [
+          1440,
+          694
+        ]
+      },
+      "domDifferences": [
+        "- missing section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "press-am-light-1440.jpg"
+    },
+    {
+      "variant": "press-am",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          1431
+        ],
+        "ours": [
+          390,
+          1431
+        ]
+      },
+      "domDifferences": [
+        "- missing section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > button.btn.btn-ghost.btn-sm  (button.btn.btn-ghost.btn-sm)",
+        "+ extra   section.alt.sec > div.wide.wrap > div > div.panel > div.prl > span.pa > a.btn.btn-ghost.btn-sm  (a.btn.btn-ghost.btn-sm)"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "press-am-light-390.jpg"
+    },
+    {
+      "variant": "subscribe-am",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.004,
+      "mismatchedPixels": 35,
+      "size": {
+        "reference": [
+          1440,
+          604
+        ],
+        "ours": [
+          1440,
+          604
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "subscribe-am-dark-1440.jpg"
+    },
+    {
+      "variant": "subscribe-am",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.009,
+      "mismatchedPixels": 30,
+      "size": {
+        "reference": [
+          390,
+          843
+        ],
+        "ours": [
+          390,
+          843
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "subscribe-am-dark-390.jpg"
+    },
+    {
+      "variant": "subscribe-am",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.004,
+      "mismatchedPixels": 33,
+      "size": {
+        "reference": [
+          1440,
+          604
+        ],
+        "ours": [
+          1440,
+          604
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "subscribe-am-light-1440.jpg"
+    },
+    {
+      "variant": "subscribe-am",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.009,
+      "mismatchedPixels": 30,
+      "size": {
+        "reference": [
+          390,
+          843
+        ],
+        "ours": [
+          390,
+          843
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "subscribe-am-light-390.jpg"
+    }
+  ]
+}

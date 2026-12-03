@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Galaxy Star CRM — Website listings</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../assets/css/crm-tokens.css">
+<link rel="stylesheet" href="../assets/css/crm-ui.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+a{color:var(--k-F3D48C);text-decoration:none}a:hover{color:var(--k-FFE7B0)}
+.lrow{display:grid;grid-template-columns:56px minmax(0,1.6fr) minmax(0,.8fr) auto auto auto;gap:12px;align-items:center}
+@media (max-width:1180px){.lrow{grid-template-columns:56px minmax(0,1fr) auto}.lrow .hm{display:none}}
+.mplan{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(4,46px);gap:4px;padding:10px;border-radius:14px;background:var(--k-111A3A);border:1px solid var(--k-1C2850)}
+.mplan span{display:flex;flex-direction:column;justify-content:center;gap:2px;padding:4px 7px;border-radius:7px;background:rgb(var(--r-217-174-95) / .1);border:1px solid rgb(var(--r-217-174-95) / .35);font-size:10.5px;font-weight:700;color:var(--k-EDF0F7);overflow:hidden}
+.mplan span em{font-style:normal;font-weight:600;color:var(--k-8690B0)}
+.ph{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:var(--k-111A3A);border:2px solid transparent}
+.ph.cv{border-color:var(--k-D9AE5F)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph .cb2{position:absolute;top:6px;left:6px;padding:3px 7px;border-radius:999px;background:var(--k-D9AE5F);color:var(--k-0A0F24);font:800 9.5px Manrope,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.ph .mv2{position:absolute;bottom:6px;right:6px}
+.star{width:34px;height:34px;border-radius:10px;border:1px solid var(--k-26326A);background:var(--k-111A3A);color:var(--k-8690B0);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0}
+.star.on{color:var(--k-F3D48C);border-color:rgb(var(--r-217-174-95) / .5);background:rgb(var(--r-217-174-95) / .1)}
+.star.on svg{fill:currentColor}
+</style>
+</helmet>
+<div class="{{rootCls}}">
+  <aside class="side" aria-label="CRM navigation">
+    <a href="{{CP.CrmDashboard}}" aria-label="Galaxy Star CRM — dashboard" style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 4px 8px 12px; position: relative"><img class="lg lg-d" src="../assets/brand/gs-lockup-dark.min.png" alt="Galaxy Star Real Estate"><img class="lg lg-l" src="../assets/brand/gs-lockup-light.min.png" alt="Galaxy Star Real Estate"><span style="font-size: 10px; font-weight: 800; letter-spacing: .3em; color: var(--k-8690B0)">CRM · CMS</span></a>
+    <sc-for list="{{nav}}" as="g" hint-placeholder-count="6">
+      <nav class="ng" aria-label="{{g.title}}">
+        <span class="ngt">{{g.title}}</span>
+        <sc-for list="{{g.items}}" as="it" hint-placeholder-count="2">
+          <a class="{{it.cls}}" href="{{it.href}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{it.icon}}"></path></svg><span>{{it.label}}</span><sc-if value="{{it.hasBadge}}" hint-placeholder-val="{{ false }}"><span class="{{it.badgeCls}}">{{it.badge}}</span></sc-if></a>
+        </sc-for>
+      </nav>
+    </sc-for>
+    <div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px; position: relative">
+      <a href="{{CP.Main}}" style="display: flex; gap: 10px; align-items: center; padding: 12px; border-radius: 12px; background: rgb(var(--r-75-227-154) / .06); border: 1px solid rgb(var(--r-75-227-154) / .25); color: var(--k-C9D0E6); font-size: 12px"><span class="live">Live</span><span>Website in sync · view site ↗</span></a>
+      <div style="display: flex; gap: 10px; align-items: center; padding: 10px 8px">
+        <span class="av" style="width: 36px; height: 36px; font-size: 12px">ST</span>
+        <span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><strong style="font-size: 13px">Selam Tesfaye</strong><span class="sub">Sales Manager</span></span>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><span class="sr">Search</span><input type="search" placeholder="Search leads, listings, projects, articles…"><span class="kbd">/</span></label>
+      <button type="button" class="ib" onClick="{{toggleTheme}}" aria-label="{{themeLabel}}"><sc-if value="{{isDarkT}}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg></sc-if><sc-if value="{{isLightT}}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"></path></svg></sc-if></button>
+      <button type="button" class="ib" aria-label="Notifications, 4 unread"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0"></path></svg><span class="dotn"></span></button>
+      <a class="btn btn-gold" href="{{CP.CrmLeads}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>New lead</a>
+    </header>
+
+    <main class="content">
+      <div class="pgh">
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <span class="live">Synced with Units &amp; reservations</span>
+          <h1>Website listings</h1>
+          <span class="sub" style="font-size: 13px">Everything a buyer sees on the Properties page: photos, prices, floor plans, filters and badges. Status changes from reservations update here automatically.</span>
+        </div>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap"><a class="btn btn-ghost" href="{{CP.Properties}}">View Properties page ↗</a><button type="button" class="btn btn-gold" onClick="{{newListing}}">+ New listing</button></div>
+      </div>
+      <div class="kv2">
+        <div><b>{{k.pub}}</b><span>Published on the website</span></div>
+        <div><b>{{k.feat}}</b><span>Featured on Home</span></div>
+        <div><b>{{k.enq}}</b><span>Enquiries this month</span></div>
+        <div><b>{{k.cmp}}</b><span>Times added to compare</span></div>
+        <div><b>{{k.saves}}</b><span>Saved by visitors</span></div>
+      </div>
+      <div class="tabs2" role="tablist" aria-label="Type"><sc-for list="{{tabs}}" as="t" hint-placeholder-count="8"><button type="button" role="tab" aria-selected="{{t.sel}}" class="{{t.cls}}" onClick="{{t.pick}}">{{t.label}}<span class="n">{{t.n}}</span></button></sc-for></div>
+      <div class="split">
+        <section class="l card" style="padding: 8px" aria-label="Listings">
+          <sc-for list="{{list}}" as="l" hint-placeholder-count="10">
+            <div class="{{l.rowCls}}">
+              <span class="lrow" style="width: 100%">
+                <img class="thb" src="{{l.img}}" alt="">
+                <button type="button" onClick="{{l.pick}}" aria-label="{{l.editLabel}}" style="background: none; border: 0; padding: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 3px; min-width: 0"><strong style="font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{l.title}}</strong><span class="sub">{{l.id}} · {{l.area}} · ETB {{l.priceTxt}}</span></button>
+                <span class="hm sub" style="line-height: 1.5">{{l.views}} views · {{l.saves}} saves<br>{{l.cmps}} compares · <strong style="color: var(--k-F3D48C)">{{l.enq}} enquiries</strong></span>
+                <span class="{{l.stCls}}">{{l.stTxt}}</span>
+                <button type="button" class="{{l.starCls}}" onClick="{{l.toggleFeat}}" aria-pressed="{{l.featStr}}" aria-label="{{l.featLabel}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"></path></svg></button>
+                <button type="button" class="{{l.pubCls}}" onClick="{{l.togglePub}}" aria-pressed="{{l.pubStr}}" aria-label="{{l.pubLabel}}"></button>
+              </span>
+            </div>
+          </sc-for>
+        </section>
+        <aside class="r" aria-label="Edit listing">
+          <section class="card">
+            <div class="ch"><span style="display: flex; flex-direction: column; gap: 4px"><h2 class="ct" style="font-size: 16px">{{e.title}}</h2><span class="sub">{{e.id}} · {{e.proj}} · last edited {{e.edited}}</span></span><span class="{{e.stCls}}">{{e.stTxt}}</span></div>
+            <div class="tabs2" role="tablist" aria-label="Editor"><sc-for list="{{etabs}}" as="t" hint-placeholder-count="4"><button type="button" role="tab" aria-selected="{{t.sel}}" class="{{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for></div>
+            <sc-if value="{{tabD}}" hint-placeholder-val="{{ true }}">
+              <div style="display: flex; flex-direction: column; gap: 12px">
+                <div class="fg">
+                  <label class="f" style="grid-column: 1 / -1">Listing title<input type="text" value="{{e.unit}}" onChange="{{setF.unit}}"></label>
+                  <label class="f">Type<select value="{{e.type}}" onChange="{{setF.type}}"><option>Apartment</option><option>Duplex</option><option>Penthouse</option><option>Studio</option><option>Villa</option><option>Townhouse</option><option>Office</option><option>Retail</option></select></label>
+                  <label class="f">Area<select value="{{e.area}}" onChange="{{setF.area}}"><option>Bole</option><option>CMC</option><option>Ayat</option><option>Sarbet</option><option>Kazanchis</option><option>Lebu</option><option>Old Airport</option></select></label>
+                  <label class="f">Price (ETB millions)<input type="number" step="0.1" min="0" value="{{e.price}}" onChange="{{setF.price}}"></label>
+                  <label class="f">Status<select value="{{e.st}}" onChange="{{setF.st}}"><option value="av">Available</option><option value="rs">Reserved</option><option value="sd">Sold</option></select></label>
+                  <label class="f">Bedrooms<input type="number" min="0" max="8" value="{{e.beds}}" onChange="{{setF.beds}}"></label>
+                  <label class="f">Bathrooms<input type="number" min="0" max="8" value="{{e.baths}}" onChange="{{setF.baths}}"></label>
+                  <label class="f">Size (m²)<input type="number" min="0" value="{{e.m2}}" onChange="{{setF.m2}}"></label>
+                  <label class="f">Completion<select value="{{e.compl}}" onChange="{{setF.compl}}"><option>Ready to move</option><option>Off-plan · Q1 2027</option><option>Off-plan · Q2 2027</option><option>Off-plan · Q3 2027</option><option>Off-plan · Q4 2027</option></select></label>
+                  <label class="f" style="grid-column: 1 / -1">Description<textarea value="{{e.desc}}" onChange="{{setF.desc}}"></textarea></label>
+                </div>
+                <div class="f">Amenities (become website filters)<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px"><sc-for list="{{e.amen}}" as="a" hint-placeholder-count="8"><button type="button" class="{{a.cls}}" onClick="{{a.pick}}" aria-pressed="{{a.sel}}">{{a.label}}</button></sc-for></div></div>
+              </div>
+            </sc-if>
+            <sc-if value="{{tabP}}" hint-placeholder-val="{{ false }}">
+              <div style="display: flex; flex-direction: column; gap: 12px">
+                <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px"><sc-for list="{{e.photos}}" as="p" hint-placeholder-count="5"><div class="{{p.cls}}"><img src="{{p.img}}" alt="{{p.alt}}"><sc-if value="{{p.isCover}}" hint-placeholder-val="{{ false }}"><span class="cb2">Cover</span></sc-if><span class="mv2"><button type="button" onClick="{{p.left}}" aria-label="Move left"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button><button type="button" onClick="{{p.cover}}" aria-label="Make cover"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"></path></svg></button></span></div></sc-for></div>
+                <button type="button" class="empty2" style="cursor: pointer; font: inherit; background: none; width: 100%">+ Upload photos (JPG or WebP, at least 1600 px wide)</button>
+                <span class="sub">The first photo is the cover on cards, the map and the comparison table.</span>
+              </div>
+            </sc-if>
+            <sc-if value="{{tabF}}" hint-placeholder-val="{{ false }}">
+              <div style="display: flex; flex-direction: column; gap: 12px">
+                <span class="sub">Plans shown on the website for {{e.proj}}. Buyers can switch between them in the quick view.</span>
+                <div style="display: flex; flex-wrap: wrap; gap: 6px"><sc-for list="{{e.plans}}" as="p" hint-placeholder-count="4"><button type="button" class="{{p.cls}}" onClick="{{p.pick}}" aria-pressed="{{p.sel}}">{{p.label}}</button></sc-for></div>
+                <div class="mplan" role="img" aria-label="{{e.planAria}}"><sc-for list="{{e.rooms}}" as="r" hint-placeholder-count="8"><span style="grid-column: {{r.c}}; grid-row: {{r.r}}">{{r.n}}<em>{{r.a}} m²</em></span></sc-for></div>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap"><button type="button" class="btn btn-ghost">Replace plan (PDF or SVG)</button><button type="button" class="btn btn-ghost">Edit room labels</button></div>
+              </div>
+            </sc-if>
+            <sc-if value="{{tabV}}" hint-placeholder-val="{{ false }}">
+              <div style="display: flex; flex-direction: column; gap: 12px">
+                <sc-for list="{{e.vis}}" as="v" hint-placeholder-count="5"><div style="display: flex; gap: 12px; align-items: center; justify-content: space-between"><span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 13.5px">{{v.t}}</strong><span class="sub">{{v.d}}</span></span><button type="button" class="{{v.cls}}" onClick="{{v.toggle}}" aria-pressed="{{v.on}}" aria-label="{{v.t}}"></button></div></sc-for>
+                <label class="f">Page address<input type="text" value="{{e.slug}}" readonly></label>
+                <div class="serp2" aria-label="Search result preview"><span class="u">galaxystar.et › properties › {{e.slugShort}}</span><span class="t">{{e.unit}} in {{e.area}} · ETB {{e.priceTxt}} | Galaxy Star</span><span class="d">{{e.descShort}}</span></div>
+              </div>
+            </sc-if>
+            <div style="display: flex; gap: 10px; justify-content: space-between; align-items: center; flex-wrap: wrap; border-top: 1px solid var(--k-1C2850); padding-top: 14px"><span class="sub">{{e.dirtyTxt}}</span><span style="display: flex; gap: 8px"><button type="button" class="btn btn-ghost" onClick="{{discard}}">Discard</button><button type="button" class="btn btn-gold" onClick="{{publish}}">Publish changes</button></span></div>
+          </section>
+          <section class="card" aria-labelledby="pv-h">
+            <div class="ch"><h2 id="pv-h" class="ct">Website preview</h2><div class="seg" role="group" aria-label="Preview theme"><sc-for list="{{pvModes}}" as="m" hint-placeholder-count="2"><button type="button" class="{{m.cls}}" onClick="{{m.pick}}">{{m.label}}</button></sc-for></div></div>
+            <div class="{{pvCls}}"><div class="bar"><i></i><i></i><i></i><span>galaxystar.et/properties</span></div>
+              <div class="wcard"><div class="wi"><img src="{{e.cover}}" alt=""><span class="ws" style="color: {{e.stColor}}">{{e.stTxt}}</span></div>
+                <div class="wb"><span class="wp">ETB {{e.priceTxt}}</span><span style="font-size: 12.5px; opacity: .75">{{e.bedsTxt}} · {{e.baths}} bath · {{e.m2}} m² · {{e.compl}}</span><strong style="font-size: 14px">{{e.unit}} · {{e.proj}}</strong><span style="font-size: 12px; opacity: .65">{{e.area}}, Addis Ababa · {{e.id}}</span></div>
+              </div>
+            </div>
+          </section>
+        </aside>
+      </div>
+      <sc-if value="{{hasToast}}" hint-placeholder-val="{{ false }}"><div class="toast" role="status">{{toast}}</div></sc-if>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["dark","light"],"default":"dark","section":"Theme"},"motion":{"editor":"boolean","default":true,"section":"Motion"},"$preview":{"width":1440,"height":1900}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { theme: null, cat: 'all', sel: 'GS-P-0142', etab: 'd', over: {}, draft: {}, plan: 0, pv: 'dark', toast: '', extra: [] };
+  }
+  get CPX() {
+    const l = (this.state && this.state.theme ? this.state.theme : (this.props.theme === 'light' ? 'light' : 'dark')) === 'light';
+    const o = {};
+    ['CrmDashboard', 'CrmLeads', 'CrmPipeline', 'CrmLead', 'CrmSchedule', 'CrmInventory', 'CrmListings', 'CrmProjects', 'CrmLeadGen', 'CrmWebsite', 'CrmContent', 'CrmCompany', 'CrmReports', 'Main', 'Properties', 'Projects', 'Property', 'Diaspora', 'Insights', 'About'].forEach((n) => { o[n] = (l ? n + 'Light' : n) + '.dc.html'; });
+    return o;
+  }
+  componentWillUnmount() { clearTimeout(this._tt); }
+  renderVals() {
+    const s = this.state;
+    const THEME = this.state.theme || (this.props.theme === 'light' ? 'light' : 'dark');
+    const CP = this.CPX;
+    const active = 'listings';
+    const I = {
+      dash: 'M4 13h6V4H4zM14 20h6v-9h-6zM14 4v4h6V4zM4 20h6v-3H4z',
+      leads: 'M16 20v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M22 20v-1a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8',
+      user: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6',
+      cal: 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4',
+      bld: 'M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3',
+      form: 'M5 4h14v16H5zM9 9h6M9 13h6M9 17h3',
+      mega: 'M3 11v2a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1zM17 8a5 5 0 0 1 0 8',
+      globe: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z',
+      chart: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
+      shield: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z'
+    };
+    const N = (key, label, href, icon, badge, badgeCls) => ({ label, href, icon, cls: 'ni' + (key === active ? ' on' : ''), hasBadge: !!badge, badge: badge || '', badgeCls: badgeCls || 'badge' });
+    const nav = [
+      { title: 'Overview', items: [N('dash', 'Dashboard', CP.CrmDashboard, I.dash)] },
+      { title: 'Sales', items: [N('inbox', 'Leads inbox', CP.CrmLeads, 'M4 13h4l2 3h4l2-3h4M4 13l2-8h12l2 8v6H4z', '18', 'badge'), N('pipe', 'Pipeline', CP.CrmPipeline, I.leads, '12', 'badge g'), N('lead', 'Customers', CP.CrmLead, I.user), N('sched', 'Follow-ups & visits', CP.CrmSchedule, I.cal, '7')] },
+      { title: 'Inventory', items: [N('inv', 'Units & reservations', CP.CrmInventory, I.bld), N('listings', 'Website listings', CP.CrmListings, 'M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z'), N('projects', 'Projects', CP.CrmProjects, 'M4 21V9h7v12M11 13h9v8M2 21h20M6 9V4l9 3M15 7v6')] },
+      { title: 'Marketing', items: [N('gen', 'Lead capture & forms', CP.CrmLeadGen, I.form), N('camp', 'Campaigns & UTM', CP.CrmLeadGen, I.mega)] },
+      { title: 'Website CMS', items: [N('web', 'Home & pages', CP.CrmWebsite, I.globe), N('content', 'Insights & newsroom', CP.CrmContent, 'M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2zM17 9h3v10a2 2 0 0 1-2 2M8 9h5M8 13h5M8 17h3'), N('company', 'Menu, about & careers', CP.CrmCompany, 'M3 8h18v12H3zM8 8V5h8v3M3 13h18')] },
+      { title: 'Admin', items: [N('rep', 'Reports', CP.CrmReports, I.chart), N('roles', 'Users, roles & audit', CP.CrmReports, I.shield)] }
+    ];
+    const IM = { tower: '../assets/img/gs-tower.jpg', bright: '../assets/img/gs-living-bright.jpg', lounge: '../assets/img/gs-lounge.jpg', facade: '../assets/img/gs-facade.jpg', blue: '../assets/img/gs-living-blue.jpg', rest: '../assets/img/gs-rest.jpg', villa: '../assets/img/gs-villa-pool.jpg', hero: '../assets/img/gs-hero.jpg', white: '../assets/img/gs-white-house.jpg', dusk: '../assets/img/gs-house-dusk.jpg', glass: '../assets/img/gs-glass.jpg', advisors: '../assets/img/gs-advisors.jpg', enter: '../assets/img/gs-enter.jpg', gather: '../assets/img/gs-gather.jpg', bath: '../assets/img/gs-bath.jpg', arrive: '../assets/img/gs-arrive.jpg', band: '../assets/img/gs-band.jpg', docs: '../assets/img/gs-docs.jpg', keys: '../assets/img/gs-keys.jpg' };
+    const R = (n, a, c, r) => ({ n, a, c, r });
+    const PL = {
+      studio: [R('Studio', 30, '1 / 5', '1 / 4'), R('Kitchenette', 5, '5 / 7', '1 / 2'), R('Bath', 4, '5 / 7', '2 / 3'), R('Wardrobe', 2, '5 / 7', '3 / 4'), R('Balcony', 5, '1 / 7', '4 / 5')],
+      b1: [R('Living & kitchen', 30, '1 / 4', '1 / 3'), R('Bedroom', 16, '4 / 7', '1 / 3'), R('Entry', 4, '1 / 2', '3 / 4'), R('Dining', 9, '2 / 4', '3 / 5'), R('Bath', 5, '4 / 5', '3 / 4'), R('Wardrobe', 3, '5 / 7', '3 / 4'), R('Balcony', 5, '4 / 7', '4 / 5')],
+      b2: [R('Living & dining', 36, '1 / 4', '1 / 3'), R('Kitchen', 11, '4 / 5', '1 / 2'), R('Bath', 5, '4 / 5', '2 / 3'), R('Master', 20, '5 / 7', '1 / 3'), R('Bedroom 2', 14, '1 / 3', '3 / 5'), R('Balcony', 9, '3 / 5', '3 / 5'), R('Ensuite', 5, '5 / 7', '3 / 5')],
+      b3: [R('Living & dining', 42, '1 / 4', '1 / 3'), R('Kitchen', 14, '4 / 5', '1 / 2'), R('Laundry', 4, '4 / 5', '2 / 3'), R('Master', 24, '5 / 7', '1 / 3'), R('Bedroom 2', 16, '1 / 3', '3 / 5'), R('Bath', 6, '3 / 4', '3 / 5'), R('Ensuite', 6, '4 / 5', '3 / 5'), R('Bedroom 3', 14, '5 / 7', '3 / 5')],
+      b4: [R('Double-height living', 58, '1 / 4', '1 / 3'), R('Kitchen', 18, '4 / 5', '1 / 3'), R('Master suite', 30, '5 / 7', '1 / 3'), R('Bedroom 2', 18, '1 / 3', '3 / 5'), R('Bedroom 3', 15, '3 / 4', '3 / 5'), R('Bath & study', 16, '4 / 5', '3 / 5'), R('Bedroom 4', 16, '5 / 7', '3 / 5')],
+      ph: [R('Grand living', 64, '1 / 4', '1 / 3'), R('Kitchen', 18, '4 / 5', '1 / 2'), R('Dining', 16, '4 / 5', '2 / 3'), R('Master suite', 38, '5 / 7', '1 / 3'), R('Bedrooms 2–3', 36, '1 / 3', '3 / 5'), R('Bed 4 & bath', 24, '3 / 4', '3 / 5'), R('Terrace & pool', 64, '4 / 7', '3 / 5')],
+      vg: [R('Living', 60, '1 / 4', '1 / 3'), R('Dining', 24, '4 / 5', '1 / 3'), R('Kitchen', 22, '5 / 7', '1 / 2'), R('Guest bed', 18, '5 / 7', '2 / 3'), R('Family room', 32, '1 / 3', '3 / 5'), R('Guest bath', 6, '3 / 4', '3 / 5'), R('Pool deck', 48, '4 / 7', '3 / 5')],
+      vf: [R('Master suite', 42, '1 / 4', '1 / 3'), R('Walk-in & ensuite', 20, '4 / 5', '1 / 3'), R('Bedroom 2', 20, '5 / 7', '1 / 3'), R('Bedroom 3', 18, '1 / 3', '3 / 5'), R('Bath & study', 16, '3 / 4', '3 / 5'), R('Bedroom 4', 20, '4 / 7', '3 / 5')],
+      tg: [R('Living & dining', 38, '1 / 4', '1 / 3'), R('Kitchen', 14, '4 / 5', '1 / 3'), R('Garden', 30, '5 / 7', '1 / 3'), R('WC & store', 6, '1 / 2', '3 / 5'), R('Bedroom 3', 14, '2 / 4', '3 / 5'), R('Parking', 28, '4 / 7', '3 / 5')],
+      tf: [R('Master', 24, '1 / 4', '1 / 3'), R('Ensuite', 11, '4 / 5', '1 / 3'), R('Bedroom 2', 16, '5 / 7', '1 / 3'), R('Family lounge', 20, '1 / 4', '3 / 5'), R('Bath', 6, '4 / 5', '3 / 5'), R('Balcony', 10, '5 / 7', '3 / 5')],
+      off: [R('Open workspace', 260, '1 / 5', '1 / 4'), R('Meeting', 30, '5 / 7', '1 / 2'), R('Manager', 24, '5 / 7', '2 / 3'), R('Pantry & store', 18, '5 / 7', '3 / 4'), R('Reception', 28, '1 / 3', '4 / 5'), R('Lifts & lobby', 50, '3 / 7', '4 / 5')],
+      osuite: [R('Open office', 62, '1 / 5', '1 / 4'), R('Meeting', 16, '5 / 7', '1 / 2'), R('Private office', 14, '5 / 7', '2 / 3'), R('Pantry', 6, '5 / 7', '3 / 4'), R('Reception', 14, '1 / 4', '4 / 5'), R('WC', 8, '4 / 7', '4 / 5')],
+      ret: [R('Shop floor', 70, '1 / 5', '1 / 4'), R('Storage', 14, '5 / 7', '1 / 3'), R('Back office', 6, '5 / 7', '3 / 4'), R('Display window', 8, '1 / 5', '4 / 5'), R('WC & service', 5, '5 / 7', '4 / 5')]
+    };
+    const PJP = { 'Bole Sky Residences': [['2 bed', 'b2'], ['3 bed', 'b3'], ['4 bed duplex', 'b4'], ['Penthouse', 'ph']], 'Bole Sky Penthouse': [['Penthouse', 'ph'], ['3 bed', 'b3']], 'Sarbet Heights': [['Studio', 'studio'], ['1 bed', 'b1'], ['2 bed', 'b2']], 'CMC Garden Villas': [['Ground floor', 'vg'], ['First floor', 'vf']], 'Lebu Hillside Villas': [['Ground floor', 'vg'], ['First floor', 'vf']], 'CMC Townhomes': [['Ground floor', 'tg'], ['First floor', 'tf']], 'Ayat Townhomes': [['Ground floor', 'tg'], ['First floor', 'tf']], 'Ayat Family Residences': [['2 bed', 'b2'], ['3 bed', 'b3']], 'Old Airport Residences': [['2 bed', 'b2'], ['3 bed', 'b3']], 'Kazanchis Business Tower': [['Office floor', 'off'], ['Office suite', 'osuite']], 'Bole Sky Retail': [['Shop unit', 'ret']] };
+    const X = (id, unit, proj, cat, type, area, price, beds, baths, m2, st, compl, img, gal, amen, m, desc) => ({ id, unit, proj, cat, type, area, price, beds, baths, m2, st, compl, img, gal, amen, views: m[0], saves: m[1], cmps: m[2], enq: m[3], feat: m[4] === 1, pub: st !== 'sd', desc });
+    const A1 = ['Parking', 'Lift', 'Backup power', 'Gym', 'Security'];
+    const BASE = [
+      X('GS-P-0142', '3 bed apartment', 'Bole Sky Residences', 'apartment', 'Apartment', 'Bole', 21.4, 3, 2, 168, 'av', 'Ready to move', IM.tower, [IM.tower, IM.enter, IM.gather, IM.rest, IM.bath], A1, [1240, 86, 31, 14, 1], 'Corner home on floor 12 of Tower B with floor-to-ceiling glazing toward the city, a covered balcony and one parking space.'),
+      X('GS-P-0143', '2 bed apartment', 'Bole Sky Residences', 'apartment', 'Apartment', 'Bole', 16.2, 2, 2, 128, 'av', 'Ready to move', IM.bright, [IM.bright, IM.gather, IM.rest, IM.bath, IM.tower], A1, [980, 61, 22, 9, 0], 'Bright 2 bed on floor 8 with an open kitchen and balcony.'),
+      X('GS-P-0150', '4 bed duplex', 'Bole Sky Residences', 'apartment', 'Duplex', 'Bole', 31.8, 4, 3, 236, 'rs', 'Ready to move', IM.enter, [IM.enter, IM.gather, IM.rest, IM.bath, IM.tower], A1.concat(['Terrace']), [760, 54, 18, 6, 0], 'Two-level duplex with a double-height living room and a private terrace.'),
+      X('GS-P-0151', 'Penthouse', 'Bole Sky Penthouse', 'penthouse', 'Penthouse', 'Bole', 58.5, 5, 5, 296, 'av', 'Off-plan · Q1 2027', IM.lounge, [IM.lounge, IM.hero, IM.enter, IM.bath, IM.tower], ['Parking', 'Lift', 'Backup power', 'Pool', 'Gym', 'Security', 'Terrace'], [1510, 120, 40, 11, 1], 'Top-floor penthouse with a wraparound terrace and private plunge pool.'),
+      X('GS-P-0207', '2 bed apartment', 'Sarbet Heights', 'apartment', 'Apartment', 'Sarbet', 12.9, 2, 2, 112, 'av', 'Off-plan · Q3 2027', IM.facade, [IM.facade, IM.bright, IM.gather, IM.rest, IM.bath], ['Parking', 'Lift', 'Backup power', 'Security'], [1120, 70, 35, 12, 1], 'Well-planned 2 bed with a 30% down payment and installments to completion.'),
+      X('GS-P-0208', '1 bed apartment', 'Sarbet Heights', 'apartment', 'Apartment', 'Sarbet', 8.4, 1, 1, 74, 'av', 'Off-plan · Q3 2027', IM.gather, [IM.gather, IM.bright, IM.rest, IM.bath, IM.facade], ['Parking', 'Lift', 'Security'], [890, 44, 19, 8, 0], 'Efficient 1 bed with an open kitchen.'),
+      X('GS-P-0209', 'Studio', 'Sarbet Heights', 'studio', 'Studio', 'Sarbet', 5.9, 0, 1, 46, 'av', 'Off-plan · Q3 2027', IM.rest, [IM.rest, IM.bath, IM.gather, IM.facade, IM.bright], ['Lift', 'Security'], [1340, 97, 28, 10, 0], 'Smart studio with a kitchenette and balcony.'),
+      X('GS-P-0301', '4 bed villa', 'CMC Garden Villas', 'villa', 'Villa', 'CMC', 48.0, 4, 4, 320, 'rs', 'Ready to move', IM.villa, [IM.villa, IM.blue, IM.gather, IM.rest, IM.bath], ['Parking', 'Garden', 'Pool', 'Security', 'Backup power'], [870, 66, 21, 5, 0], 'Contemporary villa with a private pool and garden.'),
+      X('GS-P-0302', '5 bed villa', 'CMC Garden Villas', 'villa', 'Villa', 'CMC', 62.0, 5, 5, 410, 'av', 'Ready to move', IM.hero, [IM.hero, IM.lounge, IM.enter, IM.rest, IM.bath], ['Parking', 'Garden', 'Pool', 'Security', 'Backup power', 'Terrace'], [1060, 91, 27, 7, 1], 'Five suites, a pool terrace and staff quarters.'),
+      X('GS-P-0310', '3 bed townhouse', 'CMC Townhomes', 'townhouse', 'Townhouse', 'CMC', 27.5, 3, 3, 210, 'av', 'Off-plan · Q2 2027', IM.white, [IM.white, IM.bright, IM.gather, IM.rest, IM.bath], ['Parking', 'Garden', 'Security'], [640, 38, 24, 6, 0], 'Three-level townhouse with a private garden.'),
+      X('GS-P-0311', '4 bed townhouse', 'Ayat Townhomes', 'townhouse', 'Townhouse', 'Ayat', 24.8, 4, 3, 230, 'av', 'Ready to move', IM.dusk, [IM.dusk, IM.blue, IM.gather, IM.rest, IM.bath], ['Parking', 'Garden', 'Security', 'Backup power'], [700, 49, 17, 5, 0], 'Family townhouse with a garden terrace.'),
+      X('GS-P-0401', '3 bed apartment', 'Ayat Family Residences', 'apartment', 'Apartment', 'Ayat', 14.6, 3, 2, 145, 'sd', 'Ready to move', IM.blue, [IM.blue, IM.gather, IM.rest, IM.bath, IM.dusk], ['Parking', 'Lift', 'Security'], [410, 12, 6, 2, 0], 'Sold. Similar homes are coming in the next phase.'),
+      X('GS-P-0402', '2 bed apartment', 'Ayat Family Residences', 'apartment', 'Apartment', 'Ayat', 10.8, 2, 1, 104, 'av', 'Ready to move', IM.band, [IM.band, IM.gather, IM.rest, IM.bath, IM.blue], ['Parking', 'Lift', 'Security'], [930, 58, 26, 9, 0], 'Ready-to-move 2 bed with a fireplace lounge.'),
+      X('GS-P-0501', 'Office floor', 'Kazanchis Business Tower', 'office', 'Office', 'Kazanchis', 65.0, 0, 2, 410, 'av', 'Ready to move', IM.glass, [IM.glass, IM.advisors, IM.docs, IM.facade, IM.keys], ['Parking', 'Lift', 'Backup power', 'Security'], [380, 14, 5, 3, 0], 'Full office floor — buy or lease.'),
+      X('GS-P-0502', 'Office suite', 'Kazanchis Business Tower', 'office', 'Office', 'Kazanchis', 18.5, 0, 1, 120, 'av', 'Ready to move', IM.advisors, [IM.advisors, IM.glass, IM.docs, IM.facade, IM.keys], ['Parking', 'Lift', 'Backup power', 'Security'], [450, 19, 7, 4, 0], 'Fitted suite for a team of 10–14.'),
+      X('GS-P-0601', 'Ground-floor shop', 'Bole Sky Retail', 'retail', 'Retail', 'Bole', 22.0, 0, 1, 95, 'av', 'Ready to move', IM.facade, [IM.facade, IM.glass, IM.tower, IM.keys, IM.advisors], ['Parking', 'Security', 'Backup power'], [300, 11, 4, 2, 0], 'Street-facing shop at the base of Bole Sky.'),
+      X('GS-P-0701', '5 bed villa', 'Lebu Hillside Villas', 'villa', 'Villa', 'Lebu', 54.0, 5, 5, 380, 'av', 'Off-plan · Q4 2027', IM.arrive, [IM.arrive, IM.hero, IM.lounge, IM.rest, IM.bath], ['Parking', 'Garden', 'Pool', 'Security', 'Terrace'], [990, 83, 30, 8, 0], 'Hillside villas with city views and private pools.'),
+      X('GS-P-0801', '3 bed apartment', 'Old Airport Residences', 'apartment', 'Apartment', 'Old Airport', 19.6, 3, 2, 150, 'av', 'Ready to move', IM.gather, [IM.gather, IM.bright, IM.rest, IM.bath, IM.band], A1, [820, 57, 29, 7, 0], 'Generous 3 bed close to embassies and schools.')
+    ].concat(s.extra);
+    const full = (x) => Object.assign({}, x, s.over[x.id] || {});
+    const ALL = BASE.map(full);
+    const sel0 = ALL.find((x) => x.id === s.sel) || ALL[0];
+    const e0 = Object.assign({}, sel0, s.draft);
+    const dirty = Object.keys(s.draft).length > 0;
+    const ETB = (m) => (Number(m) || 0).toFixed(1) + 'M';
+    const ST = { av: ['Available', 'p p-av', '#4BE39A'], rs: ['Reserved', 'p p-rs', '#F7C25A'], sd: ['Sold', 'p p-sd', '#FF9C9C'] };
+    const CATS = [['all', 'All'], ['apartment', 'Apartments'], ['villa', 'Villas'], ['townhouse', 'Townhouses'], ['penthouse', 'Penthouses'], ['studio', 'Studios'], ['office', 'Offices'], ['retail', 'Retail']];
+    const list = ALL.filter((x) => s.cat === 'all' || x.cat === s.cat);
+    const toast = (t) => { this.setState({ toast: t }); clearTimeout(this._tt); this._tt = setTimeout(() => this.setState({ toast: '' }), 2600); };
+    const setOver = (id, patch) => this.setState({ over: Object.assign({}, s.over, { [id]: Object.assign({}, s.over[id] || {}, patch) }) });
+    const setD = (k, num) => (ev) => { const v = num ? Number(ev.target.value) : ev.target.value; this.setState({ draft: Object.assign({}, s.draft, { [k]: v }) }); };
+    const gal = e0.gal.slice();
+    const plans = PJP[e0.proj] || [['Unit layout', 'b2']];
+    const pi = Math.min(s.plan, plans.length - 1);
+    const AMEN = ['Parking', 'Lift', 'Backup power', 'Security', 'Garden', 'Pool', 'Gym', 'Terrace'];
+    const moveCover = (i) => { const g = gal.slice(); const [x] = g.splice(i, 1); g.unshift(x); this.setState({ draft: Object.assign({}, s.draft, { gal: g, img: g[0] }) }); };
+    const moveLeft = (i) => { if (i === 0) return; const g = gal.slice(); const t = g[i - 1]; g[i - 1] = g[i]; g[i] = t; this.setState({ draft: Object.assign({}, s.draft, { gal: g, img: g[0] }) }); };
+    const VIS = [['pub', 'Published on the website', 'Hidden listings keep their link for existing leads'], ['feat', 'Featured on Home', 'Shows in the Home property carousel'], ['map', 'Show on the map', 'Pin appears in Properties › Map view'], ['price', 'Show price', 'Off shows “Price on request”'], ['cmp', 'Allow compare', 'Buyers can add it to the comparison table']];
+    const slug = '/properties/' + (e0.proj + ' ' + e0.unit).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '');
+
+    return {
+      rootCls: 'crm' + (THEME === 'light' ? ' light' : '') + (this.props.motion === false ? ' still' : ''), CP, isLightT: THEME === 'light', isDarkT: THEME !== 'light', themeLabel: THEME === 'light' ? 'Switch to dark theme' : 'Switch to light theme', toggleTheme: () => this.setState({ theme: THEME === 'light' ? 'dark' : 'light' }),
+      nav,
+      k: { pub: ALL.filter((x) => x.pub).length, feat: ALL.filter((x) => x.feat).length, enq: ALL.reduce((a, x) => a + x.enq, 0), cmp: ALL.reduce((a, x) => a + x.cmps, 0), saves: ALL.reduce((a, x) => a + x.saves, 0).toLocaleString('en-US') },
+      tabs: CATS.map(([k, label]) => ({ label, n: ALL.filter((x) => k === 'all' || x.cat === k).length, sel: s.cat === k ? 'true' : 'false', cls: s.cat === k ? 'on' : '', pick: () => this.setState({ cat: k }) })),
+      list: list.map((x) => ({ id: x.id, img: x.img, title: x.unit + ' · ' + x.proj, area: x.area, priceTxt: ETB(x.price), views: x.views.toLocaleString('en-US'), saves: x.saves, cmps: x.cmps, enq: x.enq, stTxt: ST[x.st][0], stCls: ST[x.st][1], rowCls: 'row' + (x.id === sel0.id ? ' on' : ''), editLabel: 'Edit ' + x.unit + ' at ' + x.proj, pick: () => this.setState({ sel: x.id, draft: {}, plan: 0 }), starCls: 'star' + (x.feat ? ' on' : ''), featStr: x.feat ? 'true' : 'false', featLabel: (x.feat ? 'Remove from' : 'Feature on') + ' Home: ' + x.id, toggleFeat: () => { setOver(x.id, { feat: !x.feat }); toast(x.id + (x.feat ? ' removed from' : ' featured on') + ' Home'); }, pubCls: 'sw2' + (x.pub ? ' on' : ''), pubStr: x.pub ? 'true' : 'false', pubLabel: (x.pub ? 'Unpublish ' : 'Publish ') + x.id, togglePub: () => { setOver(x.id, { pub: !x.pub }); toast(x.id + (x.pub ? ' hidden from' : ' published to') + ' the website'); } })),
+      newListing: () => { const id = 'GS-P-09' + (10 + s.extra.length); const nx = Object.assign({}, BASE[1], { id, unit: 'New listing', st: 'av', views: 0, saves: 0, cmps: 0, enq: 0, feat: false, pub: false }); this.setState({ extra: s.extra.concat([nx]), sel: id, draft: {}, etab: 'd' }); toast('Draft listing ' + id + ' created · not yet published'); },
+      etabs: [['d', 'Details'], ['p', 'Photos'], ['f', 'Floor plans'], ['v', 'Visibility & SEO']].map(([k, label]) => ({ label, sel: s.etab === k ? 'true' : 'false', cls: s.etab === k ? 'on' : '', pick: () => this.setState({ etab: k }) })),
+      tabD: s.etab === 'd', tabP: s.etab === 'p', tabF: s.etab === 'f', tabV: s.etab === 'v',
+      e: {
+        id: e0.id, unit: e0.unit, proj: e0.proj, type: e0.type, area: e0.area, price: e0.price, st: e0.st, beds: e0.beds, baths: e0.baths, m2: e0.m2, compl: e0.compl, desc: e0.desc,
+        title: e0.unit + ' · ' + e0.proj, edited: dirty ? 'now (unsaved)' : '2 days ago by Hana G.', stTxt: ST[e0.st][0], stCls: ST[e0.st][1], stColor: ST[e0.st][2],
+        priceTxt: e0.showPrice === false ? 'Price on request' : ETB(e0.price), bedsTxt: e0.beds ? e0.beds + ' bed' : (e0.cat === 'office' || e0.cat === 'retail' ? 'Open plan' : 'Studio'), cover: e0.img || gal[0],
+        amen: AMEN.map((a) => { const on = e0.amen.indexOf(a) >= 0; return { label: a, sel: on ? 'true' : 'false', cls: 'cp' + (on ? ' on' : ''), pick: () => this.setState({ draft: Object.assign({}, s.draft, { amen: on ? e0.amen.filter((z) => z !== a) : e0.amen.concat([a]) }) }) }; }),
+        photos: gal.map((img, i) => ({ img, alt: 'Photo ' + (i + 1), isCover: i === 0, cls: 'ph' + (i === 0 ? ' cv' : ''), cover: () => moveCover(i), left: () => moveLeft(i) })),
+        plans: plans.map((p, i) => ({ label: p[0], sel: i === pi ? 'true' : 'false', cls: 'cp' + (i === pi ? ' on' : ''), pick: () => this.setState({ plan: i }) })),
+        rooms: PL[plans[pi][1]], planAria: 'Floor plan: ' + plans[pi][0],
+        vis: VIS.map(([k, t, d]) => { const on = k === 'pub' ? e0.pub : k === 'feat' ? e0.feat : k === 'price' ? e0.showPrice !== false : e0['v_' + k] !== false; return { t, d, on: on ? 'true' : 'false', cls: 'sw2' + (on ? ' on' : ''), toggle: () => this.setState({ draft: Object.assign({}, s.draft, { [k === 'price' ? 'showPrice' : k === 'pub' || k === 'feat' ? k : 'v_' + k]: !on }) }) }; }),
+        slug, slugShort: slug.replace('/properties/', ''), descShort: (e0.desc || '').slice(0, 150),
+        dirtyTxt: dirty ? 'Unsaved changes · preview updates live' : 'All changes published'
+      },
+      setF: { unit: setD('unit'), type: setD('type'), area: setD('area'), price: setD('price', true), st: setD('st'), beds: setD('beds', true), baths: setD('baths', true), m2: setD('m2', true), compl: setD('compl'), desc: setD('desc') },
+      discard: () => this.setState({ draft: {} }),
+      publish: () => { if (!dirty) { toast('Nothing to publish'); return; } setOver(sel0.id, s.draft); this.setState({ draft: {} }); toast(sel0.id + ' published · Properties page updated · logged in audit trail'); },
+      pvModes: [['dark', 'Dark site'], ['light', 'Light site']].map(([k, label]) => ({ label, cls: s.pv === k ? 'on' : '', pick: () => this.setState({ pv: k }) })),
+      pvCls: 'prevw' + (s.pv === 'light' ? ' lt' : ''),
+      hasToast: !!s.toast, toast: s.toast
+    };
+  }
+}
+</script>
+</body>
+</html>

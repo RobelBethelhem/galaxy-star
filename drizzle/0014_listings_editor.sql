@@ -1,0 +1,2 @@
+ALTER TABLE `listings` ADD `og_media_id` char(36);--> statement-breakpoint
+ALTER TABLE `listings` ADD CONSTRAINT `listings_og_media_id_media_id_fk` FOREIGN KEY (`og_media_id`) REFERENCES `media`(`id`) ON DELETE set null ON UPDATE no action;

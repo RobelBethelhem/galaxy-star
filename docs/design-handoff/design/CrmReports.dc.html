@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Galaxy Star CRM — Reports, roles &amp; audit</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../assets/css/crm-tokens.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:var(--k-070C1F)}
+*{box-sizing:border-box}
+a{color:var(--k-F3D48C);text-decoration:none}a:hover{color:var(--k-FFE7B0)}
+.crm{font-family:Manrope,system-ui,sans-serif;color:var(--k-EDF0F7);background:var(--k-070C1F);min-height:100vh;display:flex;flex-wrap:wrap;font-size:14px}
+.disp{font-family:Unbounded,Manrope,sans-serif}
+.side{flex:1 1 240px;background:var(--k-0A1028);border-right:1px solid var(--k-18224A);padding:20px 14px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.side::before{content:"";position:absolute;inset:0 0 auto 0;height:180px;pointer-events:none;background-image:radial-gradient(1px 1px at 20px 30px,var(--k-FFFFFF),transparent),radial-gradient(1px 1px at 120px 70px,var(--k-CFD8FF),transparent),radial-gradient(1.4px 1.4px at 200px 40px,var(--k-F3D48C),transparent),radial-gradient(1px 1px at 60px 120px,var(--k-FFFFFF),transparent);background-size:240px 160px;opacity:.5;animation:twinkle 4s ease-in-out infinite alternate}
+.ng{display:flex;flex-direction:column;gap:2px;position:relative}
+.ngt{font:800 10px/1 Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--k-7E89AD);padding:10px 12px 8px}
+.ni{display:flex;align-items:center;gap:12px;min-height:40px;padding:0 12px;border-radius:10px;color:var(--k-B7BFD8);font-weight:600;font-size:14px;position:relative;transition:background .2s,color .2s}
+.ni:hover{background:rgb(var(--r-255-255-255) / .05);color:var(--k-EDF0F7)}
+.ni.on{background:linear-gradient(90deg,rgb(var(--r-217-174-95) / .18),rgb(var(--r-217-174-95) / .02));color:var(--k-F3D48C)}
+.ni.on::before{content:"";position:absolute;left:-14px;top:8px;bottom:8px;width:3px;border-radius:0 3px 3px 0;background:var(--k-D9AE5F);box-shadow:0 0 12px rgb(var(--r-217-174-95) / .8)}
+.badge{margin-left:auto;min-width:22px;height:20px;padding:0 6px;border-radius:999px;background:rgb(var(--r-255-138-138) / .14);color:var(--k-FF9C9C);font:800 11px/20px Manrope,sans-serif;text-align:center}
+.badge.g{background:rgb(var(--r-217-174-95) / .16);color:var(--k-F3D48C)}
+.main{flex:999 1 640px;min-width:0;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px clamp(16px,2.5vw,32px);border-bottom:1px solid var(--k-18224A);background:rgb(var(--r-7-12-31) / .88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);position:sticky;top:0;z-index:20}
+.search{flex:1 1 280px;display:flex;align-items:center;gap:10px;height:44px;padding:0 14px;border-radius:12px;background:var(--k-0E1631);border:1px solid var(--k-1C2850);color:var(--k-8690B0)}
+.search input{flex:1;background:none;border:0;color:var(--k-EDF0F7);font:500 14px Manrope,sans-serif;outline:none;min-width:0}
+.content{padding:22px clamp(16px,2.5vw,32px) 48px;display:flex;flex-direction:column;gap:18px;min-width:0}
+.card{background:var(--k-0E1631);border:1px solid var(--k-1C2850);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.ct{margin:0;font-size:15px;font-weight:800}
+.sub{font-size:12px;color:var(--k-8690B0)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 14px;border-radius:10px;font:700 13px Manrope,sans-serif;border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:.2s;color:var(--k-EDF0F7)}
+.btn-gold{background:var(--k-D9AE5F);color:var(--k-0A0F24)}.btn-gold:hover{background:var(--k-F3D48C);color:var(--k-0A0F24)}
+.btn-ghost{background:var(--k-111A3A);border-color:var(--k-26326A)}.btn-ghost:hover{border-color:var(--k-D9AE5F);color:var(--k-F3D48C)}
+.sel{height:40px;border-radius:10px;border:1px solid var(--k-26326A);background:var(--k-111A3A);color:var(--k-EDF0F7);font:600 13px Manrope,sans-serif;padding:0 10px}
+.rl{display:flex;flex-direction:column;gap:4px}
+.rb{display:flex;flex-direction:column;gap:2px;align-items:flex-start;padding:10px 12px;border-radius:10px;border:1px solid transparent;background:none;color:var(--k-C9D0E6);font:700 13px Manrope,sans-serif;cursor:pointer;text-align:left;min-height:44px;width:100%}
+.rb span{font-size:11px;font-weight:600;color:var(--k-8690B0)}
+.rb:hover{background:rgb(var(--r-255-255-255) / .03)}
+.rb.on{border-color:var(--k-D9AE5F);background:rgb(var(--r-217-174-95) / .08);color:var(--k-F3D48C)}
+.brow{display:grid;grid-template-columns:170px minmax(0,1fr) 60px;gap:12px;align-items:center;font-size:13px;position:relative}
+.btrack{height:12px;position:relative}
+.bfill{position:absolute;left:0;top:0;bottom:0;border-radius:0 4px 4px 0;background:var(--k-6F86F0);transform-origin:left;animation:grow 1s cubic-bezier(.2,.7,.2,1) both}
+.brow:hover .bfill{filter:brightness(1.2)}
+.brow .tip{position:absolute;left:182px;bottom:calc(100% + 4px);z-index:3;padding:6px 10px;border-radius:8px;background:var(--k-1A2350);border:1px solid var(--k-2E3A72);font-size:12px;opacity:0;transform:translateY(4px);transition:.2s;pointer-events:none;white-space:nowrap}
+.brow:hover .tip{opacity:1;transform:none}
+.tw{overflow-x:auto}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th{font:800 10px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--k-8690B0);text-align:left;padding:11px 12px;border-bottom:1px solid var(--k-1C2850);white-space:nowrap}
+.tbl td{padding:11px 12px;border-bottom:1px solid var(--k-151F44);vertical-align:middle;white-space:nowrap}
+.tbl tbody tr:hover{background:rgb(var(--r-255-255-255) / .025)}
+.mx th button{background:none;border:0;color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer;padding:6px 8px;border-radius:8px;min-height:32px}
+.mx th button.on{background:rgb(var(--r-217-174-95) / .14);color:var(--k-F3D48C)}
+.mx td.hl{background:rgb(var(--r-217-174-95) / .06)}
+.acc{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;white-space:nowrap}
+.acc i{width:9px;height:9px;border-radius:3px;display:inline-block}
+.acc.full{color:var(--k-F3D48C)}.acc.full i{background:var(--k-D9AE5F)}
+.acc.edit{color:var(--k-4BE39A)}.acc.edit i{background:var(--k-2FA86F)}
+.acc.own{color:var(--k-9FB0FF)}.acc.own i{background:var(--k-6F86F0)}
+.acc.view{color:var(--k-C9D0E6)}.acc.view i{background:transparent;border:1.5px solid var(--k-8690B0)}
+.acc.none{color:var(--k-5F6A8E)}.acc.none i{background:transparent}
+.p{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font:800 11px/1.4 Manrope,sans-serif;white-space:nowrap;border:1px solid}
+.p::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.p-ok{color:var(--k-4BE39A);border-color:rgb(var(--r-75-227-154) / .35);background:rgb(var(--r-75-227-154) / .08)}
+.p-warn{color:var(--k-F7C25A);border-color:rgb(var(--r-247-194-90) / .4);background:rgb(var(--r-247-194-90) / .1)}
+.av{width:28px;height:28px;border-radius:50%;flex:none;font:800 10px Manrope,sans-serif;display:inline-flex;align-items:center;justify-content:center;color:var(--k-0A0F24);background:var(--k-D9AE5F)}
+.chk{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--k-151F44);font-size:13px;animation:rise .45s ease both}
+.chk:last-child{border-bottom:0}
+.tick{width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:rgb(var(--r-75-227-154) / .14);color:var(--k-4BE39A);border:1px solid rgb(var(--r-75-227-154) / .45)}
+.ring{width:96px;height:96px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;background:conic-gradient(var(--k-D9AE5F) calc(var(--v) * 1%),var(--k-1C2850) 0);position:relative;animation:fillring 1.6s cubic-bezier(.2,.7,.2,1) both}
+.ring::before{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--k-0E1631)}
+.ring b{position:relative;font:500 20px Unbounded,sans-serif}
+@property --v{syntax:'<number>';initial-value:0;inherits:false}
+@keyframes fillring{from{--v:0}}
+@keyframes twinkle{from{opacity:.25}to{opacity:.7}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.still *,.still *::before,.still *::after{animation:none!important}
+@media (prefers-reduced-motion:reduce){.crm *,.crm *::before,.crm *::after{animation:none!important;transition:none!important}}
+@media (max-width:760px){.brow{grid-template-columns:110px minmax(0,1fr) 48px}}
+</style>
+</helmet>
+<div class="{{rootCls}}">
+  <aside class="side" aria-label="CRM navigation">
+    <a href="{{CP.CrmDashboard}}" aria-label="Galaxy Star CRM — dashboard" style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 4px 8px 12px; position: relative"><img class="lg lg-d" src="../assets/brand/gs-lockup-dark.min.png" alt="Galaxy Star Real Estate"><img class="lg lg-l" src="../assets/brand/gs-lockup-light.min.png" alt="Galaxy Star Real Estate"><span style="font-size: 10px; font-weight: 800; letter-spacing: .3em; color: var(--k-8690B0)">CRM · CMS</span></a>
+    <sc-for list="{{nav}}" as="g" hint-placeholder-count="6">
+      <nav class="ng" aria-label="{{g.title}}">
+        <span class="ngt">{{g.title}}</span>
+        <sc-for list="{{g.items}}" as="it" hint-placeholder-count="2">
+          <a class="{{it.cls}}" href="{{it.href}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{it.icon}}"></path></svg><span>{{it.label}}</span><sc-if value="{{it.hasBadge}}" hint-placeholder-val="{{ false }}"><span class="{{it.badgeCls}}">{{it.badge}}</span></sc-if></a>
+        </sc-for>
+      </nav>
+    </sc-for>
+    <div style="margin-top: auto; display: flex; gap: 10px; align-items: center; padding: 10px 8px; position: relative">
+      <span class="av" style="width: 36px; height: 36px; font-size: 12px; background: var(--k-F3D48C)">SA</span>
+      <span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 13px">System Admin</strong><span class="sub">Super Admin</span></span>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search</span><input type="search" placeholder="Search reports, users, audit events…"></label>
+      <button type="button" class="ib" onClick="{{toggleTheme}}" aria-label="{{themeLabel}}"><sc-if value="{{isDarkT}}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg></sc-if><sc-if value="{{isLightT}}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"></path></svg></sc-if></button>
+      <a class="btn btn-gold" href="{{CP.CrmReports}}">Invite user</a>
+    </header>
+
+    <main class="content">
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <h1 class="disp" style="margin: 0; font-size: clamp(22px, 2.2vw, 30px); font-weight: 400">Reports, roles &amp; audit</h1>
+        <span class="sub" style="font-size: 13px">Seven standard reports, role-based access to every CRM function, and a trail of every important change.</span>
+      </div>
+
+      <section class="card" aria-labelledby="rp-h">
+        <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: center">
+          <h2 id="rp-h" class="ct">Reports</h2>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap">
+            <label style="display: inline-flex"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Period</span><select class="sel"><option>Last 30 days</option><option>This quarter</option><option>Year to date</option><option>Custom range…</option></select></label>
+            <label style="display: inline-flex"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Agent</span><select class="sel"><option>All agents</option><option>Selam T.</option><option>Dawit M.</option><option>Hana G.</option><option>Yonas K.</option><option>Liya A.</option></select></label>
+            <label style="display: inline-flex"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Project</span><select class="sel"><option>All projects</option><option>Bole Sky</option><option>Sarbet Heights</option><option>CMC Garden Villas</option><option>Kazanchis Tower</option></select></label>
+            <button type="button" class="btn btn-ghost" onClick="{{exportCsv}}">{{csvLabel}}</button>
+            <button type="button" class="btn btn-ghost">PDF</button>
+            <button type="button" class="btn btn-ghost">Email weekly</button>
+          </div>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+          <nav class="rl" aria-label="Report list" style="flex: 1 1 220px">
+            <sc-for list="{{reports}}" as="r" hint-placeholder-count="7"><button type="button" class="{{r.cls}}" onClick="{{r.pick}}">{{r.title}}<span>{{r.desc}}</span></button></sc-for>
+          </nav>
+          <div style="flex: 3 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+            <sc-if value="{{even}}" hint-placeholder-val="{{ true }}">
+              <div style="display: flex; flex-direction: column; gap: 16px">
+                <div style="display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: baseline"><strong style="font-size: 16px">{{rep.title}}</strong><span class="sub">{{rep.measure}} · total {{rep.total}}</span></div>
+                <div style="display: flex; flex-direction: column; gap: 12px">
+                  <sc-for list="{{rep.rows}}" as="b" hint-placeholder-count="6">
+                    <div class="brow"><span style="color: var(--k-C9D0E6); font-weight: 700">{{b.label}}</span><span class="btrack"><span class="bfill" style="width: {{b.w}}%; animation-delay: {{b.d}}s"></span></span><strong style="text-align: right">{{b.v}}</strong><span class="tip">{{b.label}}: {{b.v}} ({{b.share}}%) · {{b.extra}}</span></div>
+                  </sc-for>
+                </div>
+              </div>
+            </sc-if>
+            <sc-if value="{{odd}}" hint-placeholder-val="{{ false }}">
+              <div style="display: flex; flex-direction: column; gap: 16px">
+                <div style="display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: baseline"><strong style="font-size: 16px">{{rep.title}}</strong><span class="sub">{{rep.measure}} · total {{rep.total}}</span></div>
+                <div style="display: flex; flex-direction: column; gap: 12px">
+                  <sc-for list="{{rep.rows}}" as="b" hint-placeholder-count="6">
+                    <div class="brow"><span style="color: var(--k-C9D0E6); font-weight: 700">{{b.label}}</span><span class="btrack"><span class="bfill" style="width: {{b.w}}%; animation-delay: {{b.d}}s"></span></span><strong style="text-align: right">{{b.v}}</strong><span class="tip">{{b.label}}: {{b.v}} ({{b.share}}%) · {{b.extra}}</span></div>
+                  </sc-for>
+                </div>
+              </div>
+            </sc-if>
+            <div class="tw">
+              <table class="tbl">
+                <caption style="text-align: left; padding: 0 0 8px; font-size: 12px; color: var(--k-8690B0)">Table view · {{rep.title}}</caption>
+                <thead><tr><th scope="col">{{rep.dim}}</th><th scope="col">{{rep.measure}}</th><th scope="col">Share</th><th scope="col">{{rep.extraHead}}</th></tr></thead>
+                <tbody><sc-for list="{{rep.rows}}" as="b" hint-placeholder-count="6"><tr><td>{{b.label}}</td><td><strong>{{b.v}}</strong></td><td>{{b.share}}%</td><td style="color: var(--k-C9D0E6)">{{b.extra}}</td></tr></sc-for></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="ro-h">
+        <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: center">
+          <div style="display: flex; flex-direction: column; gap: 4px"><h2 id="ro-h" class="ct">Roles &amp; permissions</h2><span class="sub">Select a role to highlight its access · enforced on every screen and API endpoint</span></div>
+          <div style="display: flex; gap: 14px; flex-wrap: wrap"><span class="acc full"><i></i>Full</span><span class="acc edit"><i></i>Create &amp; edit</span><span class="acc own"><i></i>Own records</span><span class="acc view"><i></i>View only</span><span class="acc none"><i></i>No access</span></div>
+        </div>
+        <div class="tw">
+          <table class="tbl mx">
+            <thead><tr><th scope="col">Module</th><sc-for list="{{roles}}" as="r" hint-placeholder-count="6"><th scope="col"><button type="button" class="{{r.cls}}" onClick="{{r.pick}}" aria-pressed="{{r.sel}}">{{r.name}}</button></th></sc-for></tr></thead>
+            <tbody>
+              <sc-for list="{{matrix}}" as="m" hint-placeholder-count="9">
+                <tr><td style="font-weight: 800">{{m.name}}</td><sc-for list="{{m.cells}}" as="c" hint-placeholder-count="6"><td class="{{c.td}}"><span class="{{c.cls}}"><i></i>{{c.label}}</span></td></sc-for></tr>
+              </sc-for>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-start">
+        <section class="card" style="flex: 3 1 560px" aria-labelledby="us-h">
+          <div style="display: flex; justify-content: space-between; gap: 10px; align-items: center"><h2 id="us-h" class="ct">Users</h2><span class="sub">8 active · 2-step login required for all</span></div>
+          <div class="tw">
+            <table class="tbl">
+              <thead><tr><th scope="col">User</th><th scope="col">Role</th><th scope="col">2-step login</th><th scope="col">Last active</th></tr></thead>
+              <tbody>
+                <sc-for list="{{users}}" as="u" hint-placeholder-count="8">
+                  <tr>
+                    <td><span style="display: flex; gap: 10px; align-items: center"><span class="av" style="background: {{u.c}}">{{u.ini}}</span><span style="display: flex; flex-direction: column; gap: 2px"><strong>{{u.name}}</strong><span class="sub">{{u.email}}</span></span></span></td>
+                    <td><label style="display: inline-flex"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">{{u.roleLabel}}</span><select class="sel" onChange="{{u.setRole}}"><option>{{u.role}}</option><option>Super Admin</option><option>Marketing</option><option>Sales Manager</option><option>Sales Agent</option><option>Content Editor</option><option>Viewer / Management</option></select></label></td>
+                    <td><span class="p p-ok">On</span></td>
+                    <td style="color: var(--k-C9D0E6)">{{u.last}}</td>
+                  </tr>
+                </sc-for>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="card" style="flex: 2 1 360px" aria-labelledby="sec-h">
+          <h2 id="sec-h" class="ct">Security &amp; production readiness</h2>
+          <div>
+            <div class="chk"><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span><span><strong>Demo credentials &amp; autofill removed</strong><br><span class="sub">Production login verified clean</span></span></div>
+            <div class="chk" style="animation-delay: .05s"><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span><span><strong>Every API endpoint requires login + role</strong><br><span class="sub">Unauthorised requests return 401/403</span></span></div>
+            <div class="chk" style="animation-delay: .1s"><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span><span><strong>Customer data encrypted at rest</strong><br><span class="sub">Phone numbers masked for non-sales roles</span></span></div>
+            <div class="chk" style="animation-delay: .15s"><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span><span><strong>Daily database backup · 02:00</strong><br><span class="sub">Last success 1 Nov 02:04 · restore tested 15 Oct</span></span></div>
+            <div class="chk" style="animation-delay: .2s"><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span><span><strong>Separate UAT environment</strong><br><span class="sub">Test data never mixed with production</span></span></div>
+          </div>
+        </section>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-start">
+        <section class="card" style="flex: 3 1 560px" aria-labelledby="au-h">
+          <div style="display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center"><h2 id="au-h" class="ct">Audit log</h2><div style="display: flex; gap: 6px; flex-wrap: wrap"><sc-for list="{{auFilters}}" as="f" hint-placeholder-count="5"><button type="button" class="{{f.cls}}" onClick="{{f.pick}}" style="min-height: 34px">{{f.label}}</button></sc-for></div></div>
+          <div class="tw">
+            <table class="tbl">
+              <thead><tr><th scope="col">When</th><th scope="col">User</th><th scope="col">Action</th><th scope="col">Record</th><th scope="col">Detail</th></tr></thead>
+              <tbody><sc-for list="{{audit}}" as="a" hint-placeholder-count="8"><tr><td style="color: var(--k-8690B0)">{{a.when}}</td><td><strong>{{a.who}}</strong></td><td><span class="{{a.pCls}}">{{a.act}}</span></td><td style="font-weight: 800">{{a.rec}}</td><td style="color: var(--k-C9D0E6); white-space: normal; min-width: 220px">{{a.det}}</td></tr></sc-for></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="card" style="flex: 2 1 360px" aria-labelledby="ac-h">
+          <div style="display: flex; gap: 16px; align-items: center">
+            <div class="ring" style="--v: 100" role="img" aria-label="14 of 14 acceptance criteria covered"><b>14/14</b></div>
+            <div style="display: flex; flex-direction: column; gap: 4px"><h2 id="ac-h" class="ct">Acceptance criteria covered</h2><span class="sub" style="line-height: 1.5">Each item from the requirements maps to a screen in this design. Tested in UAT before handover.</span></div>
+          </div>
+          <div>
+            <sc-for list="{{criteria}}" as="c" hint-placeholder-count="14">
+              <div class="chk" style="animation-delay: {{c.d}}s"><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span><span><strong style="font-size: 12px">{{c.n}}. {{c.t}}</strong><br><a href="{{c.href}}" class="sub" style="color: var(--k-A3ACC6)">{{c.where}} →</a></span></div>
+            </sc-for>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["dark","light"],"default":"dark","section":"Theme"},"motion":{"editor":"boolean","default":true,"section":"Motion"},"$preview":{"width":1440,"height":3000}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { rep: 6, role: 3, au: 'all', csv: false, roles: {} };
+  }
+  get CPX() {
+    const l = (this.state && this.state.theme ? this.state.theme : (this.props.theme === 'light' ? 'light' : 'dark')) === 'light';
+    const o = {};
+    ['CrmDashboard', 'CrmLeads', 'CrmPipeline', 'CrmLead', 'CrmSchedule', 'CrmInventory', 'CrmListings', 'CrmProjects', 'CrmLeadGen', 'CrmWebsite', 'CrmContent', 'CrmCompany', 'CrmReports', 'Main', 'Properties', 'Projects', 'Property', 'Diaspora', 'Insights', 'About'].forEach((n) => { o[n] = (l ? n + 'Light' : n) + '.dc.html'; });
+    return o;
+  }
+  renderVals() {
+    const THEME = this.state.theme || (this.props.theme === 'light' ? 'light' : 'dark');
+    const CP = this.CPX;
+    const s = this.state;
+    const I = {
+      dash: 'M4 13h6V4H4zM14 20h6v-9h-6zM14 4v4h6V4zM4 20h6v-3H4z',
+      leads: 'M16 20v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M22 20v-1a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8',
+      user: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6',
+      cal: 'M3 6.5A2.5 2.5 0 0 1 5.5 4h13A2.5 2.5 0 0 1 21 6.5v12a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5zM16 2.5v3M8 2.5v3M3 10h18',
+      bld: 'M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3',
+      grid: 'M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z',
+      form: 'M4 4h16v6H4zM4 14h10v6H4zM18 14v6M15 17h6',
+      mega: 'M3 11v3a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM15 8a5 5 0 0 1 0 8M18 5a9 9 0 0 1 0 14',
+      globe: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18',
+      img: 'M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15.5 9.5h.01',
+      chart: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
+      shield: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4'
+    };
+    const active = 'rep';
+    const N = (key, label, href, icon, badge, badgeCls) => ({ label, href, icon, cls: 'ni' + (key === active ? ' on' : ''), hasBadge: !!badge, badge: badge || '', badgeCls: badgeCls || 'badge' });
+    const nav = [
+      { title: 'Overview', items: [N('dash', 'Dashboard', CP.CrmDashboard, I.dash)] },
+      { title: 'Sales', items: [N('inbox', 'Leads inbox', CP.CrmLeads, 'M4 13h4l2 3h4l2-3h4M4 13l2-8h12l2 8v6H4z', '18', 'badge'), N('pipe', 'Pipeline', CP.CrmPipeline, I.leads, '12', 'badge g'), N('lead', 'Customers', CP.CrmLead, I.user), N('sched', 'Follow-ups & visits', CP.CrmSchedule, I.cal, '7')] },
+      { title: 'Inventory', items: [N('inv', 'Units & reservations', CP.CrmInventory, I.bld), N('listings', 'Website listings', CP.CrmListings, 'M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z'), N('projects', 'Projects', CP.CrmProjects, 'M4 21V9h7v12M11 13h9v8M2 21h20M6 9V4l9 3M15 7v6')] },
+      { title: 'Marketing', items: [N('gen', 'Lead capture & forms', CP.CrmLeadGen, I.form), N('camp', 'Campaigns & UTM', CP.CrmLeadGen, I.mega)] },
+      { title: 'Website CMS', items: [N('web', 'Home & pages', CP.CrmWebsite, I.globe), N('content', 'Insights & newsroom', CP.CrmContent, 'M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2zM17 9h3v10a2 2 0 0 1-2 2M8 9h5M8 13h5M8 17h3'), N('company', 'Menu, about & careers', CP.CrmCompany, 'M3 8h18v12H3zM8 8V5h8v3M3 13h18')] },
+      { title: 'Admin', items: [N('rep', 'Reports', CP.CrmReports, I.chart), N('roles', 'Users, roles & audit', CP.CrmReports, I.shield)] }
+    ];
+    const R = (title, desc, dim, measure, extraHead, rows) => ({ title, desc, dim, measure, extraHead, rows });
+    const reps = [
+      R('Lead report', 'By date, status, source and agent', 'Status', 'Leads', 'Agent with most', [['New', 46, 'Selam T.'], ['Contacted', 41, 'Dawit M.'], ['Qualified', 38, 'Hana G.'], ['Site visit', 14, 'Hana G.'], ['Negotiation', 9, 'Yonas K.'], ['Reserved', 6, 'Hana G.'], ['Sold', 9, 'Selam T.'], ['Lost', 41, 'Dawit M.']]),
+      R('Property interest', 'Leads and enquiries by property', 'Property', 'Enquiries', 'Leads → visits', [['Bole Sky Residences', 64, '14 visits'], ['Sarbet Heights', 51, '9 visits'], ['Bole Sky Penthouse', 33, '6 visits'], ['CMC Garden Villas', 28, '5 visits'], ['Kazanchis Tower', 19, '4 visits'], ['Ayat Residences', 19, '0 visits · sold out']]),
+      R('Site visit report', 'Scheduled, completed, cancelled', 'Outcome', 'Visits', 'Top agent', [['Completed', 24, 'Hana G. · 8'], ['Scheduled / confirmed', 12, 'Selam T. · 4'], ['Cancelled', 5, 'Liya A. · 2'], ['No-show', 3, 'Dawit M. · 2']]),
+      R('Reservation report', 'Active, expired, completed', 'State', 'Reservations', 'Value', [['Active', 21, 'ETB 486M'], ['Converted to sale', 9, 'ETB 214.6M'], ['Expired', 4, 'returned to Available'], ['Released early', 2, 'customer withdrew']]),
+      R('Sales report', 'By property, agent and period', 'Agent', 'Sales', 'Value', [['Selam Tesfaye', 3, 'ETB 64.2M'], ['Hana Girma', 2, 'ETB 79.8M'], ['Dawit Mengistu', 2, 'ETB 27.5M'], ['Yonas Kebede', 1, 'ETB 21.4M'], ['Liya Abebe', 1, 'ETB 21.7M']]),
+      R('Marketing source', 'Leads by source and campaign', 'Source', 'Leads', 'Qualified', [['Website', 58, '24 qualified'], ['Facebook', 41, '13 qualified'], ['Instagram', 37, '12 qualified'], ['TikTok', 26, '6 qualified'], ['Google', 22, '10 qualified'], ['WhatsApp', 18, '8 qualified'], ['Referral', 8, '5 qualified'], ['Walk-in / Phone', 4, '2 qualified']]),
+      R('Lost lead report', 'Lost leads with reason', 'Loss reason', 'Lost leads', 'Most common stage', [['Budget too low', 13, 'after Qualified'], ['No response after 5 attempts', 10, 'after Contacted'], ['Bought elsewhere', 7, 'after Site visit'], ['Location not suitable', 5, 'after Site visit'], ['Timing — not buying now', 4, 'after Qualified'], ['Financing not available', 2, 'in Negotiation']])
+    ];
+    const r0 = reps[s.rep];
+    const total = r0.rows.reduce((a, b) => a + b[1], 0);
+    const max = Math.max.apply(null, r0.rows.map((b) => b[1]));
+    const rep = { ...r0, total, rows: r0.rows.map(([label, v, extra], i) => ({ label, v, extra, w: ((v / max) * 100).toFixed(1), share: Math.round((v / total) * 100), d: (i * 0.06).toFixed(2) })) };
+    const roleNames = ['Super Admin', 'Marketing', 'Sales Manager', 'Sales Agent', 'Content Editor', 'Viewer'];
+    const L = { f: ['acc full', 'Full'], e: ['acc edit', 'Edit'], o: ['acc own', 'Own'], v: ['acc view', 'View'], n: ['acc none', '—'] };
+    const mods = [
+      ['Leads & customer profiles', 'f e f o n v'], ['Pipeline, notes & follow-ups', 'f v f o n v'], ['Site visits', 'f v f o n v'], ['Reservations', 'f v f o n v'],
+      ['Properties & projects', 'f v e v e v'], ['Website content & media', 'f e v n e v'], ['Campaigns & sources', 'f f v n n v'], ['Reports & exports', 'f e f o n v'], ['Users, roles & settings', 'f n n n n n']
+    ];
+    const matrix = mods.map(([name, codes]) => ({ name, cells: codes.split(' ').map((c, i) => ({ cls: L[c][0], label: L[c][1], td: i === s.role ? 'hl' : '' })) }));
+    const roles = roleNames.map((name, i) => ({ name, sel: i === s.role ? 'true' : 'false', cls: i === s.role ? 'on' : '', pick: () => this.setState({ role: i }) }));
+    const users = [
+      ['System Admin', 'SA', 'var(--k-F3D48C)', 'admin@galaxystar.et', 'Super Admin', 'now'],
+      ['Selam Tesfaye', 'ST', 'var(--k-D9AE5F)', 'selam@galaxystar.et', 'Sales Manager', '4 min ago'],
+      ['Dawit Mengistu', 'DM', 'var(--k-9FB0FF)', 'dawit@galaxystar.et', 'Sales Agent', '12 min ago'],
+      ['Hana Girma', 'HG', 'var(--k-4BE39A)', 'hana@galaxystar.et', 'Sales Agent', '1 h ago'],
+      ['Yonas Kebede', 'YK', 'var(--k-F7A8C8)', 'yonas@galaxystar.et', 'Sales Agent', '9 h ago'],
+      ['Liya Abebe', 'LA', 'var(--k-7FD3F7)', 'liya@galaxystar.et', 'Sales Agent', 'yesterday'],
+      ['Mekdes Wolde', 'MW', 'var(--k-7FD3F7)', 'mekdes@galaxystar.et', 'Marketing', '2 h ago'],
+      ['Rahel Assefa', 'RA', 'var(--k-C9A7FF)', 'rahel@galaxystar.et', 'Content Editor', '35 min ago']
+    ].map(([name, ini, c, email, role, last]) => ({ name, ini, c, email, role: s.roles[name] || role, last, roleLabel: 'Role for ' + name, setRole: (e) => this.setState({ roles: { ...s.roles, [name]: e.target.value } }) }));
+    const A = (when, who, act, kind, rec, det) => ({ when, who, act, kind, rec, det });
+    const audit0 = [
+      A('1 Nov 10:42', 'Selam T.', 'Status change', 'status', 'GS-000125', 'New → Contacted'),
+      A('1 Nov 10:15', 'System', 'Assignment', 'assign', 'GS-000126', 'Website form → Selam T. (round-robin rule)'),
+      A('1 Nov 09:12', 'System', 'Escalation', 'assign', 'GS-000123', 'Follow-up overdue → Sales Manager notified'),
+      A('31 Oct 17:30', 'Hana G.', 'Reservation', 'res', 'D-1516', 'Reserved for GS-000117 until 4 Nov'),
+      A('31 Oct 16:02', 'System Admin', 'User change', 'user', 'Liya Abebe', 'Role Viewer → Sales Agent'),
+      A('31 Oct 11:20', 'Mekdes W.', 'Export', 'user', 'Marketing source report', 'CSV · 214 rows'),
+      A('30 Oct 18:55', 'Selam T.', 'Reservation', 'res', 'B-0812', 'Released · returned to Available'),
+      A('30 Oct 10:05', 'Yonas K.', 'Status change', 'status', 'GS-000123', 'Site visit → Negotiation')
+    ];
+    const auF = [['all', 'All'], ['assign', 'Assignments'], ['status', 'Status'], ['res', 'Reservations'], ['user', 'Users & exports']];
+    const pc = { status: 'p p-ok', assign: 'p p-warn', res: 'p p-warn', user: 'p p-ok' };
+    const audit = audit0.filter((a) => s.au === 'all' || a.kind === s.au).map((a) => ({ ...a, pCls: pc[a.kind] }));
+    const crit = [
+      ['Website enquiry automatically creates a lead', 'Website · contact form → CRM · Leads', this.CPX.Main],
+      ['Lead holds property/project and contact details', 'CRM · Lead profile', this.CPX.CrmLead],
+      ['Authorized user can assign a lead to an agent', 'CRM · Pipeline (assign) · Lead profile', this.CPX.CrmPipeline],
+      ['Lead moves through the defined sales stages', 'CRM · Pipeline · stage stepper', this.CPX.CrmPipeline],
+      ['Agent can add notes and a next follow-up', 'CRM · Lead profile', this.CPX.CrmLead],
+      ['System shows overdue and upcoming follow-ups', 'CRM · Dashboard · Follow-ups', this.CPX.CrmSchedule],
+      ['Site visit scheduled and linked to lead + property', 'CRM · Site visits', this.CPX.CrmSchedule],
+      ['Authorized user can reserve a property for a lead', 'CRM · Inventory · Lead profile', this.CPX.CrmInventory],
+      ['Available / Reserved / Sold consistent on website', 'CRM · Inventory live preview', this.CPX.CrmInventory],
+      ['Dashboard shows lead, visit and reservation KPIs', 'CRM · Dashboard', this.CPX.CrmDashboard],
+      ['Lead source is captured', 'CRM · Lead capture (UTM + hidden fields)', this.CPX.CrmLeadGen],
+      ['Role-based access to CRM data', 'CRM · Roles & permissions', this.CPX.CrmReports],
+      ['Production admin exposes no demo credentials', 'CRM · Security checklist', this.CPX.CrmReports],
+      ['All links, forms and CTAs tested before handover', 'CRM · Website CMS link check', this.CPX.CrmWebsite]
+    ];
+    return {
+      rootCls: 'crm' + (THEME === 'light' ? ' light' : '') + (this.props.motion === false ? ' still' : ''), CP, isLightT: THEME === 'light', isDarkT: THEME !== 'light', themeLabel: THEME === 'light' ? 'Switch to dark theme' : 'Switch to light theme', toggleTheme: () => this.setState({ theme: THEME === 'light' ? 'dark' : 'light' }),
+      nav,
+      reports: reps.map((r, i) => ({ title: r.title, desc: r.desc, cls: 'rb' + (i === s.rep ? ' on' : ''), pick: () => this.setState({ rep: i, csv: false }) })),
+      rep, even: s.rep % 2 === 0, odd: s.rep % 2 === 1,
+      exportCsv: () => this.setState({ csv: true }), csvLabel: s.csv ? 'CSV ready ✓' : 'Export CSV',
+      roles, matrix, users, audit,
+      auFilters: auF.map(([id, label]) => ({ label, cls: 'btn ' + (id === s.au ? 'btn-gold' : 'btn-ghost'), pick: () => this.setState({ au: id }) })),
+      criteria: crit.map(([t, where, href], i) => ({ n: i + 1, t, where, href, d: (i * 0.03).toFixed(2) }))
+    };
+  }
+}
+</script>
+</body>
+</html>

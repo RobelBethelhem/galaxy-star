@@ -1,0 +1,36 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js (.next-qa: the `pnpm qa` dev server's build directory; .next-build: a production build made next to a
+# running `pnpm start`, with NEXT_DIST_DIR=.next-build; .next-demo: the demo server's build, docs/demo-script.md)
+/.next*/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# environment: secrets live only in .env (see .env.example)
+.env
+.env.*
+!.env.example
+
+# generated
+/public/fonts/
+/public/vendor/
+/reports/
+/coverage/
+/playwright-report/
+/test-results/
+tests/visual/.cache/
+# `pnpm qa` side-by-side images (report.json and README.md are committed)
+docs/qa/**/*.jpg
+
+# local media (MEDIA_ROOT); a Docker volume in production
+/storage/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/

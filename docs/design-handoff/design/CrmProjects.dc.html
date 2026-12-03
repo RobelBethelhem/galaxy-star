@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Galaxy Star CRM — Projects</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../assets/css/crm-tokens.css">
+<link rel="stylesheet" href="../assets/css/crm-ui.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+a{color:var(--k-F3D48C);text-decoration:none}a:hover{color:var(--k-FFE7B0)}
+.lrow{display:grid;grid-template-columns:56px minmax(0,1.5fr) minmax(0,1fr) auto;gap:12px;align-items:center}
+@media (max-width:1180px){.lrow{grid-template-columns:56px minmax(0,1fr) auto}.lrow .hm{display:none}}
+.ut2{display:grid;grid-template-columns:minmax(0,1.3fr) 70px minmax(0,1fr) 70px minmax(0,1fr);gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--k-1C2850);font-size:13px}
+.ut2.th{font:800 10px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--k-8690B0)}
+.ut2 input{min-height:36px;padding:6px 10px;border-radius:9px;border:1px solid var(--k-26326A);background:var(--k-111A3A);color:var(--k-EDF0F7);font:600 13px Manrope,sans-serif;width:100%}
+.ppb{display:flex;height:44px;border-radius:12px;overflow:hidden;gap:2px;background:var(--k-1C2850)}
+.ppb>div{display:flex;align-items:center;padding:0 10px;font:800 12px Manrope,sans-serif;white-space:nowrap;overflow:hidden;transition:flex-grow .4s}
+.ppb .a{background:var(--k-D9AE5F);color:var(--k-0A0F24)}.ppb .b{background:rgb(var(--r-217-174-95) / .25);color:var(--k-F3D48C)}.ppb .c{background:var(--k-151F44);color:var(--k-C9D0E6)}
+.ms{display:grid;grid-template-columns:22px minmax(0,1fr) 150px 110px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--k-1C2850);font-size:13px}
+.ms .dt{width:22px;height:22px;border-radius:50%;border:2px solid var(--k-26326A)}
+.ms .dt.d{background:var(--k-D9AE5F);border-color:var(--k-D9AE5F)}.ms .dt.n{border-color:var(--k-D9AE5F);box-shadow:0 0 0 4px rgb(var(--r-217-174-95) / .2)}
+.ms select,.ms input{min-height:34px;padding:4px 8px;border-radius:8px;border:1px solid var(--k-26326A);background:var(--k-111A3A);color:var(--k-EDF0F7);font:600 12.5px Manrope,sans-serif;width:100%}
+input[type=range]{accent-color:#D9AE5F;width:100%}
+</style>
+</helmet>
+<div class="{{rootCls}}">
+  <aside class="side" aria-label="CRM navigation">
+    <a href="{{CP.CrmDashboard}}" aria-label="Galaxy Star CRM — dashboard" style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 4px 8px 12px; position: relative"><img class="lg lg-d" src="../assets/brand/gs-lockup-dark.min.png" alt="Galaxy Star Real Estate"><img class="lg lg-l" src="../assets/brand/gs-lockup-light.min.png" alt="Galaxy Star Real Estate"><span style="font-size: 10px; font-weight: 800; letter-spacing: .3em; color: var(--k-8690B0)">CRM · CMS</span></a>
+    <sc-for list="{{nav}}" as="g" hint-placeholder-count="6">
+      <nav class="ng" aria-label="{{g.title}}">
+        <span class="ngt">{{g.title}}</span>
+        <sc-for list="{{g.items}}" as="it" hint-placeholder-count="2">
+          <a class="{{it.cls}}" href="{{it.href}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{it.icon}}"></path></svg><span>{{it.label}}</span><sc-if value="{{it.hasBadge}}" hint-placeholder-val="{{ false }}"><span class="{{it.badgeCls}}">{{it.badge}}</span></sc-if></a>
+        </sc-for>
+      </nav>
+    </sc-for>
+    <div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px; position: relative">
+      <a href="{{CP.Main}}" style="display: flex; gap: 10px; align-items: center; padding: 12px; border-radius: 12px; background: rgb(var(--r-75-227-154) / .06); border: 1px solid rgb(var(--r-75-227-154) / .25); color: var(--k-C9D0E6); font-size: 12px"><span class="live">Live</span><span>Website in sync · view site ↗</span></a>
+      <div style="display: flex; gap: 10px; align-items: center; padding: 10px 8px">
+        <span class="av" style="width: 36px; height: 36px; font-size: 12px">ST</span>
+        <span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><strong style="font-size: 13px">Selam Tesfaye</strong><span class="sub">Sales Manager</span></span>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><span class="sr">Search</span><input type="search" placeholder="Search leads, listings, projects, articles…"><span class="kbd">/</span></label>
+      <button type="button" class="ib" onClick="{{toggleTheme}}" aria-label="{{themeLabel}}"><sc-if value="{{isDarkT}}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg></sc-if><sc-if value="{{isLightT}}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"></path></svg></sc-if></button>
+      <button type="button" class="ib" aria-label="Notifications, 4 unread"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0"></path></svg><span class="dotn"></span></button>
+      <a class="btn btn-gold" href="{{CP.CrmLeads}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>New lead</a>
+    </header>
+
+    <main class="content">
+      <div class="pgh">
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <span class="live">Live on the Projects page</span>
+          <h1>Projects</h1>
+          <span class="sub" style="font-size: 13px">Status, unit availability, payment plans, construction progress and site updates for every development. Buyers who follow a project are notified when you post.</span>
+        </div>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap"><a class="btn btn-ghost" href="{{CP.Projects}}">View Projects page ↗</a><button type="button" class="btn btn-gold" onClick="{{newProject}}">+ New project</button></div>
+      </div>
+      <div class="kv2">
+        <div><b>{{k.uc}}</b><span>Under construction</span></div>
+        <div><b>{{k.avail}}</b><span>Units available across projects</span></div>
+        <div><b>{{k.launch}}</b><span>On launch lists</span></div>
+        <div><b>{{k.subs}}</b><span>Following construction updates</span></div>
+        <div><b>8 / 8</b><span>Delivered on time (shown on the site)</span></div>
+      </div>
+      <div class="tabs2" role="tablist" aria-label="Status"><sc-for list="{{tabs}}" as="t" hint-placeholder-count="5"><button type="button" role="tab" aria-selected="{{t.sel}}" class="{{t.cls}}" onClick="{{t.pick}}">{{t.label}}<span class="n">{{t.n}}</span></button></sc-for></div>
+      <div class="split">
+        <section class="l card" style="padding: 8px" aria-label="Projects">
+          <sc-for list="{{list}}" as="p" hint-placeholder-count="10">
+            <button type="button" class="{{p.rowCls}}" onClick="{{p.pick}}" aria-pressed="{{p.selStr}}">
+              <span class="lrow" style="width: 100%">
+                <img class="thb" src="{{p.img}}" alt="">
+                <span style="display: flex; flex-direction: column; gap: 3px; min-width: 0"><strong style="font-size: 14px">{{p.name}}</strong><span class="sub">{{p.area}} · {{p.type}} · {{p.handTxt}}</span></span>
+                <span class="hm" style="display: flex; flex-direction: column; gap: 6px"><span class="sub" style="display: flex; justify-content: space-between"><span>{{p.progTxt}}</span><span>{{p.availTxt}}</span></span><span class="{{p.meterCls}}" style="--p: {{p.prog}}%"><i></i></span></span>
+                <span class="{{p.stCls}}">{{p.stTxt}}</span>
+              </span>
+            </button>
+          </sc-for>
+        </section>
+        <aside class="r" aria-label="Edit project">
+          <section class="card">
+            <div class="ch"><span style="display: flex; flex-direction: column; gap: 4px"><h2 class="ct" style="font-size: 16px">{{e.name}}</h2><span class="sub">{{e.area}} · {{e.type}} · {{e.unitsTxt}}</span></span><span class="{{e.stCls}}">{{e.stTxt}}</span></div>
+            <div class="tabs2" role="tablist" aria-label="Editor"><sc-for list="{{etabs}}" as="t" hint-placeholder-count="6"><button type="button" role="tab" aria-selected="{{t.sel}}" class="{{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for></div>
+
+            <sc-if value="{{tO}}" hint-placeholder-val="{{ true }}">
+              <div class="fg">
+                <label class="f" style="grid-column: 1 / -1">Project name<input type="text" value="{{e.name}}" onChange="{{setF.name}}"></label>
+                <label class="f">Status<select value="{{e.st}}" onChange="{{setF.st}}"><option value="uc">Under construction</option><option value="rd">Ready to move</option><option value="cs">Coming soon</option><option value="so">Sold out</option></select></label>
+                <label class="f">Handover<input type="text" value="{{e.hand}}" onChange="{{setF.hand}}"></label>
+                <label class="f" style="grid-column: 1 / -1">Tagline<input type="text" value="{{e.tag}}" onChange="{{setF.tag}}"></label>
+                <label class="f" style="grid-column: 1 / -1">Description<textarea value="{{e.desc}}" onChange="{{setF.desc}}"></textarea></label>
+                <sc-for list="{{e.vis}}" as="v" hint-placeholder-count="3"><div style="display: flex; gap: 12px; align-items: center; justify-content: space-between; grid-column: 1 / -1"><span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 13.5px">{{v.t}}</strong><span class="sub">{{v.d}}</span></span><button type="button" class="{{v.cls}}" onClick="{{v.toggle}}" aria-pressed="{{v.on}}" aria-label="{{v.t}}"></button></div></sc-for>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{tU}}" hint-placeholder-val="{{ false }}">
+              <div>
+                <div class="ut2 th"><span>Unit type</span><span>m²</span><span>From (ETB M)</span><span>Total</span><span>Available</span></div>
+                <sc-for list="{{e.units}}" as="u" hint-placeholder-count="4"><div class="ut2"><strong>{{u.label}}</strong><span>{{u.m2}}</span><label><span class="sr">Price for {{u.label}}</span><input type="number" step="0.1" value="{{u.price}}" onChange="{{u.setPrice}}"></label><span>{{u.total}}</span><label><span class="sr">Available {{u.label}}</span><input type="number" min="0" value="{{u.avail}}" onChange="{{u.setAvail}}"></label></div></sc-for>
+                <div class="sub" style="padding-top: 10px">{{e.unitsSummary}} Website cards show the lowest available price and the units-left count.</div>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{tP}}" hint-placeholder-val="{{ false }}">
+              <div style="display: flex; flex-direction: column; gap: 12px">
+                <div class="fg">
+                  <label class="f">Down payment %<input type="number" min="0" max="100" value="{{e.p0}}" onChange="{{setP.p0}}"></label>
+                  <label class="f">During construction %<input type="number" min="0" max="100" value="{{e.p1}}" onChange="{{setP.p1}}"></label>
+                  <label class="f">On handover %<input type="number" min="0" max="100" value="{{e.p2}}" onChange="{{setP.p2}}"></label>
+                  <label class="f">Installments<input type="number" min="1" max="48" value="{{e.n}}" onChange="{{setP.n}}"></label>
+                </div>
+                <div class="ppb" aria-hidden="true"><div class="a" style="flex: {{e.p0}} 1 0">{{e.p0}}% signing</div><div class="b" style="flex: {{e.p1}} 1 0">{{e.p1}}% · {{e.n}} installments</div><div class="c" style="flex: {{e.p2}} 1 0">{{e.p2}}% handover</div></div>
+                <sc-if value="{{e.payBad}}" hint-placeholder-val="{{ false }}"><span class="sla bad" style="align-self: flex-start">The three parts add up to {{e.paySum}}% — they must total 100% before publishing.</span></sc-if>
+                <span class="sub">Example on the website ({{e.exUnit}}): {{e.exTxt}}</span>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{tC}}" hint-placeholder-val="{{ false }}">
+              <div style="display: flex; flex-direction: column; gap: 14px">
+                <div style="display: flex; gap: 18px; align-items: flex-end">
+                  <div class="flr" aria-hidden="true"><sc-for list="{{e.floors}}" as="f" hint-placeholder-count="10"><i class="{{f.c}}"></i></sc-for></div>
+                  <label class="f" style="flex: 1">Overall progress · {{e.prog}}%<input type="range" min="0" max="100" value="{{e.prog}}" onChange="{{setProg}}"><span class="sub" style="text-transform: none; letter-spacing: 0; font-weight: 600">{{e.floorTxt}}</span></label>
+                </div>
+                <div><sc-for list="{{e.miles}}" as="m" hint-placeholder-count="7"><div class="ms"><span class="{{m.dot}}" aria-hidden="true"></span><strong>{{m.l}}</strong><label><span class="sr">Status of {{m.l}}</span><select value="{{m.st}}" onChange="{{m.setSt}}"><option value="d">Done</option><option value="n">In progress</option><option value="p">Planned</option></select></label><label><span class="sr">Date of {{m.l}}</span><input type="text" value="{{m.date}}" onChange="{{m.setDate}}"></label></div></sc-for></div>
+                <div class="glowb2" style="display: flex; flex-direction: column; gap: 10px; padding: 14px; border-radius: 14px; border: 1px solid rgb(var(--r-217-174-95) / .4); background: rgb(var(--r-217-174-95) / .05)">
+                  <strong style="font-size: 14px">Post a site update</strong>
+                  <label class="f">What changed this month?<textarea value="{{upVal}}" onChange="{{setUp}}" placeholder="e.g. Floor 8 slab poured. Windows arriving on site next week."></textarea></label>
+                  <div style="display: flex; gap: 12px; align-items: center; justify-content: space-between; flex-wrap: wrap"><span style="display: flex; gap: 10px; align-items: center"><button type="button" class="{{notifyCls}}" onClick="{{toggleNotify}}" aria-pressed="{{notifyStr}}" aria-label="Notify followers"></button><span class="sub">Send to {{e.subs}} followers on WhatsApp and email</span></span><button type="button" class="btn btn-gold" onClick="{{postUpdate}}">Post update</button></div>
+                </div>
+                <ol class="tl2"><sc-for list="{{e.upd}}" as="u" hint-placeholder-count="3"><li><span class="d"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span><span class="t"><strong>{{u.d}}</strong><span>{{u.t}}</span></span></li></sc-for></ol>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{tL}}" hint-placeholder-val="{{ false }}">
+              <div style="display: flex; flex-direction: column; gap: 12px">
+                <div class="kv2"><div><b>{{e.lCount}}</b><span>{{e.lLabel}}</span></div><div><b>{{e.lWeek}}</b><span>Joined this week</span></div><div><b>{{e.lDia}}</b><span>From the diaspora</span></div></div>
+                <div class="tw" style="overflow-x: auto"><table class="tbl" style="width: 100%"><thead><tr><th>Name</th><th>Interest</th><th>Budget</th><th>Joined</th><th>Source</th></tr></thead><tbody><sc-for list="{{e.reg}}" as="r" hint-placeholder-count="5"><tr><td><strong>{{r.n}}</strong><br><span class="sub">{{r.where}}</span></td><td>{{r.i}}</td><td>{{r.b}}</td><td>{{r.d}}</td><td><span class="cp">{{r.s}}</span></td></tr></sc-for></tbody></table></div>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap"><button type="button" class="btn btn-gold" onClick="{{sendInvite}}">{{e.inviteTxt}}</button><button type="button" class="btn btn-ghost" onClick="{{exportList}}">Export CSV</button></div>
+              </div>
+            </sc-if>
+            <div style="display: flex; gap: 10px; justify-content: space-between; align-items: center; flex-wrap: wrap; border-top: 1px solid var(--k-1C2850); padding-top: 14px"><span class="sub">{{e.dirtyTxt}}</span><span style="display: flex; gap: 8px"><button type="button" class="btn btn-ghost" onClick="{{discard}}">Discard</button><button type="button" class="btn btn-gold" onClick="{{publish}}">Publish changes</button></span></div>
+          </section>
+          <section class="card" aria-labelledby="pv-h">
+            <div class="ch"><h2 id="pv-h" class="ct">Website preview</h2><span class="sub">Projects page card</span></div>
+            <div class="prevw"><div class="bar"><i></i><i></i><i></i><span>galaxystar.et/projects</span></div>
+              <div class="wcard"><div class="wi"><img src="{{e.img}}" alt=""><span class="ws" style="color: {{e.stColor}}">{{e.stTxt}}</span></div>
+                <div class="wb"><strong style="font-size: 16px">{{e.name}}</strong><span style="font-size: 12px; opacity: .7">{{e.tag}}</span>
+                  <span style="display: flex; justify-content: space-between; font-size: 12px; font-weight: 700; opacity: .8"><span>{{e.progLabel}}</span><span>{{e.progShow}}</span></span><span class="meter" style="--p: {{e.prog}}%"><i></i></span>
+                  <span style="display: flex; gap: 14px; font-size: 12px"><span>From <strong style="color: #F3D48C">{{e.fromTxt}}</strong></span><span>Units left <strong>{{e.availShort}}</strong></span><span>{{e.hand}}</span></span></div>
+              </div>
+            </div>
+          </section>
+        </aside>
+      </div>
+      <sc-if value="{{hasToast}}" hint-placeholder-val="{{ false }}"><div class="toast" role="status">{{toast}}</div></sc-if>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["dark","light"],"default":"dark","section":"Theme"},"motion":{"editor":"boolean","default":true,"section":"Motion"},"$preview":{"width":1440,"height":2000}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { theme: null, st: 'all', sel: 'sarbet', etab: 'c', over: {}, draft: {}, upVal: '', notify: true, posted: {}, toast: '', extra: [] };
+  }
+  get CPX() {
+    const l = (this.state && this.state.theme ? this.state.theme : (this.props.theme === 'light' ? 'light' : 'dark')) === 'light';
+    const o = {};
+    ['CrmDashboard', 'CrmLeads', 'CrmPipeline', 'CrmLead', 'CrmSchedule', 'CrmInventory', 'CrmListings', 'CrmProjects', 'CrmLeadGen', 'CrmWebsite', 'CrmContent', 'CrmCompany', 'CrmReports', 'Main', 'Properties', 'Projects', 'Property', 'Diaspora', 'Insights', 'About'].forEach((n) => { o[n] = (l ? n + 'Light' : n) + '.dc.html'; });
+    return o;
+  }
+  componentWillUnmount() { clearTimeout(this._tt); }
+  renderVals() {
+    const s = this.state;
+    const THEME = this.state.theme || (this.props.theme === 'light' ? 'light' : 'dark');
+    const CP = this.CPX;
+    const active = 'projects';
+    const I = {
+      dash: 'M4 13h6V4H4zM14 20h6v-9h-6zM14 4v4h6V4zM4 20h6v-3H4z',
+      leads: 'M16 20v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M22 20v-1a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8',
+      user: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6',
+      cal: 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4',
+      bld: 'M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3',
+      form: 'M5 4h14v16H5zM9 9h6M9 13h6M9 17h3',
+      mega: 'M3 11v2a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1zM17 8a5 5 0 0 1 0 8',
+      globe: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z',
+      chart: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
+      shield: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z'
+    };
+    const N = (key, label, href, icon, badge, badgeCls) => ({ label, href, icon, cls: 'ni' + (key === active ? ' on' : ''), hasBadge: !!badge, badge: badge || '', badgeCls: badgeCls || 'badge' });
+    const nav = [
+      { title: 'Overview', items: [N('dash', 'Dashboard', CP.CrmDashboard, I.dash)] },
+      { title: 'Sales', items: [N('inbox', 'Leads inbox', CP.CrmLeads, 'M4 13h4l2 3h4l2-3h4M4 13l2-8h12l2 8v6H4z', '18', 'badge'), N('pipe', 'Pipeline', CP.CrmPipeline, I.leads, '12', 'badge g'), N('lead', 'Customers', CP.CrmLead, I.user), N('sched', 'Follow-ups & visits', CP.CrmSchedule, I.cal, '7')] },
+      { title: 'Inventory', items: [N('inv', 'Units & reservations', CP.CrmInventory, I.bld), N('listings', 'Website listings', CP.CrmListings, 'M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z'), N('projects', 'Projects', CP.CrmProjects, 'M4 21V9h7v12M11 13h9v8M2 21h20M6 9V4l9 3M15 7v6')] },
+      { title: 'Marketing', items: [N('gen', 'Lead capture & forms', CP.CrmLeadGen, I.form), N('camp', 'Campaigns & UTM', CP.CrmLeadGen, I.mega)] },
+      { title: 'Website CMS', items: [N('web', 'Home & pages', CP.CrmWebsite, I.globe), N('content', 'Insights & newsroom', CP.CrmContent, 'M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2zM17 9h3v10a2 2 0 0 1-2 2M8 9h5M8 13h5M8 17h3'), N('company', 'Menu, about & careers', CP.CrmCompany, 'M3 8h18v12H3zM8 8V5h8v3M3 13h18')] },
+      { title: 'Admin', items: [N('rep', 'Reports', CP.CrmReports, I.chart), N('roles', 'Users, roles & audit', CP.CrmReports, I.shield)] }
+    ];
+    const IM = { hero: '../assets/img/gs-hero.jpg', facade: '../assets/img/gs-facade.jpg', glass: '../assets/img/gs-glass.jpg', white: '../assets/img/gs-white-house.jpg', arrive: '../assets/img/gs-arrive.jpg', tower: '../assets/img/gs-tower.jpg', villa: '../assets/img/gs-villa-pool.jpg', dusk: '../assets/img/gs-house-dusk.jpg', enter: '../assets/img/gs-enter.jpg', advisors: '../assets/img/gs-advisors.jpg', blue: '../assets/img/gs-living-blue.jpg', gather: '../assets/img/gs-gather.jpg', lounge: '../assets/img/gs-lounge.jpg' };
+    const PJ0 = [
+      { id: 'summit', built: 0, name: 'Summit Park Residences', area: 'Summit', type: 'Apartments', st: 'cs', prog: 6, hand: '2029 (est.)', img: IM.hero, floors: 14, ut: [['1 bed', 76, 7.5, 40, 40], ['2 bed', 118, 11.2, 80, 80], ['3 bed', 152, 14.9, 40, 40]], pay: [10, 60, 30, 10], ms: ['d|Jun 2026', 'n|Permit review', 'p|Q1 2027', 'p|2027', 'p|2028', 'p|2028', 'p|2029'], tag: 'Park-side residences with a residents’ pool club', desc: '160 homes around a two-acre landscaped park in Summit, with a residents’ pool club, children’s play areas and a ground-floor grocer.', subs: 0, launch: 312, upd: [['Oct 2026', 'Design approved. The show apartment is being fitted out at the sales gallery.'], ['Aug 2026', 'Permit drawings submitted to the city.']] },
+      { id: 'sarbet', built: 7, name: 'Sarbet Heights', area: 'Sarbet', type: 'Apartments', st: 'uc', prog: 48, hand: 'Q3 2027', img: IM.facade, floors: 12, ut: [['Studio', 46, 5.9, 14, 6], ['1 bed', 74, 8.4, 40, 18], ['2 bed', 112, 12.9, 42, 14]], pay: [30, 50, 20, 8], ms: ['d|Mar 2024', 'd|Nov 2024', 'd|Jun 2025', 'n|Floor 7 of 12', 'p|Q1 2027', 'p|Q2 2027', 'p|Q3 2027'], tag: '12-storey residences, studios to 2 bed', desc: 'A compact, efficient building for first-time buyers and investors in Sarbet, close to the ring road.', subs: 214, launch: 0, upd: [['Oct 2026', 'Floor 7 slab poured. Block work under way on floors 3–5.'], ['Aug 2026', 'Floor 5 and 6 slabs complete. Lift shafts rising.'], ['Jun 2026', 'Show apartment opened at the sales gallery.']] },
+      { id: 'plaza', built: 4, name: 'Galaxy Plaza Megenagna', area: 'Megenagna', type: 'Mixed-use', st: 'uc', prog: 27, hand: 'Q2 2028', img: IM.glass, floors: 20, ut: [['1 bed', 72, 9.8, 60, 34], ['2 bed', 110, 14.6, 70, 41], ['Office suite', 120, 17.9, 40, 30], ['Retail shop', 95, 21.0, 40, 27]], pay: [20, 60, 20, 12], ms: ['d|Feb 2025', 'd|Sep 2025', 'd|Apr 2026', 'n|Floor 4 of 20', 'p|Q3 2027', 'p|Q1 2028', 'p|Q2 2028'], tag: 'Mixed-use: homes, offices and retail', desc: 'A 20-storey mixed-use landmark at Megenagna with a retail podium, office floors and residences above.', subs: 168, launch: 0, upd: [['Oct 2026', 'Floor 4 slab poured. Retail podium frame complete.'], ['Jul 2026', 'Both basement parking levels complete.']] },
+      { id: 'cmctown', built: 3, name: 'CMC Townhomes', area: 'CMC', type: 'Townhouses', st: 'uc', prog: 61, hand: 'Q2 2027', img: IM.white, floors: 3, ut: [['3 bed townhouse', 210, 27.5, 36, 14]], pay: [30, 40, 30, 6], ms: ['d|Jan 2024', 'd|Jul 2024', 'd|Jan 2025', 'd|Topped out', 'n|22 of 36 homes', 'p|Q1 2027', 'p|Q2 2027'], tag: 'Three-level townhouses with private gardens', desc: 'Thirty-six townhouses in a gated CMC compound, each with a private garden and parking for two cars.', subs: 96, launch: 0, upd: [['Oct 2026', 'Windows installed on 22 of 36 homes.'], ['Jul 2026', 'All structures topped out.']] },
+      { id: 'lebu', built: 0, name: 'Lebu Hillside Villas', area: 'Lebu', type: 'Villas', st: 'uc', prog: 14, hand: 'Q4 2027', img: IM.arrive, floors: 2, ut: [['5 bed villa', 380, 54.0, 18, 15]], pay: [25, 55, 20, 8], ms: ['d|Aug 2025', 'd|Mar 2026', 'n|Villas 1–6', 'p|Q1 2027', 'p|Q2 2027', 'p|Q3 2027', 'p|Q4 2027'], tag: 'Hillside villas with city views', desc: 'Eighteen detached villas on a terraced hillside, each with a private pool and five en-suite bedrooms.', subs: 57, launch: 0, upd: [['Oct 2026', 'Foundations complete on villas 1–6.'], ['Mar 2026', 'Building permit approved.']] },
+      { id: 'bole', built: 18, name: 'Bole Sky Residences', area: 'Bole', type: 'Apartments', st: 'rd', prog: 100, hand: 'Jun 2025', img: IM.tower, floors: 18, ut: [['2 bed', 128, 16.2, 48, 3], ['3 bed', 168, 21.4, 56, 4], ['4 bed duplex', 236, 31.8, 24, 0], ['Penthouse', 296, 58.5, 4, 1], ['Retail shop', 95, 22.0, 12, 1]], pay: [50, 50, 0, 12], ms: ['d|2021', 'd|2022', 'd|2022', 'd|2024', 'd|2024', 'd|2025', 'd|Jun 2025'], tag: '18-storey residences with a retail podium', desc: 'Two towers on Bole’s main corridor, completed in June 2025.', subs: 0, launch: 0, waitlist: 41, upd: [['Jun 2025', 'Keys handed over to 144 owners.']] },
+      { id: 'cmcvilla', built: 2, name: 'CMC Garden Villas', area: 'CMC', type: 'Villas', st: 'rd', prog: 100, hand: 'Mar 2025', img: IM.villa, floors: 2, ut: [['4 bed villa', 320, 48.0, 14, 0], ['5 bed villa', 410, 62.0, 10, 2]], pay: [50, 50, 0, 12], ms: ['d|2022', 'd|2022', 'd|2023', 'd|2023', 'd|2024', 'd|2024', 'd|Mar 2025'], tag: 'Contemporary villas with private pools', desc: 'Twenty-four villas in a gated CMC compound, completed in March 2025.', subs: 0, launch: 0, waitlist: 18, upd: [['Mar 2025', 'Handed over four weeks early.']] },
+      { id: 'ayattown', built: 3, name: 'Ayat Townhomes', area: 'Ayat', type: 'Townhouses', st: 'rd', prog: 100, hand: 'Dec 2025', img: IM.dusk, floors: 3, ut: [['4 bed townhouse', 230, 24.8, 40, 4]], pay: [50, 50, 0, 12], ms: ['d|2023', 'd|2023', 'd|2024', 'd|2024', 'd|2025', 'd|2025', 'd|Dec 2025'], tag: 'Family townhouses on a quiet Ayat street', desc: 'Forty family townhouses close to schools and the ring road.', subs: 0, launch: 0, waitlist: 9, upd: [['Dec 2025', 'Keys handed over to 40 owners.']] },
+      { id: 'oldair', built: 10, name: 'Old Airport Residences', area: 'Old Airport', type: 'Apartments', st: 'rd', prog: 100, hand: 'Sep 2025', img: IM.enter, floors: 10, ut: [['2 bed', 118, 15.4, 32, 2], ['3 bed', 150, 19.6, 32, 4]], pay: [50, 50, 0, 12], ms: ['d|2022', 'd|2023', 'd|2023', 'd|2024', 'd|2024', 'd|2025', 'd|Sep 2025'], tag: 'Residences near embassies and schools', desc: 'Sixty-four generous apartments in established Old Airport.', subs: 0, launch: 0, waitlist: 12, upd: [['Sep 2025', 'Keys handed over to 64 owners.']] },
+      { id: 'kaz', built: 22, name: 'Kazanchis Business Tower', area: 'Kazanchis', type: 'Commercial', st: 'rd', prog: 100, hand: 'Nov 2024', img: IM.advisors, floors: 22, ut: [['Office suite', 120, 18.5, 36, 6], ['Office floor', 410, 65.0, 8, 1]], pay: [40, 60, 0, 12], ms: ['d|2020', 'd|2021', 'd|2021', 'd|2023', 'd|2023', 'd|2024', 'd|Nov 2024'], tag: '22-storey Grade-A business tower', desc: 'Grade-A offices with fitted suites and full floors.', subs: 0, launch: 0, waitlist: 6, upd: [['Nov 2024', 'Building handed over two weeks early.']] },
+      { id: 'ayat', built: 9, name: 'Ayat Family Residences', area: 'Ayat', type: 'Apartments', st: 'rd', prog: 100, hand: 'Apr 2024', img: IM.blue, floors: 9, ut: [['2 bed', 104, 10.8, 60, 3], ['3 bed', 145, 14.6, 60, 0]], pay: [50, 50, 0, 12], ms: ['d|2021', 'd|2022', 'd|2022', 'd|2023', 'd|2023', 'd|2024', 'd|Apr 2024'], tag: 'Family apartments near the ring road', desc: 'One hundred and twenty family apartments across three buildings.', subs: 0, launch: 0, waitlist: 22, upd: [['Apr 2024', 'Keys handed over to 120 owners.']] },
+      { id: 'gerji', built: 8, name: 'Gerji Garden Apartments', area: 'Gerji', type: 'Apartments', st: 'so', prog: 100, hand: 'Aug 2022', img: IM.gather, floors: 8, ut: [['2 bed', 108, 0, 42, 0], ['3 bed', 146, 0, 42, 0]], pay: null, ms: ['d|2019', 'd|2020', 'd|2020', 'd|2021', 'd|2021', 'd|2022', 'd|Aug 2022'], tag: 'Garden apartments, fully sold', desc: 'Eighty-four apartments around a central garden, fully sold.', subs: 0, launch: 0, upd: [['Aug 2022', 'Handed over three weeks early.']] },
+      { id: 'atlas', built: 7, name: 'Bole Atlas Residences', area: 'Bole', type: 'Apartments', st: 'so', prog: 100, hand: 'Feb 2021', img: IM.lounge, floors: 7, ut: [['2 bed', 120, 0, 24, 0], ['3 bed', 160, 0, 28, 0], ['Penthouse', 280, 0, 4, 0]], pay: null, ms: ['d|2018', 'd|2018', 'd|2019', 'd|2019', 'd|2020', 'd|2020', 'd|Feb 2021'], tag: 'Boutique residences, fully sold', desc: 'Our first Bole project: 52 homes and four penthouses.', subs: 0, launch: 0, upd: [['Feb 2021', 'Handed over on time.']] }
+    ].concat(s.extra);
+    const ST = { uc: ['Under construction', 'cp bl', '#9FB0FF'], rd: ['Ready to move', 'cp ok', '#4BE39A'], cs: ['Coming soon', 'cp g', '#F3D48C'], so: ['Sold out', 'cp rd', '#FF9C9C'] };
+    const MSL = ['Land & title', 'Permits', 'Foundations', 'Structure', 'Facade & roofing', 'Finishes & services', 'Handover'];
+    const full = (x) => Object.assign({}, x, s.over[x.id] || {});
+    const ALL = PJ0.map(full);
+    const p0 = ALL.find((x) => x.id === s.sel) || ALL[0];
+    const e0 = Object.assign({}, p0, s.draft);
+    const dirty = Object.keys(s.draft).length > 0;
+    const tot = (x) => x.ut.reduce((a, u) => a + u[3], 0);
+    const av = (x) => x.ut.reduce((a, u) => a + u[4], 0);
+    const from = (x) => { const v = x.ut.filter((u) => u[4] > 0 && u[2] > 0).map((u) => u[2]); return v.length ? Math.min.apply(null, v) : 0; };
+    const list = ALL.filter((x) => s.st === 'all' || x.st === s.st);
+    const toast = (t) => { this.setState({ toast: t }); clearTimeout(this._tt); this._tt = setTimeout(() => this.setState({ toast: '' }), 2600); };
+    const setD = (patch) => this.setState({ draft: Object.assign({}, s.draft, patch) });
+    const setF = (k) => (ev) => setD({ [k]: ev.target.value });
+    const pay = e0.pay || [0, 0, 0, 0];
+    const paySum = pay[0] + pay[1] + pay[2];
+    const setPay = (i) => (ev) => { const p = pay.slice(); p[i] = Math.max(0, Number(ev.target.value) || 0); setD({ pay: p }); };
+    const msArr = e0.ms.map((m) => m.split('|'));
+    const setMs = (i, part) => (ev) => { const a = msArr.map((x) => x.slice()); a[i][part] = ev.target.value; setD({ ms: a.map((x) => x.join('|')) }); };
+    const builtF = e0.prog >= 100 ? e0.floors : s.draft.prog === undefined ? e0.built : Math.min(e0.floors, p0.built ? Math.round((p0.built * e0.prog) / (p0.prog || 1)) : Math.round((e0.floors * Math.max(0, e0.prog - 20)) / 70));
+    const posted = s.posted[e0.id] || [];
+    const REG = [['Liya Haile', 'Toronto', '2 bed', 'ETB 10–12M', '1 Nov', 'Google ads'], ['Bereket Tesfaye', 'Addis Ababa', '3 bed', 'ETB 14–16M', '31 Oct', 'Instagram'], ['Rahel Getachew', 'Washington DC', '2 bed', 'USD 80–100K', '30 Oct', 'Insights article'], ['Nahom Desta', 'Addis Ababa', '1 bed', 'ETB 7–8M', '29 Oct', 'Home spotlight'], ['Mahlet Kassa', 'Dubai', '3 bed', 'USD 110K', '28 Oct', 'Referral']];
+    const isLaunch = e0.st === 'cs';
+    const exU = e0.ut.find((u) => u[2] > 0) || e0.ut[0];
+
+    return {
+      rootCls: 'crm' + (THEME === 'light' ? ' light' : '') + (this.props.motion === false ? ' still' : ''), CP, isLightT: THEME === 'light', isDarkT: THEME !== 'light', themeLabel: THEME === 'light' ? 'Switch to dark theme' : 'Switch to light theme', toggleTheme: () => this.setState({ theme: THEME === 'light' ? 'dark' : 'light' }),
+      nav,
+      k: { uc: ALL.filter((x) => x.st === 'uc').length, avail: ALL.reduce((a, x) => a + (x.st === 'cs' ? 0 : av(x)), 0), launch: ALL.reduce((a, x) => a + (x.launch || 0), 0), subs: ALL.reduce((a, x) => a + (x.subs || 0), 0) },
+      tabs: [['all', 'All'], ['uc', 'Under construction'], ['rd', 'Ready to move'], ['cs', 'Coming soon'], ['so', 'Sold out']].map(([k, label]) => ({ label, n: ALL.filter((x) => k === 'all' || x.st === k).length, sel: s.st === k ? 'true' : 'false', cls: s.st === k ? 'on' : '', pick: () => this.setState({ st: k }) })),
+      list: list.map((x) => ({ name: x.name, img: x.img, area: x.area, type: x.type, handTxt: (x.st === 'rd' || x.st === 'so' ? 'Delivered ' : 'Handover ') + x.hand, prog: x.prog, progTxt: x.st === 'cs' ? 'Launch Jan 2027' : x.prog + '% built', availTxt: x.st === 'so' ? 'Sold out' : av(x) + ' / ' + tot(x) + ' left', meterCls: 'meter' + (x.prog === 100 ? ' ok' : ''), stTxt: ST[x.st][0], stCls: ST[x.st][1], rowCls: 'row' + (x.id === p0.id ? ' on' : ''), selStr: x.id === p0.id ? 'true' : 'false', pick: () => this.setState({ sel: x.id, draft: {}, upVal: '' }) })),
+      newProject: () => { const id = 'new' + (s.extra.length + 1); this.setState({ extra: s.extra.concat([Object.assign({}, PJ0[0], { id, name: 'New project', st: 'cs', launch: 0, subs: 0, upd: [] })]), sel: id, draft: {}, etab: 'o', st: 'all' }); toast('Draft project created · hidden until you publish'); },
+      etabs: [['o', 'Overview'], ['u', 'Units & pricing'], ['p', 'Payment plan'], ['c', 'Construction'], ['l', isLaunch ? 'Launch list' : 'Waitlist & followers']].map(([k, label]) => ({ label, sel: s.etab === k ? 'true' : 'false', cls: s.etab === k ? 'on' : '', pick: () => this.setState({ etab: k }) })),
+      tO: s.etab === 'o', tU: s.etab === 'u', tP: s.etab === 'p', tC: s.etab === 'c', tL: s.etab === 'l',
+      e: {
+        name: e0.name, area: e0.area, type: e0.type, st: e0.st, hand: e0.hand, tag: e0.tag, desc: e0.desc, img: e0.img, prog: Number(e0.prog),
+        stTxt: ST[e0.st][0], stCls: ST[e0.st][1], stColor: ST[e0.st][2], unitsTxt: tot(e0) + ' units · ' + (e0.st === 'so' ? 'sold out' : av(e0) + ' available'),
+        vis: [['pub', 'Published on the Projects page', 'Draft projects stay hidden'], ['spot', 'Launch spotlight', 'Large banner at the top of the Projects page'], ['menu', 'Featured in the Projects menu', 'Shows under “Featured” in the site menu']].map(([k, t, d]) => { const on = e0['v_' + k] !== undefined ? e0['v_' + k] : (k === 'pub' ? true : k === 'spot' ? e0.id === 'summit' : ['sarbet', 'plaza', 'lebu'].indexOf(e0.id) >= 0); return { t, d, on: on ? 'true' : 'false', cls: 'sw2' + (on ? ' on' : ''), toggle: () => setD({ ['v_' + k]: !on }) }; }),
+        units: e0.ut.map((u, i) => ({ label: u[0], m2: u[1], price: u[2], total: u[3], avail: u[4], setPrice: (ev) => { const ut = e0.ut.map((x) => x.slice()); ut[i][2] = Number(ev.target.value) || 0; setD({ ut }); }, setAvail: (ev) => { const ut = e0.ut.map((x) => x.slice()); ut[i][4] = Math.max(0, Math.min(ut[i][3], Number(ev.target.value) || 0)); setD({ ut }); } })),
+        unitsSummary: av(e0) + ' of ' + tot(e0) + ' units available · from ETB ' + (from(e0) ? from(e0).toFixed(1) + 'M' : '—') + '.',
+        p0: pay[0], p1: pay[1], p2: pay[2], n: pay[3], paySum, payBad: !!e0.pay && paySum !== 100,
+        exUnit: exU[0], exTxt: exU[2] ? 'ETB ' + Math.round(exU[2] * pay[0] * 10000).toLocaleString('en-US') + ' down, then ' + pay[3] + ' × ETB ' + Math.round((exU[2] * pay[1] * 10000) / (pay[3] || 1)).toLocaleString('en-US') + ', ' + pay[2] + '% at handover' : 'Not for sale',
+        floors: Array.from({ length: e0.floors }, (_, i) => ({ c: i < builtF ? 'd' : i === builtF && e0.st === 'uc' ? 'n' : '' })),
+        floorTxt: e0.st === 'cs' ? 'Pre-construction' : builtF + ' of ' + e0.floors + (e0.floors > 3 ? ' floors structurally complete' : ' levels complete'),
+        miles: msArr.map((m, i) => ({ l: MSL[i], st: m[0], date: m[1], dot: 'dt' + (m[0] === 'd' ? ' d' : m[0] === 'n' ? ' n' : ''), setSt: setMs(i, 0), setDate: setMs(i, 1) })),
+        subs: e0.subs || 0, upd: posted.concat(e0.upd).map(([d, t]) => ({ d, t })),
+        lCount: isLaunch ? e0.launch : (e0.waitlist || e0.subs || 0), lLabel: isLaunch ? 'On the launch list' : (e0.waitlist ? 'On the waitlist' : 'Following updates'), lWeek: isLaunch ? 46 : 3, lDia: isLaunch ? '38%' : '24%',
+        reg: REG.map(([n, where, i, b, d, src]) => ({ n, where, i, b, d, s: src })), inviteTxt: isLaunch ? 'Send launch invitation' : 'Message waitlist',
+        progLabel: e0.st === 'cs' ? 'Registrations open' : e0.st === 'uc' ? 'Construction progress' : 'Completed', progShow: e0.st === 'cs' ? 'Launch Jan 2027' : e0.prog + '%',
+        fromTxt: from(e0) ? 'ETB ' + from(e0).toFixed(1) + 'M' : 'Sold out', availShort: e0.st === 'so' ? '0' : av(e0) + ' of ' + tot(e0),
+        dirtyTxt: dirty ? 'Unsaved changes · preview updates live' : 'All changes published'
+      },
+      setF: { name: setF('name'), st: setF('st'), hand: setF('hand'), tag: setF('tag'), desc: setF('desc') },
+      setP: { p0: setPay(0), p1: setPay(1), p2: setPay(2), n: setPay(3) },
+      setProg: (ev) => setD({ prog: Number(ev.target.value) }),
+      upVal: s.upVal, setUp: (ev) => this.setState({ upVal: ev.target.value }),
+      notifyCls: 'sw2' + (s.notify ? ' on' : ''), notifyStr: s.notify ? 'true' : 'false', toggleNotify: () => this.setState({ notify: !s.notify }),
+      postUpdate: () => { const t = s.upVal.trim(); if (!t) { toast('Write the update first'); return; } this.setState({ posted: Object.assign({}, s.posted, { [e0.id]: [['Nov 2026', t]].concat(posted) }), upVal: '' }); toast('Posted to the project page' + (s.notify ? ' · sent to ' + (e0.subs || 0) + ' followers' : '')); },
+      sendInvite: () => toast(isLaunch ? 'Launch invitation scheduled for ' + e0.launch + ' people · early-bird link included' : 'Message queued for the waitlist'),
+      exportList: () => toast('Exported to CSV'),
+      discard: () => this.setState({ draft: {} }),
+      publish: () => { if (!dirty) { toast('Nothing to publish'); return; } if (e0.pay && paySum !== 100) { this.setState({ etab: 'p' }); toast('Fix the payment plan: it must total 100%'); return; } this.setState({ over: Object.assign({}, s.over, { [p0.id]: Object.assign({}, s.over[p0.id] || {}, s.draft) }), draft: {} }); toast(e0.name + ' published · Projects page updated'); },
+      hasToast: !!s.toast, toast: s.toast
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,620 @@
+{
+  "v": 3,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-11-01T19:55:00Z"
+  },
+  "title": "Galaxy Star Website & CRM",
+  "launch": {
+    "view": "canvas",
+    "page": "website"
+  },
+  "pages": [
+    {
+      "id": "website",
+      "name": "Public website"
+    },
+    {
+      "id": "crm",
+      "name": "CRM + CMS admin"
+    }
+  ],
+  "boards": {
+    "Main.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 12800,
+      "title": "Website · Home — dark",
+      "page": "website",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "MainLight.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 12800,
+      "title": "Website · Home — light",
+      "page": "website",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Properties.dc.html": {
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 3300,
+      "title": "Website · Properties search — dark",
+      "page": "website",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "PropertiesLight.dc.html": {
+      "x": 4560,
+      "y": 0,
+      "w": 1440,
+      "h": 3300,
+      "title": "Website · Properties search — light",
+      "page": "website",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Projects.dc.html": {
+      "x": 6080,
+      "y": 0,
+      "w": 1440,
+      "h": 5000,
+      "title": "Website · Projects — dark",
+      "page": "website",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "ProjectsLight.dc.html": {
+      "x": 7600,
+      "y": 0,
+      "w": 1440,
+      "h": 5000,
+      "title": "Website · Projects — light",
+      "page": "website",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Property.dc.html": {
+      "x": 9120,
+      "y": 0,
+      "w": 1440,
+      "h": 5200,
+      "title": "Website · Property detail — dark",
+      "page": "website",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "PropertyLight.dc.html": {
+      "x": 10640,
+      "y": 0,
+      "w": 1440,
+      "h": 5200,
+      "title": "Website · Property detail — light",
+      "page": "website",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Diaspora.dc.html": {
+      "x": 12160,
+      "y": 0,
+      "w": 1440,
+      "h": 5600,
+      "title": "Website · Diaspora & Investment — dark",
+      "page": "website",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "DiasporaLight.dc.html": {
+      "x": 13680,
+      "y": 0,
+      "w": 1440,
+      "h": 5600,
+      "title": "Website · Diaspora & Investment — light",
+      "page": "website",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Insights.dc.html": {
+      "x": 15200,
+      "y": 0,
+      "w": 1440,
+      "h": 4300,
+      "title": "Website · Insights & newsroom — dark",
+      "page": "website",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "InsightsLight.dc.html": {
+      "x": 16720,
+      "y": 0,
+      "w": 1440,
+      "h": 4300,
+      "title": "Website · Insights & newsroom — light",
+      "page": "website",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "About.dc.html": {
+      "x": 18240,
+      "y": 0,
+      "w": 1440,
+      "h": 5800,
+      "title": "Website · About us — dark",
+      "page": "website",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "AboutLight.dc.html": {
+      "x": 19760,
+      "y": 0,
+      "w": 1440,
+      "h": 5800,
+      "title": "Website · About us — light",
+      "page": "website",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmDashboard.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 2450,
+      "title": "CRM · Dashboard — dark",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmDashboardLight.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 2450,
+      "title": "CRM · Dashboard — light",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmLeads.dc.html": {
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 1900,
+      "title": "CRM · Leads inbox (website forms) — dark",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmLeadsLight.dc.html": {
+      "x": 4560,
+      "y": 0,
+      "w": 1440,
+      "h": 1900,
+      "title": "CRM · Leads inbox (website forms) — light",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmPipeline.dc.html": {
+      "x": 6080,
+      "y": 0,
+      "w": 1440,
+      "h": 1300,
+      "title": "CRM · Pipeline — dark",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmPipelineLight.dc.html": {
+      "x": 7600,
+      "y": 0,
+      "w": 1440,
+      "h": 1300,
+      "title": "CRM · Pipeline — light",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmLead.dc.html": {
+      "x": 9120,
+      "y": 0,
+      "w": 1440,
+      "h": 1700,
+      "title": "CRM · Customer profile — dark",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmLeadLight.dc.html": {
+      "x": 10640,
+      "y": 0,
+      "w": 1440,
+      "h": 1700,
+      "title": "CRM · Customer profile — light",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmSchedule.dc.html": {
+      "x": 0,
+      "y": 2870,
+      "w": 1440,
+      "h": 1550,
+      "title": "CRM · Follow-ups & visits — dark",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmScheduleLight.dc.html": {
+      "x": 1520,
+      "y": 2870,
+      "w": 1440,
+      "h": 1550,
+      "title": "CRM · Follow-ups & visits — light",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmInventory.dc.html": {
+      "x": 3040,
+      "y": 2870,
+      "w": 1440,
+      "h": 1750,
+      "title": "CRM · Units & reservations — dark",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmInventoryLight.dc.html": {
+      "x": 4560,
+      "y": 2870,
+      "w": 1440,
+      "h": 1750,
+      "title": "CRM · Units & reservations — light",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmListings.dc.html": {
+      "x": 6080,
+      "y": 2870,
+      "w": 1440,
+      "h": 1900,
+      "title": "CRM · Website listings — dark",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmListingsLight.dc.html": {
+      "x": 7600,
+      "y": 2870,
+      "w": 1440,
+      "h": 1900,
+      "title": "CRM · Website listings — light",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmProjects.dc.html": {
+      "x": 9120,
+      "y": 2870,
+      "w": 1440,
+      "h": 2000,
+      "title": "CRM · Projects — dark",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmProjectsLight.dc.html": {
+      "x": 10640,
+      "y": 2870,
+      "w": 1440,
+      "h": 2000,
+      "title": "CRM · Projects — light",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmLeadGen.dc.html": {
+      "x": 0,
+      "y": 5290,
+      "w": 1440,
+      "h": 2500,
+      "title": "CRM · Lead capture & campaigns — dark",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmLeadGenLight.dc.html": {
+      "x": 1520,
+      "y": 5290,
+      "w": 1440,
+      "h": 2500,
+      "title": "CRM · Lead capture & campaigns — light",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmWebsite.dc.html": {
+      "x": 3040,
+      "y": 5290,
+      "w": 1440,
+      "h": 2100,
+      "title": "CRM · Home & pages — dark",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmWebsiteLight.dc.html": {
+      "x": 4560,
+      "y": 5290,
+      "w": 1440,
+      "h": 2100,
+      "title": "CRM · Home & pages — light",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmContent.dc.html": {
+      "x": 6080,
+      "y": 5290,
+      "w": 1440,
+      "h": 1900,
+      "title": "CRM · Insights & newsroom — dark",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmContentLight.dc.html": {
+      "x": 7600,
+      "y": 5290,
+      "w": 1440,
+      "h": 1900,
+      "title": "CRM · Insights & newsroom — light",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmCompany.dc.html": {
+      "x": 9120,
+      "y": 5290,
+      "w": 1440,
+      "h": 1700,
+      "title": "CRM · Menu, about & careers — dark",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmCompanyLight.dc.html": {
+      "x": 10640,
+      "y": 5290,
+      "w": 1440,
+      "h": 1700,
+      "title": "CRM · Menu, about & careers — light",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmReports.dc.html": {
+      "x": 0,
+      "y": 8210,
+      "w": 1440,
+      "h": 3000,
+      "title": "CRM · Reports, roles & audit — dark",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "CrmReportsLight.dc.html": {
+      "x": 1520,
+      "y": 8210,
+      "w": 1440,
+      "h": 3000,
+      "title": "CRM · Reports, roles & audit — light",
+      "page": "crm",
+      "expand": "fill",
+      "is_interactive": true
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "MainLight.dc.html",
+    "Properties.dc.html",
+    "PropertiesLight.dc.html",
+    "Projects.dc.html",
+    "ProjectsLight.dc.html",
+    "Property.dc.html",
+    "PropertyLight.dc.html",
+    "Diaspora.dc.html",
+    "DiasporaLight.dc.html",
+    "Insights.dc.html",
+    "InsightsLight.dc.html",
+    "About.dc.html",
+    "AboutLight.dc.html",
+    "CrmDashboard.dc.html",
+    "CrmDashboardLight.dc.html",
+    "CrmLeads.dc.html",
+    "CrmLeadsLight.dc.html",
+    "CrmPipeline.dc.html",
+    "CrmPipelineLight.dc.html",
+    "CrmLead.dc.html",
+    "CrmLeadLight.dc.html",
+    "CrmSchedule.dc.html",
+    "CrmScheduleLight.dc.html",
+    "CrmInventory.dc.html",
+    "CrmInventoryLight.dc.html",
+    "CrmListings.dc.html",
+    "CrmListingsLight.dc.html",
+    "CrmProjects.dc.html",
+    "CrmProjectsLight.dc.html",
+    "CrmLeadGen.dc.html",
+    "CrmLeadGenLight.dc.html",
+    "CrmWebsite.dc.html",
+    "CrmWebsiteLight.dc.html",
+    "CrmContent.dc.html",
+    "CrmContentLight.dc.html",
+    "CrmCompany.dc.html",
+    "CrmCompanyLight.dc.html",
+    "CrmReports.dc.html",
+    "CrmReportsLight.dc.html"
+  ],
+  "notes": {
+    "webTitle": {
+      "x": 0,
+      "y": -300,
+      "text": "Home — dark & light",
+      "kind": "title1",
+      "maxW": 2960,
+      "page": "website"
+    },
+    "webTitleProps": {
+      "x": 3040,
+      "y": -300,
+      "text": "Properties search — dark & light",
+      "kind": "title1",
+      "maxW": 2960,
+      "page": "website"
+    },
+    "webTitleProjects": {
+      "x": 6080,
+      "y": -300,
+      "text": "Projects — dark & light",
+      "kind": "title1",
+      "maxW": 2960,
+      "page": "website"
+    },
+    "webTitleProp": {
+      "x": 9120,
+      "y": -300,
+      "text": "Property detail — dark & light",
+      "kind": "title1",
+      "maxW": 2960,
+      "page": "website"
+    },
+    "webTitleDia": {
+      "x": 12160,
+      "y": -300,
+      "text": "Diaspora & Investment — dark & light",
+      "kind": "title1",
+      "maxW": 2960,
+      "page": "website"
+    },
+    "webSticky": {
+      "x": -520,
+      "y": 0,
+      "w": 420,
+      "text": "Every CTA on these pages (Find a property, Request info, Book a viewing, WhatsApp, Brochure, Payment plan, Price alert, Virtual consultation) creates a CRM lead with source, UTM, page and property ID attached. Every section is edited in CRM › Website content.",
+      "fill": "orange",
+      "size": "m",
+      "page": "website"
+    },
+    "webStickyMotion": {
+      "x": -520,
+      "y": 640,
+      "w": 420,
+      "text": "Cinematic mode runs when Home is opened full-window on a laptop or desktop (it stays a still storyboard here on the canvas). Scroll to feel it: smooth inertia scrolling, the hero photo settling into a framed card while the headline lifts away, the promise lighting up word by word, walkthrough rooms stacking over each other, the property gallery sliding sideways, photo windows opening, a ticker that speeds up, magnetic buttons and a gold “View” cursor over cards. Techniques were researched from public real-estate and Codrops repositories. Photos are sample Unsplash / Pexels images.",
+      "fill": "blue",
+      "size": "m",
+      "page": "website"
+    },
+    "webStickySearch": {
+      "x": -520,
+      "y": 1500,
+      "w": 420,
+      "text": "Properties page: category tabs (apartments, villas, townhouses, penthouses, studios, offices, retail), keyword search and filters that combine — area, price, bedrooms, bathrooms, size, completion, payment plan, amenities, include sold. Grid, list or map view, saved homes and saved-search alerts. Each listing opens a detail panel with floor plans for every unit type in its project and an enquiry form; the listing ID, the chosen plan and the visitor's filters go to the CRM with the lead. Listings come from CRM › Inventory.",
+      "fill": "green",
+      "size": "m",
+      "page": "website"
+    },
+    "webStickyProjects": {
+      "x": -520,
+      "y": 2350,
+      "w": 420,
+      "text": "Projects page: every development by status (under construction, ready to move, coming soon, sold out) with filters for area, type, handover year, starting price and unit types; grid or map; compare up to 3 projects side by side. Each project opens its own full page: overview and gallery, unit types with floor plans, a payment-plan calculator in ETB or USD, construction progress with milestones and monthly site updates, location, and a gated brochure. Lead capture: register interest, site visit, payment plan, brochure, construction-update subscription and the launch list — each tagged with the project and unit type for the CRM.",
+      "fill": "blue",
+      "size": "m",
+      "page": "website"
+    },
+    "webTitleIns": {
+      "x": 15200,
+      "y": -300,
+      "text": "Insights & newsroom — dark & light",
+      "kind": "title1",
+      "maxW": 2960,
+      "page": "website"
+    },
+    "webTitleAbout": {
+      "x": 18240,
+      "y": -300,
+      "text": "About us — dark & light",
+      "kind": "title1",
+      "maxW": 2960,
+      "page": "website"
+    },
+    "webStickyNav": {
+      "x": -520,
+      "y": 3250,
+      "w": 420,
+      "text": "Navigation (every page): Properties ▾ · Projects ▾ · Diaspora & Investment · Insights ▾ · About ▾ · Contact. Hover or tab to a ▾ item to open its mega menu — sub-links open the target page already filtered (e.g. Villas, Under construction, Press releases) or straight into a project or article. Below 1340px the menu collapses into the side drawer with quick links. Insights: articles and press releases by category, search, featured report, full-screen reader with reading progress, sharing, related reading and newsletter sign-up. About: story, interactive timeline, mission and values, leadership, how we build, careers with applications, and a meeting booker.",
+      "fill": "orange",
+      "size": "m",
+      "page": "website"
+    },
+    "crmTitle1": {
+      "x": 0,
+      "y": -300,
+      "text": "CRM — dashboard & leads (dark · light)",
+      "kind": "title1",
+      "maxW": 12080,
+      "page": "crm"
+    },
+    "crmTitle2": {
+      "x": 0,
+      "y": 2570,
+      "text": "CRM — visits, inventory, listings & projects (dark · light)",
+      "kind": "title1",
+      "maxW": 12080,
+      "page": "crm"
+    },
+    "crmTitle3": {
+      "x": 0,
+      "y": 4990,
+      "text": "CRM — marketing & website CMS (dark · light)",
+      "kind": "title1",
+      "maxW": 12080,
+      "page": "crm"
+    },
+    "crmTitle4": {
+      "x": 0,
+      "y": 7910,
+      "text": "CRM — reports, roles & audit (dark · light)",
+      "kind": "title1",
+      "maxW": 12080,
+      "page": "crm"
+    },
+    "crmSticky": {
+      "x": -520,
+      "y": 0,
+      "w": 420,
+      "fill": "orange",
+      "size": "m",
+      "page": "crm",
+      "text": "What the CRM manages on the website — Leads inbox: every website form (enquiries, site visits, brochures, payment plans, launch lists, saved searches, briefs, newsletter, meetings, diaspora consultations) with the listing, plan, filters, compare list, campaign and the visitor's journey. Website listings: Properties page cards, photos, floor plans, filters, badges, visibility and SEO. Projects: Projects page status, units and prices, payment plans, construction progress, milestones, site updates, launch lists. Insights & newsroom: articles, press releases, CTAs, SEO, monthly brief, media kit. Menu, about & careers: the site menu and dropdowns, About page, open roles, applications and meetings. Home & pages: Home sections."
+    },
+    "crmStickyTheme": {
+      "x": -520,
+      "y": 760,
+      "w": 420,
+      "fill": "blue",
+      "size": "m",
+      "page": "crm",
+      "text": "Every CRM screen has the real Galaxy Star logo and a sun/moon switch in its top bar; each is shown here in dark and light. In this design file each screen keeps its own sample data, so an edit made in the CRM shows in that screen's live preview but not on the website screens. In the built product the website reads the same database the CRM writes to."
+    }
+  },
+  "designSystems": []
+}

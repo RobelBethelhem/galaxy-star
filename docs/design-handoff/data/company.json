@@ -1,0 +1,260 @@
+{
+  "_note": "About page content. Leadership names, address, hours and contacts are placeholders to fill in. Figures are sample data.",
+  "headlineFigures": {
+    "founded": 2017,
+    "projectsDelivered": 8,
+    "homesHandedOver": 532,
+    "onTimeHandovers": "8 / 8"
+  },
+  "timeline": [
+    {
+      "year": "2017",
+      "label": "Founded",
+      "title": "Galaxy Star is founded",
+      "text": "Founded in Addis Ababa with one rule: never sell a home without a verified title, and never promise a date we cannot keep.",
+      "image": "assets/img/gs-docs.jpg",
+      "imageAlt": "Documents on a desk",
+      "stats": [],
+      "link": "/about#process",
+      "linkLabel": "How we build"
+    },
+    {
+      "year": "2019",
+      "label": "First ground",
+      "title": "First groundbreaking in Bole",
+      "text": "Work begins on Bole Atlas Residences, 52 homes and four penthouses on a boutique plot in Bole.",
+      "image": "assets/img/gs-facade.jpg",
+      "imageAlt": "Building facade",
+      "stats": [],
+      "link": "/projects#p-atlas",
+      "linkLabel": "Bole Atlas Residences"
+    },
+    {
+      "year": "2021",
+      "label": "First keys",
+      "title": "Bole Atlas handed over on time",
+      "text": "Our first buyers collect their keys and title documents on the date written into their contracts.",
+      "image": "assets/img/gs-lounge.jpg",
+      "imageAlt": "Living room at Bole Atlas",
+      "stats": [
+        {
+          "value": "56",
+          "label": "Homes delivered"
+        },
+        {
+          "value": "Feb 2021",
+          "label": "Handed over on time"
+        }
+      ],
+      "link": "/projects#p-atlas",
+      "linkLabel": "See the project"
+    },
+    {
+      "year": "2022",
+      "label": "Gerji",
+      "title": "Gerji Garden Apartments delivered early",
+      "text": "Eighty-four apartments around a central garden, handed over three weeks ahead of schedule and fully sold.",
+      "image": "assets/img/gs-gather.jpg",
+      "imageAlt": "Kitchen at Gerji Garden Apartments",
+      "stats": [
+        {
+          "value": "84",
+          "label": "Homes delivered"
+        },
+        {
+          "value": "3 weeks",
+          "label": "Ahead of schedule"
+        }
+      ],
+      "link": "/projects#p-gerji",
+      "linkLabel": "See the project"
+    },
+    {
+      "year": "2024",
+      "label": "Offices",
+      "title": "Into offices and family living",
+      "text": "Kazanchis Business Tower brings Grade-A offices to the portfolio, and Ayat Family Residences hands over 120 family homes.",
+      "image": "assets/img/gs-living-blue.jpg",
+      "imageAlt": "Living room at Ayat Family Residences",
+      "stats": [
+        {
+          "value": "120",
+          "label": "Family homes"
+        },
+        {
+          "value": "22",
+          "label": "Office floors"
+        }
+      ],
+      "link": "/projects#p-kaz",
+      "linkLabel": "Kazanchis Business Tower"
+    },
+    {
+      "year": "2025",
+      "label": "Record year",
+      "title": "Our biggest year of handovers",
+      "text": "Bole Sky Residences, CMC Garden Villas, Old Airport Residences and Ayat Townhomes hand over in the same year, all on time or early.",
+      "image": "assets/img/gs-tower.jpg",
+      "imageAlt": "Bole Sky Residences tower",
+      "stats": [
+        {
+          "value": "272",
+          "label": "Homes handed over"
+        },
+        {
+          "value": "4",
+          "label": "Projects completed"
+        }
+      ],
+      "link": "/projects#s-rd",
+      "linkLabel": "Ready-to-move projects"
+    },
+    {
+      "year": "2026",
+      "label": "Four sites",
+      "title": "Building four projects at once",
+      "text": "Sarbet Heights, Galaxy Plaza Megenagna, CMC Townhomes and Lebu Hillside Villas are under construction, each with monthly progress reports for buyers.",
+      "image": "assets/img/gs-glass.jpg",
+      "imageAlt": "Galaxy Plaza Megenagna",
+      "stats": [
+        {
+          "value": "4",
+          "label": "Sites under construction"
+        },
+        {
+          "value": "Monthly",
+          "label": "Progress reports"
+        }
+      ],
+      "link": "/projects#s-uc",
+      "linkLabel": "Follow construction"
+    },
+    {
+      "year": "2027",
+      "label": "Next",
+      "title": "Summit Park Residences launches",
+      "text": "Our next project: 160 homes around a two-acre private park, with early-bird prices for the launch list.",
+      "image": "assets/img/gs-hero.jpg",
+      "imageAlt": "Summit Park Residences pool club",
+      "stats": [],
+      "link": "/projects#p-summit",
+      "linkLabel": "Join the launch list"
+    }
+  ],
+  "values": [
+    {
+      "number": "01",
+      "title": "Verified first",
+      "text": "Every title deed, permit and encumbrance check is completed before a unit is listed for sale."
+    },
+    {
+      "number": "02",
+      "title": "Dates we keep",
+      "text": "Handover dates are written into every sale contract, and we publish our delivery record."
+    },
+    {
+      "number": "03",
+      "title": "Built to last",
+      "text": "Independent structural checks and finish inspections at every construction stage."
+    },
+    {
+      "number": "04",
+      "title": "Open books",
+      "text": "Payment schedules, progress reports and fees are shared in writing, in ETB or USD."
+    }
+  ],
+  "leadership": [
+    {
+      "role": "Founder & Chief Executive",
+      "name": "[Full name]",
+      "responsibility": "Sets the standard for every project and signs off each handover date."
+    },
+    {
+      "role": "Chief Operating Officer",
+      "name": "[Full name]",
+      "responsibility": "Runs delivery across all four active sites and the customer journey."
+    },
+    {
+      "role": "Head of Construction",
+      "name": "[Full name]",
+      "responsibility": "Owns quality, safety and the monthly progress reports buyers receive."
+    },
+    {
+      "role": "Head of Sales & Diaspora",
+      "name": "[Full name]",
+      "responsibility": "Leads the advisor team in Addis Ababa and for buyers abroad."
+    },
+    {
+      "role": "Head of Legal & Title",
+      "name": "[Full name]",
+      "responsibility": "Verifies titles and permits and prepares every sale contract."
+    },
+    {
+      "role": "Head of Customer Care",
+      "name": "[Full name]",
+      "responsibility": "Looks after buyers from reservation to the end of the warranty period."
+    }
+  ],
+  "buildProcess": [
+    {
+      "title": "Land & title",
+      "text": "Plot purchased with a clean, registered title."
+    },
+    {
+      "title": "Design & engineering",
+      "text": "Architecture, structure and services designed together."
+    },
+    {
+      "title": "Permits",
+      "text": "Building permit and approved drawings before sales open."
+    },
+    {
+      "title": "Construction",
+      "text": "Built by vetted contractors under our site engineers."
+    },
+    {
+      "title": "Monthly reporting",
+      "text": "Photos and progress shared with every buyer."
+    },
+    {
+      "title": "Quality inspection",
+      "text": "Independent checks before each stage is signed off."
+    },
+    {
+      "title": "Handover & title",
+      "text": "Keys, title transfer and a snag list closed within 30 days."
+    }
+  ],
+  "openRoles": [
+    {
+      "title": "Sales advisor",
+      "team": "Sales",
+      "location": "Bole sales gallery",
+      "type": "Full-time"
+    },
+    {
+      "title": "Site engineer",
+      "team": "Construction",
+      "location": "Sarbet Heights site",
+      "type": "Full-time"
+    },
+    {
+      "title": "Diaspora relationship manager",
+      "team": "Sales",
+      "location": "Hybrid · Addis Ababa",
+      "type": "Full-time"
+    },
+    {
+      "title": "Digital marketing specialist",
+      "team": "Marketing",
+      "location": "Head office",
+      "type": "Full-time"
+    },
+    {
+      "title": "Quantity surveyor",
+      "team": "Construction",
+      "location": "Head office",
+      "type": "Contract"
+    }
+  ]
+}

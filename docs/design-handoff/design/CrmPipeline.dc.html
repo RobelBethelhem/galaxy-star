@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Galaxy Star CRM — Leads &amp; pipeline</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../assets/css/crm-tokens.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:var(--k-070C1F)}
+*{box-sizing:border-box}
+a{color:var(--k-F3D48C);text-decoration:none}a:hover{color:var(--k-FFE7B0)}
+.crm{font-family:Manrope,system-ui,sans-serif;color:var(--k-EDF0F7);background:var(--k-070C1F);min-height:100vh;display:flex;flex-wrap:wrap;font-size:14px}
+.disp{font-family:Unbounded,Manrope,sans-serif}
+.side{flex:1 1 240px;background:var(--k-0A1028);border-right:1px solid var(--k-18224A);padding:20px 14px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.side::before{content:"";position:absolute;inset:0 0 auto 0;height:180px;pointer-events:none;background-image:radial-gradient(1px 1px at 20px 30px,var(--k-FFFFFF),transparent),radial-gradient(1px 1px at 120px 70px,var(--k-CFD8FF),transparent),radial-gradient(1.4px 1.4px at 200px 40px,var(--k-F3D48C),transparent),radial-gradient(1px 1px at 60px 120px,var(--k-FFFFFF),transparent);background-size:240px 160px;opacity:.5;animation:twinkle 4s ease-in-out infinite alternate}
+.ng{display:flex;flex-direction:column;gap:2px;position:relative}
+.ngt{font:800 10px/1 Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--k-7E89AD);padding:10px 12px 8px}
+.ni{display:flex;align-items:center;gap:12px;min-height:40px;padding:0 12px;border-radius:10px;color:var(--k-B7BFD8);font-weight:600;font-size:14px;position:relative;transition:background .2s,color .2s}
+.ni:hover{background:rgb(var(--r-255-255-255) / .05);color:var(--k-EDF0F7)}
+.ni.on{background:linear-gradient(90deg,rgb(var(--r-217-174-95) / .18),rgb(var(--r-217-174-95) / .02));color:var(--k-F3D48C)}
+.ni.on::before{content:"";position:absolute;left:-14px;top:8px;bottom:8px;width:3px;border-radius:0 3px 3px 0;background:var(--k-D9AE5F);box-shadow:0 0 12px rgb(var(--r-217-174-95) / .8)}
+.badge{margin-left:auto;min-width:22px;height:20px;padding:0 6px;border-radius:999px;background:rgb(var(--r-255-138-138) / .14);color:var(--k-FF9C9C);font:800 11px/20px Manrope,sans-serif;text-align:center}
+.badge.g{background:rgb(var(--r-217-174-95) / .16);color:var(--k-F3D48C)}
+.main{flex:999 1 640px;min-width:0;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px clamp(16px,2.5vw,32px);border-bottom:1px solid var(--k-18224A);background:rgb(var(--r-7-12-31) / .88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);position:sticky;top:0;z-index:20}
+.search{flex:1 1 280px;display:flex;align-items:center;gap:10px;height:44px;padding:0 14px;border-radius:12px;background:var(--k-0E1631);border:1px solid var(--k-1C2850);color:var(--k-8690B0)}
+.search input{flex:1;background:none;border:0;color:var(--k-EDF0F7);font:500 14px Manrope,sans-serif;outline:none;min-width:0}
+.search:focus-within{border-color:var(--k-D9AE5F)}
+.content{padding:24px clamp(16px,2.5vw,32px) 48px;display:flex;flex-direction:column;gap:18px;min-width:0}
+.card{background:var(--k-0E1631);border:1px solid var(--k-1C2850);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:16px;min-width:0}
+.sub{font-size:12px;color:var(--k-8690B0)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border-radius:10px;font:700 13px Manrope,sans-serif;border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:.2s;color:var(--k-EDF0F7)}
+.btn-gold{background:var(--k-D9AE5F);color:var(--k-0A0F24)}.btn-gold:hover{background:var(--k-F3D48C);color:var(--k-0A0F24)}
+.btn-ghost{background:var(--k-111A3A);border-color:var(--k-26326A)}.btn-ghost:hover{border-color:var(--k-D9AE5F);color:var(--k-F3D48C)}
+.ib{width:42px;height:42px;border-radius:12px;border:1px solid var(--k-26326A);background:var(--k-111A3A);color:var(--k-C9D0E6);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;position:relative}
+.ib:hover{border-color:var(--k-D9AE5F);color:var(--k-F3D48C)}
+.sel{height:40px;border-radius:10px;border:1px solid var(--k-26326A);background:var(--k-111A3A);color:var(--k-EDF0F7);font:700 13px Manrope,sans-serif;padding:0 10px}
+.seg{display:inline-flex;padding:4px;border-radius:12px;background:var(--k-0A1028);border:1px solid var(--k-1C2850);gap:2px;flex-wrap:wrap}
+.seg button{min-height:32px;padding:0 12px;border:0;border-radius:8px;background:none;color:var(--k-A3ACC6);font:700 12px Manrope,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.seg button.on{background:var(--k-1E2A5A);color:var(--k-F3D48C)}
+.p{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font:800 11px/1.4 Manrope,sans-serif;white-space:nowrap;border:1px solid}
+.p::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.p-new{color:var(--k-9FB0FF);border-color:rgb(var(--r-159-176-255) / .35);background:rgb(var(--r-159-176-255) / .08)}
+.p-con{color:var(--k-7FD3F7);border-color:rgb(var(--r-127-211-247) / .35);background:rgb(var(--r-127-211-247) / .08)}
+.p-qual{color:var(--k-C9A7FF);border-color:rgb(var(--r-201-167-255) / .35);background:rgb(var(--r-201-167-255) / .08)}
+.p-visit{color:var(--k-F3D48C);border-color:rgb(var(--r-243-212-140) / .35);background:rgb(var(--r-243-212-140) / .08)}
+.p-neg{color:var(--k-FFB38A);border-color:rgb(var(--r-255-179-138) / .35);background:rgb(var(--r-255-179-138) / .08)}
+.p-res{color:var(--k-F7C25A);border-color:rgb(var(--r-247-194-90) / .4);background:rgb(var(--r-247-194-90) / .1)}
+.p-sold{color:var(--k-4BE39A);border-color:rgb(var(--r-75-227-154) / .35);background:rgb(var(--r-75-227-154) / .08)}
+.p-lost{color:var(--k-A3ACC6);border-color:rgb(var(--r-163-172-198) / .3);background:rgb(var(--r-163-172-198) / .06)}
+.av{width:28px;height:28px;border-radius:50%;flex:none;font:800 10px Manrope,sans-serif;display:inline-flex;align-items:center;justify-content:center;color:var(--k-0A0F24);background:var(--k-D9AE5F)}
+.av.a2{background:var(--k-9FB0FF)}.av.a3{background:var(--k-4BE39A)}.av.a4{background:var(--k-F7A8C8)}.av.a5{background:var(--k-7FD3F7)}.av.a0{background:var(--k-26326A);color:var(--k-A3ACC6)}
+.chipv{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--k-26326A);background:var(--k-0A1028);color:var(--k-C9D0E6);font-size:12px;font-weight:700;cursor:pointer}
+.chipv.on{border-color:var(--k-D9AE5F);color:var(--k-F3D48C);background:rgb(var(--r-217-174-95) / .1)}
+.board{display:flex;gap:14px;overflow-x:auto;padding-bottom:12px;align-items:flex-start}
+.col{flex:0 0 278px;display:flex;flex-direction:column;gap:10px;padding:12px;border-radius:16px;background:var(--k-0A1028);border:1px solid var(--k-18224A);min-height:420px}
+.colh{display:flex;flex-direction:column;gap:6px;padding:4px 4px 10px;border-bottom:2px solid}
+.lc{display:flex;flex-direction:column;gap:10px;padding:14px;border-radius:14px;background:var(--k-0E1631);border:1px solid var(--k-1C2850);animation:drop .5s cubic-bezier(.2,.7,.2,1) both;transition:border-color .2s,transform .2s,box-shadow .2s}
+.lc:hover{border-color:rgb(var(--r-217-174-95) / .45);transform:translateY(-2px);box-shadow:0 18px 40px -24px rgb(var(--r-0-0-0) / .8)}
+.lc.hot{box-shadow:inset 0 0 0 1px rgb(var(--r-255-156-156) / .25)}
+.src{display:inline-flex;align-items:center;gap:6px;padding:3px 8px;border-radius:6px;background:var(--k-151F44);color:var(--k-C9D0E6);font-size:11px;font-weight:800}
+.pri{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:800}
+.pri i{width:8px;height:8px;border-radius:2px;display:inline-block}
+.mini-btn{width:32px;height:32px;border-radius:9px;border:1px solid var(--k-26326A);background:var(--k-111A3A);color:var(--k-C9D0E6);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.mini-btn:hover{border-color:var(--k-D9AE5F);color:var(--k-F3D48C)}
+.mini-btn.x:hover{border-color:var(--k-FF9C9C);color:var(--k-FF9C9C)}
+.asg{height:32px;border-radius:9px;border:1px dashed var(--k-D9AE5F);background:rgb(var(--r-217-174-95) / .08);color:var(--k-F3D48C);font:700 12px Manrope,sans-serif;padding:0 8px}
+.tw{overflow-x:auto}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th{font:800 10px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--k-8690B0);text-align:left;padding:12px;border-bottom:1px solid var(--k-1C2850);white-space:nowrap;background:var(--k-0B1330);position:sticky;top:0}
+.tbl td{padding:12px;border-bottom:1px solid var(--k-151F44);vertical-align:middle;white-space:nowrap}
+.tbl tbody tr:hover{background:rgb(var(--r-255-255-255) / .025)}
+.tbl tbody tr.sel{background:rgb(var(--r-217-174-95) / .06)}
+.ck{width:18px;height:18px;accent-color:var(--k-D9AE5F)}
+.bulk{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 16px;border-radius:12px;background:rgb(var(--r-217-174-95) / .1);border:1px solid rgb(var(--r-217-174-95) / .4);animation:drop .4s ease both}
+.toast{position:fixed;right:24px;bottom:24px;z-index:40;display:flex;gap:10px;align-items:center;padding:14px 16px;border-radius:14px;background:var(--k-16204A);border:1px solid var(--k-2E3A72);box-shadow:0 20px 50px -20px rgb(var(--r-0-0-0) / .8);font-size:13px;font-weight:700;animation:toast 3s ease both}
+.live{display:inline-flex;align-items:center;gap:6px;font:800 11px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--k-4BE39A)}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--k-4BE39A);animation:pulseGr 1.6s infinite}
+@keyframes twinkle{from{opacity:.25}to{opacity:.7}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes drop{from{opacity:0;transform:translateY(-10px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes toast{0%{opacity:0;transform:translateY(16px)}10%,85%{opacity:1;transform:none}100%{opacity:0;transform:translateY(8px)}}
+@keyframes pulseGr{0%{box-shadow:0 0 0 0 rgb(var(--r-75-227-154) / .7)}100%{box-shadow:0 0 0 8px rgb(var(--r-75-227-154) / 0)}}
+.still *,.still *::before,.still *::after{animation:none!important}
+@media (prefers-reduced-motion:reduce){.crm *,.crm *::before,.crm *::after{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div class="{{rootCls}}">
+  <aside class="side" aria-label="CRM navigation">
+    <a href="{{CP.CrmDashboard}}" aria-label="Galaxy Star CRM — dashboard" style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 4px 8px 12px; position: relative"><img class="lg lg-d" src="../assets/brand/gs-lockup-dark.min.png" alt="Galaxy Star Real Estate"><img class="lg lg-l" src="../assets/brand/gs-lockup-light.min.png" alt="Galaxy Star Real Estate"><span style="font-size: 10px; font-weight: 800; letter-spacing: .3em; color: var(--k-8690B0)">CRM · CMS</span></a>
+    <sc-for list="{{nav}}" as="g" hint-placeholder-count="6">
+      <nav class="ng" aria-label="{{g.title}}">
+        <span class="ngt">{{g.title}}</span>
+        <sc-for list="{{g.items}}" as="it" hint-placeholder-count="2">
+          <a class="{{it.cls}}" href="{{it.href}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{it.icon}}"></path></svg><span>{{it.label}}</span><sc-if value="{{it.hasBadge}}" hint-placeholder-val="{{ false }}"><span class="{{it.badgeCls}}">{{it.badge}}</span></sc-if></a>
+        </sc-for>
+      </nav>
+    </sc-for>
+    <div style="margin-top: auto; display: flex; gap: 10px; align-items: center; padding: 10px 8px; position: relative">
+      <span class="av" style="width: 36px; height: 36px; font-size: 12px">ST</span>
+      <span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 13px">Selam Tesfaye</strong><span class="sub">Sales Manager</span></span>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search leads</span><input type="search" placeholder="Search by name, phone, ID or property…" onChange="{{setQ}}"></label>
+      <button type="button" class="ib" onClick="{{toggleTheme}}" aria-label="{{themeLabel}}"><sc-if value="{{isDarkT}}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg></sc-if><sc-if value="{{isLightT}}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"></path></svg></sc-if></button>
+      <button type="button" class="ib" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0"></path></svg></button>
+      <a class="btn btn-ghost" href="{{CP.CrmPipeline}}">Import CSV</a>
+      <a class="btn btn-gold" href="{{CP.CrmLead}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>New lead</a>
+    </header>
+
+    <main class="content">
+      <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <span class="live">Website forms connected</span>
+          <h1 class="disp" style="margin: 0; font-size: clamp(22px, 2.2vw, 30px); font-weight: 400">Leads &amp; pipeline</h1>
+          <span class="sub" style="font-size: 13px">{{shownCount}} leads shown · {{activeValue}} active pipeline · formerly “Client inquiries” — all past inquiries migrated</span>
+        </div>
+        <div class="seg" role="group" aria-label="View">
+          <button type="button" class="{{kanCls}}" onClick="{{toKan}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1"></rect><rect x="10" y="4" width="5" height="10" rx="1"></rect><rect x="17" y="4" width="4" height="13" rx="1"></rect></svg>Pipeline</button>
+          <button type="button" class="{{listCls}}" onClick="{{toList}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"></path></svg>List</button>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+        <span class="sub" style="font-weight: 800; letter-spacing: .12em; text-transform: uppercase">Saved views</span>
+        <sc-for list="{{views}}" as="v" hint-placeholder-count="5"><button type="button" class="{{v.cls}}" onClick="{{v.pick}}">{{v.label}}</button></sc-for>
+      </div>
+
+      <div class="card" style="padding: 14px 16px; flex-direction: row; flex-wrap: wrap; gap: 10px; align-items: center">
+        <label style="display: flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; color: var(--k-8690B0)">Agent
+          <select class="sel" onChange="{{setAgent}}"><option value="">All agents</option><option value="ST">Selam T.</option><option value="DM">Dawit M.</option><option value="HG">Hana G.</option><option value="YK">Yonas K.</option><option value="LA">Liya A.</option><option value="—">Unassigned</option></select>
+        </label>
+        <label style="display: flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; color: var(--k-8690B0)">Source
+          <select class="sel" onChange="{{setSrc}}"><option value="">All sources</option><option>Website</option><option>Facebook</option><option>Instagram</option><option>TikTok</option><option>Google</option><option>WhatsApp</option><option>Referral</option><option>Walk-in</option></select>
+        </label>
+        <label style="display: flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; color: var(--k-8690B0)">Priority
+          <select class="sel" onChange="{{setPri}}"><option value="">Any</option><option>High</option><option>Medium</option><option>Low</option></select>
+        </label>
+        <div class="seg" role="group" aria-label="Follow-up due" style="margin-left: auto">
+          <sc-for list="{{dues}}" as="d" hint-placeholder-count="4"><button type="button" class="{{d.cls}}" onClick="{{d.pick}}">{{d.label}}</button></sc-for>
+        </div>
+      </div>
+
+      <sc-if value="{{isKan}}" hint-placeholder-val="{{ true }}">
+        <div class="board" role="region" aria-label="Pipeline board" tabindex="0">
+          <sc-for list="{{cols}}" as="c" hint-placeholder-count="8">
+            <section class="col" aria-label="{{c.name}}">
+              <div class="colh" style="border-color: {{c.color}}">
+                <div style="display: flex; justify-content: space-between; align-items: center"><strong style="font-size: 14px">{{c.name}}</strong><span style="font: 800 12px Manrope, sans-serif; color: {{c.color}}">{{c.count}}</span></div>
+                <span class="sub">{{c.value}} · {{c.hint}}</span>
+              </div>
+              <sc-for list="{{c.items}}" as="l" hint-placeholder-count="2">
+                <article class="{{l.cls}}">
+                  <div style="display: flex; justify-content: space-between; gap: 8px; align-items: center"><span class="sub" style="font-weight: 800">{{l.id}}</span><span class="pri" style="color: {{l.priColor}}"><i style="background: {{l.priColor}}"></i>{{l.pri}}</span></div>
+                  <a href="{{CP.CrmLead}}" style="color: var(--k-EDF0F7); display: flex; flex-direction: column; gap: 3px"><strong style="font-size: 14px">{{l.name}}</strong><span class="sub">{{l.company}}</span></a>
+                  <span style="font-size: 12px; color: var(--k-C9D0E6)">{{l.prop}}</span>
+                  <div style="display: flex; gap: 6px; flex-wrap: wrap; align-items: center"><span class="src">{{l.src}}</span><span class="sub">{{l.camp}}</span></div>
+                  <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-top: 10px; border-top: 1px solid var(--k-1C2850)">
+                    <sc-if value="{{l.assigned}}" hint-placeholder-val="{{ true }}"><span style="display: inline-flex; gap: 6px; align-items: center; font-size: 12px; font-weight: 700"><span class="{{l.avCls}}">{{l.agent}}</span><span style="color: {{l.dueColor}}">{{l.due}}</span></span></sc-if>
+                    <sc-if value="{{l.unassigned}}" hint-placeholder-val="{{ false }}"><label style="display: inline-flex"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Assign agent</span><select class="asg" onChange="{{l.assign}}"><option value="">Assign agent…</option><option value="ST">Selam T.</option><option value="DM">Dawit M.</option><option value="HG">Hana G.</option><option value="YK">Yonas K.</option><option value="LA">Liya A.</option></select></label></sc-if>
+                    <span style="display: inline-flex; gap: 6px">
+                      <sc-if value="{{l.canLose}}" hint-placeholder-val="{{ true }}"><button type="button" class="mini-btn x" onClick="{{l.lose}}" aria-label="{{l.loseLabel}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></sc-if>
+                      <sc-if value="{{l.canMove}}" hint-placeholder-val="{{ true }}"><button type="button" class="mini-btn" onClick="{{l.move}}" aria-label="{{l.moveLabel}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button></sc-if>
+                    </span>
+                  </div>
+                </article>
+              </sc-for>
+            </section>
+          </sc-for>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{isList}}" hint-placeholder-val="{{ false }}">
+        <div style="display: flex; flex-direction: column; gap: 12px">
+          <sc-if value="{{hasSel}}" hint-placeholder-val="{{ false }}">
+            <div class="bulk" role="region" aria-label="Bulk actions">
+              <strong style="font-size: 13px">{{selCount}} selected</strong>
+              <label style="display: inline-flex"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Assign selected</span><select class="sel" onChange="{{bulkAssign}}"><option value="">Assign to…</option><option value="ST">Selam T.</option><option value="DM">Dawit M.</option><option value="HG">Hana G.</option><option value="YK">Yonas K.</option><option value="LA">Liya A.</option></select></label>
+              <button type="button" class="btn btn-ghost" onClick="{{bulkAdvance}}">Move to next stage</button>
+              <button type="button" class="btn btn-ghost">Export selected</button>
+              <button type="button" class="btn btn-ghost" onClick="{{clearSel}}" style="margin-left: auto">Clear</button>
+            </div>
+          </sc-if>
+          <div class="card" style="padding: 0; overflow: hidden">
+            <div class="tw">
+              <table class="tbl">
+                <thead><tr><th scope="col"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Select</span></th><th scope="col">Lead ID</th><th scope="col">Name / contact</th><th scope="col">Company</th><th scope="col">Source · campaign</th><th scope="col">Interested property</th><th scope="col">Budget</th><th scope="col">Purpose</th><th scope="col">Agent</th><th scope="col">Status</th><th scope="col">Priority</th><th scope="col">Next follow-up</th></tr></thead>
+                <tbody>
+                  <sc-for list="{{rows}}" as="l" hint-placeholder-count="10">
+                    <tr class="{{l.rowCls}}">
+                      <td><input type="checkbox" class="ck" checked="{{l.checked}}" onChange="{{l.toggleSel}}" aria-label="{{l.selLabel}}"></td>
+                      <td style="font-weight: 800; color: var(--k-A3ACC6)">{{l.id}}</td>
+                      <td><a href="{{CP.CrmLead}}" style="display: flex; flex-direction: column; gap: 2px; color: var(--k-EDF0F7)"><strong>{{l.name}}</strong><span class="sub">{{l.phone}}</span></a></td>
+                      <td style="color: var(--k-C9D0E6)">{{l.companyCell}}</td>
+                      <td><span style="display: flex; flex-direction: column; gap: 2px"><strong>{{l.src}}</strong><span class="sub">{{l.camp}}</span></span></td>
+                      <td style="color: var(--k-C9D0E6)">{{l.prop}}</td>
+                      <td>ETB {{l.budget}}M</td>
+                      <td style="color: var(--k-C9D0E6)">{{l.purpose}}</td>
+                      <td><span style="display: inline-flex; gap: 6px; align-items: center"><span class="{{l.avCls}}">{{l.agent}}</span></span></td>
+                      <td><span class="{{l.stCls}}">{{l.stage}}</span></td>
+                      <td><span class="pri" style="color: {{l.priColor}}"><i style="background: {{l.priColor}}"></i>{{l.pri}}</span></td>
+                      <td style="color: {{l.dueColor}}; font-weight: 700">{{l.due}}</td>
+                    </tr>
+                  </sc-for>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </sc-if>
+    </main>
+  </div>
+  <sc-if value="{{hasToast}}" hint-placeholder-val="{{ false }}">
+    <div class="toast" role="status"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4BE39A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>{{toast}}</div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["dark","light"],"default":"dark","section":"Theme"},"motion":{"editor":"boolean","default":true,"section":"Motion"},"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    const L = (id, name, company, phone, src, camp, prop, budget, purpose, agent, stage, pri, due, dueK) => ({ id, name, company, phone, src, camp, prop, budget, purpose, agent, stage, pri, due, dueK });
+    this.state = {
+      view: 'kan', agent: '', src: '', pri: '', due: 'all', q: '', saved: 'all', sel: {}, toast: '', toastKey: 0,
+      leads: [
+        L('GS-000126', 'Meron Alemu', '', '+251 91 ··· 4471', 'Website', 'Property enquiry form', 'Bole Sky Residences · 3 bed', 21.4, 'Residence', 'ST', 0, 'High', 'Today 16:30', 'today'),
+        L('GS-000127', 'Mahlet Desta', '', '+251 92 ··· 1180', 'Website', 'Book a viewing · property page', 'Bole Sky Residences · 3 bed', 21.4, 'Residence', '—', 0, 'Medium', 'Today 18:00', 'today'),
+        L('GS-000128', 'Tewodros Alemayehu', 'Toronto, Canada', '+1 416 ··· 2290', 'Website', 'Diaspora consultation', 'Bole Sky Penthouse', 58.5, 'Investment', 'YK', 0, 'High', 'Thu 5 Nov', 'week'),
+        L('GS-000125', 'Daniel Bekele', '', '+251 91 ··· 0932', 'Instagram', 'Lead Ad · Sky Living', 'Sarbet Heights · 2 bed', 12.9, 'Residence', 'DM', 1, 'Medium', 'Tomorrow 10:00', 'week'),
+        L('GS-000120', 'Sara Yohannes', '', '+251 94 ··· 7710', 'TikTok', 'Property video · Sarbet', 'Sarbet Heights · 2 bed', 12.9, 'Investment', 'HG', 1, 'Low', 'Fri 6 Nov', 'week'),
+        L('GS-000122', 'Ruth Mekonnen', 'Abyssinia Logistics PLC', '+251 11 ··· 6402', 'Google', 'Search · Office space', 'Kazanchis Business Tower', 65.0, 'Commercial', 'LA', 2, 'High', 'Wed 4 Nov', 'week'),
+        L('GS-000118', 'Yared Solomon', '', '+251 93 ··· 5521', 'WhatsApp', 'Click-to-chat · home page', 'Bole Sky Residences · 2 bed', 16.2, 'Residence', 'ST', 2, 'Medium', 'Overdue 1 day', 'over'),
+        L('GS-000124', 'Hiwot & Samuel Tadesse', '', '+251 91 ··· 8810', 'Referral', 'Existing customer', 'CMC Garden Villas', 48.0, 'Residence', 'HG', 3, 'High', 'Tue 3 Nov', 'week'),
+        L('GS-000119', 'Natnael Worku', '', '+251 92 ··· 3307', 'Facebook', 'Organic post', 'Bole Sky Residences · 3 bed', 21.4, 'Residence', 'DM', 3, 'Medium', 'Overdue 4 h', 'over'),
+        L('GS-000123', 'Abel Girma', 'Washington DC, USA', '+1 202 ··· 7741', 'Facebook', 'Diaspora · Lead Ad', 'Bole Sky Penthouse', 58.5, 'Investment', 'YK', 4, 'High', 'Overdue 1 day', 'over'),
+        L('GS-000116', 'Elsa Tefera', '', '+251 91 ··· 2048', 'Walk-in', 'Sales gallery', 'CMC Garden Villas', 48.0, 'Residence', 'HG', 4, 'Medium', 'Mon 2 Nov', 'week'),
+        L('GS-000117', 'Bethlehem Assefa', '', '+251 93 ··· 9915', 'Website', 'Payment plan calculator', 'Bole Sky · 4 bed duplex', 31.8, 'Residence', 'HG', 5, 'High', 'Overdue 2 days', 'over'),
+        L('GS-000112', 'Mikias Fikre', '', '+251 94 ··· 6630', 'Referral', 'Partner broker', 'Sarbet Heights · 2 bed', 12.9, 'Investment', 'DM', 5, 'Medium', 'Expires 9 Nov', 'week'),
+        L('GS-000109', 'Lulit Haile', '', '+251 91 ··· 1406', 'Instagram', 'Reel · Bole Sky', 'Bole Sky Residences · 3 bed', 21.4, 'Residence', 'ST', 6, 'Medium', 'Handover 15 Dec', 'later'),
+        L('GS-000121', 'Kidus Haile', '', '+251 92 ··· 7754', 'TikTok', 'Property video · Ayat', 'Ayat Family Residences', 14.6, 'Residence', 'DM', 7, 'Low', 'Lost · budget', 'later'),
+        L('GS-000114', 'Aster Gebre', 'Gebre Trading', '+251 11 ··· 3390', 'Google', 'Search · Office space', 'Kazanchis Business Tower', 65.0, 'Commercial', 'LA', 7, 'Low', 'Lost · chose competitor', 'later')
+      ]
+    };
+  }
+  get CPX() {
+    const l = (this.state && this.state.theme ? this.state.theme : (this.props.theme === 'light' ? 'light' : 'dark')) === 'light';
+    const o = {};
+    ['CrmDashboard', 'CrmLeads', 'CrmPipeline', 'CrmLead', 'CrmSchedule', 'CrmInventory', 'CrmListings', 'CrmProjects', 'CrmLeadGen', 'CrmWebsite', 'CrmContent', 'CrmCompany', 'CrmReports', 'Main', 'Properties', 'Projects', 'Property', 'Diaspora', 'Insights', 'About'].forEach((n) => { o[n] = (l ? n + 'Light' : n) + '.dc.html'; });
+    return o;
+  }
+  renderVals() {
+    const THEME = this.state.theme || (this.props.theme === 'light' ? 'light' : 'dark');
+    const CP = this.CPX;
+    const s = this.state;
+    const I = {
+      dash: 'M4 13h6V4H4zM14 20h6v-9h-6zM14 4v4h6V4zM4 20h6v-3H4z',
+      leads: 'M16 20v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M22 20v-1a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8',
+      user: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6',
+      cal: 'M3 6.5A2.5 2.5 0 0 1 5.5 4h13A2.5 2.5 0 0 1 21 6.5v12a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5zM16 2.5v3M8 2.5v3M3 10h18',
+      bld: 'M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3',
+      grid: 'M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z',
+      form: 'M4 4h16v6H4zM4 14h10v6H4zM18 14v6M15 17h6',
+      mega: 'M3 11v3a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM15 8a5 5 0 0 1 0 8M18 5a9 9 0 0 1 0 14',
+      globe: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18',
+      img: 'M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15.5 9.5h.01',
+      chart: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
+      shield: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4'
+    };
+    const active = 'pipe';
+    const N = (key, label, href, icon, badge, badgeCls) => ({ label, href, icon, cls: 'ni' + (key === active ? ' on' : ''), hasBadge: !!badge, badge: badge || '', badgeCls: badgeCls || 'badge' });
+    const nav = [
+      { title: 'Overview', items: [N('dash', 'Dashboard', CP.CrmDashboard, I.dash)] },
+      { title: 'Sales', items: [N('inbox', 'Leads inbox', CP.CrmLeads, 'M4 13h4l2 3h4l2-3h4M4 13l2-8h12l2 8v6H4z', '18', 'badge'), N('pipe', 'Pipeline', CP.CrmPipeline, I.leads, '12', 'badge g'), N('lead', 'Customers', CP.CrmLead, I.user), N('sched', 'Follow-ups & visits', CP.CrmSchedule, I.cal, '7')] },
+      { title: 'Inventory', items: [N('inv', 'Units & reservations', CP.CrmInventory, I.bld), N('listings', 'Website listings', CP.CrmListings, 'M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z'), N('projects', 'Projects', CP.CrmProjects, 'M4 21V9h7v12M11 13h9v8M2 21h20M6 9V4l9 3M15 7v6')] },
+      { title: 'Marketing', items: [N('gen', 'Lead capture & forms', CP.CrmLeadGen, I.form), N('camp', 'Campaigns & UTM', CP.CrmLeadGen, I.mega)] },
+      { title: 'Website CMS', items: [N('web', 'Home & pages', CP.CrmWebsite, I.globe), N('content', 'Insights & newsroom', CP.CrmContent, 'M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2zM17 9h3v10a2 2 0 0 1-2 2M8 9h5M8 13h5M8 17h3'), N('company', 'Menu, about & careers', CP.CrmCompany, 'M3 8h18v12H3zM8 8V5h8v3M3 13h18')] },
+      { title: 'Admin', items: [N('rep', 'Reports', CP.CrmReports, I.chart), N('roles', 'Users, roles & audit', CP.CrmReports, I.shield)] }
+    ];
+    const stages = [
+      ['New', 'var(--k-9FB0FF)', 'awaiting first action'], ['Contacted', 'var(--k-7FD3F7)', 'first contact made'], ['Qualified', 'var(--k-C9A7FF)', 'budget & need confirmed'], ['Site visit', 'var(--k-F3D48C)', 'viewing booked or done'],
+      ['Negotiation', 'var(--k-FFB38A)', 'discussing terms'], ['Reserved', 'var(--k-F7C25A)', 'unit held for lead'], ['Sold', 'var(--k-4BE39A)', 'sale completed'], ['Lost', 'var(--k-A3ACC6)', 'reason captured']
+    ];
+    const stCls = ['p p-new', 'p p-con', 'p p-qual', 'p p-visit', 'p p-neg', 'p p-res', 'p p-sold', 'p p-lost'];
+    const avCls = { ST: 'av', DM: 'av a2', HG: 'av a3', YK: 'av a4', LA: 'av a5', '—': 'av a0' };
+    const priColor = { High: 'var(--k-FF9C9C)', Medium: 'var(--k-F7C25A)', Low: 'var(--k-9FB0FF)' };
+    const say = (t) => { const k = s.toastKey + 1; this.setState({ toast: t, toastKey: k }); setTimeout(() => { if (this.state.toastKey === k) this.setState({ toast: '' }); }, 3000); };
+    const update = (id, patch, msg) => { this.setState({ leads: s.leads.map((l) => (l.id === id ? { ...l, ...patch } : l)) }); if (msg) say(msg); };
+    const q = s.q.trim().toLowerCase();
+    const savedTest = { all: () => true, mine: (l) => l.agent === 'ST', diaspora: (l) => /USA|Canada|Diaspora/.test(l.company + l.camp), hot: (l) => l.pri === 'High' && l.stage < 6, web: (l) => l.src === 'Website' };
+    const vis = s.leads.filter((l) => (!s.agent || l.agent === s.agent) && (!s.src || l.src === s.src) && (!s.pri || l.pri === s.pri) && (s.due === 'all' || l.dueK === s.due || (s.due === 'week' && l.dueK === 'today')) && savedTest[s.saved](l) && (!q || (l.name + l.id + l.prop + l.phone).toLowerCase().indexOf(q) >= 0));
+    const decorate = (l) => {
+      const dueColor = l.dueK === 'over' ? 'var(--k-FF9C9C)' : l.dueK === 'today' ? 'var(--k-F3D48C)' : 'var(--k-A3ACC6)';
+      return {
+        ...l, stageName: stages[l.stage][0], stage: stages[l.stage][0], stCls: stCls[l.stage], avCls: avCls[l.agent] || 'av', priColor: priColor[l.pri], dueColor,
+        companyCell: l.company || '—', assigned: l.agent !== '—', unassigned: l.agent === '—',
+        cls: 'lc' + (l.dueK === 'over' ? ' hot' : ''),
+        canMove: l.stage < 6, canLose: l.stage < 6,
+        moveLabel: 'Move ' + l.name + ' to ' + (stages[l.stage + 1] ? stages[l.stage + 1][0] : ''),
+        loseLabel: 'Mark ' + l.name + ' as lost',
+        move: () => update(l.id, { stage: l.stage + 1 }, l.id + ' moved to ' + stages[l.stage + 1][0] + ' · logged in audit trail'),
+        lose: () => update(l.id, { stage: 7, due: 'Lost · reason needed', dueK: 'later' }, l.id + ' marked Lost — add a loss reason on the profile'),
+        assign: (e) => { const v = e.target.value; if (v) update(l.id, { agent: v }, l.id + ' assigned to ' + v + ' · agent notified on WhatsApp'); },
+        checked: !!s.sel[l.id], rowCls: s.sel[l.id] ? 'sel' : '', selLabel: 'Select ' + l.name,
+        toggleSel: () => this.setState({ sel: { ...s.sel, [l.id]: !s.sel[l.id] } })
+      };
+    };
+    const cols = stages.map(([name, color, hint], i) => {
+      const items = vis.filter((l) => l.stage === i);
+      const sum = items.reduce((a, l) => a + l.budget, 0);
+      return { name, color, hint, count: items.length, value: 'ETB ' + sum.toFixed(1) + 'M', items: items.map(decorate) };
+    });
+    const activeSum = s.leads.filter((l) => l.stage < 6).reduce((a, l) => a + l.budget, 0);
+    const selIds = Object.keys(s.sel).filter((k) => s.sel[k]);
+    const dues = [['all', 'All'], ['over', 'Overdue'], ['today', 'Today'], ['week', 'This week']];
+    const views = [['all', 'All leads'], ['mine', 'My leads'], ['hot', 'High priority'], ['diaspora', 'Diaspora'], ['web', 'From website']];
+    return {
+      rootCls: 'crm' + (THEME === 'light' ? ' light' : '') + (this.props.motion === false ? ' still' : ''), CP, isLightT: THEME === 'light', isDarkT: THEME !== 'light', themeLabel: THEME === 'light' ? 'Switch to dark theme' : 'Switch to light theme', toggleTheme: () => this.setState({ theme: THEME === 'light' ? 'dark' : 'light' }),
+      nav,
+      isKan: s.view === 'kan', isList: s.view === 'list',
+      kanCls: s.view === 'kan' ? 'on' : '', listCls: s.view === 'list' ? 'on' : '',
+      toKan: () => this.setState({ view: 'kan' }), toList: () => this.setState({ view: 'list' }),
+      setQ: (e) => this.setState({ q: e.target.value }),
+      setAgent: (e) => this.setState({ agent: e.target.value }),
+      setSrc: (e) => this.setState({ src: e.target.value }),
+      setPri: (e) => this.setState({ pri: e.target.value }),
+      dues: dues.map(([id, label]) => ({ label, cls: id === s.due ? 'on' : '', pick: () => this.setState({ due: id }) })),
+      views: views.map(([id, label]) => ({ label, cls: 'chipv' + (id === s.saved ? ' on' : ''), pick: () => this.setState({ saved: id }) })),
+      cols, rows: vis.map(decorate),
+      shownCount: vis.length, activeValue: 'ETB ' + activeSum.toFixed(1) + 'M',
+      hasSel: selIds.length > 0, selCount: selIds.length,
+      clearSel: () => this.setState({ sel: {} }),
+      bulkAssign: (e) => { const v = e.target.value; if (!v) return; this.setState({ leads: s.leads.map((l) => (s.sel[l.id] ? { ...l, agent: v } : l)), sel: {} }); say(selIds.length + ' leads assigned to ' + v); },
+      bulkAdvance: () => { this.setState({ leads: s.leads.map((l) => (s.sel[l.id] && l.stage < 6 ? { ...l, stage: l.stage + 1 } : l)), sel: {} }); say(selIds.length + ' leads moved forward · logged'); },
+      hasToast: !!s.toast, toast: s.toast
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+
+body{margin:0;background:var(--k-070C1F)}
+*{box-sizing:border-box}
+a{color:var(--k-F3D48C);text-decoration:none}a:hover{color:var(--k-FFE7B0)}
+.crm{font-family:Manrope,system-ui,sans-serif;color:var(--k-EDF0F7);background:var(--k-070C1F);min-height:100vh;display:flex;flex-wrap:wrap;font-size:14px}
+.disp{font-family:Unbounded,Manrope,sans-serif}
+.am{font-family:"Noto Sans Ethiopic",Manrope,sans-serif}
+.side{flex:1 1 240px;background:var(--k-0A1028);border-right:1px solid var(--k-18224A);padding:20px 14px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.side::before{content:"";position:absolute;inset:0 0 auto 0;height:180px;pointer-events:none;background-image:radial-gradient(1px 1px at 20px 30px,var(--k-FFFFFF),transparent),radial-gradient(1px 1px at 120px 70px,var(--k-CFD8FF),transparent),radial-gradient(1.4px 1.4px at 200px 40px,var(--k-F3D48C),transparent),radial-gradient(1px 1px at 60px 120px,var(--k-FFFFFF),transparent);background-size:240px 160px;opacity:.5;animation:twinkle 4s ease-in-out infinite alternate}
+.ng{display:flex;flex-direction:column;gap:2px;position:relative}
+.ngt{font:800 10px/1 Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--k-7E89AD);padding:10px 12px 8px}
+.ni{display:flex;align-items:center;gap:12px;min-height:40px;padding:0 12px;border-radius:10px;color:var(--k-B7BFD8);font-weight:600;font-size:14px;position:relative;transition:background .2s,color .2s}
+.ni:hover{background:rgb(var(--r-255-255-255) / .05);color:var(--k-EDF0F7)}
+.ni.on{background:linear-gradient(90deg,rgb(var(--r-217-174-95) / .18),rgb(var(--r-217-174-95) / .02));color:var(--k-F3D48C)}
+.ni.on::before{content:"";position:absolute;left:-14px;top:8px;bottom:8px;width:3px;border-radius:0 3px 3px 0;background:var(--k-D9AE5F);box-shadow:0 0 12px rgb(var(--r-217-174-95) / .8)}
+.badge{margin-left:auto;min-width:22px;height:20px;padding:0 6px;border-radius:999px;background:rgb(var(--r-255-138-138) / .14);color:var(--k-FF9C9C);font:800 11px/20px Manrope,sans-serif;text-align:center}
+.badge.g{background:rgb(var(--r-217-174-95) / .16);color:var(--k-F3D48C)}
+.main{flex:999 1 640px;min-width:0;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px clamp(16px,2.5vw,32px);border-bottom:1px solid var(--k-18224A);background:rgb(var(--r-7-12-31) / .88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);position:sticky;top:0;z-index:20}
+.content{padding:22px clamp(16px,2.5vw,32px) 48px;display:flex;flex-direction:column;gap:18px;min-width:0}
+.card{background:var(--k-0E1631);border:1px solid var(--k-1C2850);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.ct{margin:0;font-size:15px;font-weight:800}
+.sub{font-size:12px;color:var(--k-8690B0)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 14px;border-radius:10px;font:700 13px Manrope,sans-serif;border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:.2s;color:var(--k-EDF0F7)}
+.btn-gold{background:var(--k-D9AE5F);color:var(--k-0A0F24)}.btn-gold:hover{background:var(--k-F3D48C);color:var(--k-0A0F24)}
+.btn-ghost{background:var(--k-111A3A);border-color:var(--k-26326A)}.btn-ghost:hover{border-color:var(--k-D9AE5F);color:var(--k-F3D48C)}
+.btn-ok{background:rgb(var(--r-75-227-154) / .12);border-color:rgb(var(--r-75-227-154) / .45);color:var(--k-4BE39A)}
+.sel,.inp{height:40px;border-radius:10px;border:1px solid var(--k-26326A);background:var(--k-111A3A);color:var(--k-EDF0F7);font:600 13px Manrope,"Noto Sans Ethiopic",sans-serif;padding:0 10px;width:100%;letter-spacing:0;text-transform:none}
+textarea.inp{height:76px;padding:10px 12px;line-height:1.5;resize:vertical}
+.inp:focus,.sel:focus{outline:none;border-color:var(--k-D9AE5F);box-shadow:0 0 0 3px rgb(var(--r-217-174-95) / .18)}
+.lbl{display:flex;flex-direction:column;gap:6px;font:800 10px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--k-8690B0)}
+.lbl .cnt{float:right;letter-spacing:0;text-transform:none;font-weight:700}
+.seg{display:inline-flex;padding:4px;border-radius:12px;background:var(--k-0A1028);border:1px solid var(--k-1C2850);gap:2px;flex-wrap:wrap}
+.seg button{min-height:32px;padding:0 12px;border:0;border-radius:8px;background:none;color:var(--k-A3ACC6);font:700 12px Manrope,"Noto Sans Ethiopic",sans-serif;cursor:pointer}
+.seg button.on{background:var(--k-1E2A5A);color:var(--k-F3D48C)}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;border-bottom:1px solid var(--k-1C2850)}
+.tabs button{min-height:42px;padding:0 14px;border:0;background:none;color:var(--k-8690B0);font:700 13px Manrope,sans-serif;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button.on{color:var(--k-F3D48C);border-color:var(--k-D9AE5F)}
+.tree{display:flex;flex-direction:column;gap:2px}
+.tn{display:flex;align-items:center;gap:10px;min-height:38px;padding:0 10px;border-radius:9px;color:var(--k-C9D0E6);font-size:13px;font-weight:600;background:none;border:0;text-align:left;cursor:pointer;font-family:Manrope,sans-serif;width:100%}
+.tn:hover{background:rgb(var(--r-255-255-255) / .04)}
+.tn.on{background:rgb(var(--r-217-174-95) / .12);color:var(--k-F3D48C)}
+.tn .c{margin-left:auto;font-size:11px;color:var(--k-8690B0)}
+.sec{display:grid;grid-template-columns:20px minmax(0,1fr) auto auto 40px;gap:12px;align-items:center;padding:10px 12px;border-radius:12px;background:var(--k-0A1028);border:1px solid var(--k-18224A);transition:border-color .2s,background .2s;animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
+.sec:hover{border-color:rgb(var(--r-217-174-95) / .4)}
+.sec.on{border-color:var(--k-D9AE5F);background:rgb(var(--r-217-174-95) / .07)}
+.sec.hidden{opacity:.5}
+.grip{color:var(--k-3A4577);cursor:grab}
+.secbtn{display:flex;flex-direction:column;gap:3px;min-width:0;background:none;border:0;padding:0;text-align:left;color:var(--k-EDF0F7);font-family:Manrope,sans-serif;cursor:pointer;min-height:36px;justify-content:center}
+.secbtn:hover strong{color:var(--k-F3D48C)}
+.srcb{display:inline-flex;align-items:center;gap:5px;padding:3px 8px;border-radius:6px;font-size:11px;font-weight:800;white-space:nowrap}
+.srcb.auto{background:rgb(var(--r-75-227-154) / .08);color:var(--k-4BE39A)}
+.srcb.col{background:rgb(var(--r-159-176-255) / .1);color:var(--k-B9C6FF)}
+.srcb.form{background:rgb(var(--r-217-174-95) / .12);color:var(--k-F3D48C)}
+.srcb.man{background:var(--k-151F44);color:var(--k-C9D0E6)}
+.lang2{display:inline-flex;gap:4px}
+.lang2 span{font:800 10px Manrope,"Noto Sans Ethiopic",sans-serif;padding:3px 6px;border-radius:5px}
+.lang2 .ok{background:rgb(var(--r-75-227-154) / .1);color:var(--k-4BE39A)}
+.lang2 .miss{background:rgb(var(--r-255-156-156) / .1);color:var(--k-FF9C9C)}
+.tog{width:40px;height:24px;border-radius:999px;border:0;background:var(--k-26326A);position:relative;cursor:pointer;padding:0;transition:background .25s}
+.tog::after{content:"";position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:var(--k-EDF0F7);transition:transform .25s}
+.tog.on{background:var(--k-2FA86F)}
+.tog.on::after{transform:translateX(16px)}
+.pv{position:relative;height:200px;border-radius:14px;overflow:hidden;background:var(--k-050816);border:1px solid var(--k-1C2850);display:flex;align-items:center;padding:20px 22px}
+.pv .stars{position:absolute;inset:0;background-image:radial-gradient(1px 1px at 20px 30px,var(--k-FFFFFF),transparent),radial-gradient(1px 1px at 120px 80px,var(--k-CFD8FF),transparent),radial-gradient(1.4px 1.4px at 210px 50px,var(--k-F3D48C),transparent),radial-gradient(1px 1px at 300px 120px,var(--k-FFFFFF),transparent);background-size:340px 170px;opacity:.6;animation:twinkle 4s ease-in-out infinite alternate}
+.pv .orb{position:absolute;right:-40px;top:50%;width:260px;height:260px;margin-top:-130px;border-radius:50%;border:1px solid rgb(var(--r-217-174-95) / .35);transform:perspective(600px) rotateX(70deg);animation:spin3 14s linear infinite}
+.pv .orb::before{content:"";position:absolute;top:-4px;left:50%;width:8px;height:8px;border-radius:50%;background:var(--k-F3D48C);box-shadow:0 0 12px 4px rgb(var(--r-243-212-140) / .6)}
+.pv .tw{position:absolute;bottom:0;background-color:var(--k-0E1838);background-image:linear-gradient(90deg,var(--k-070E28) 2px,transparent 2px),linear-gradient(0deg,var(--k-070E28) 3px,transparent 3px),linear-gradient(180deg,rgb(var(--r-243-212-140) / .6),rgb(var(--r-217-174-95) / .1));background-size:8px 10px,8px 10px,100% 100%;border-radius:3px 3px 0 0}
+.pv.static .orb,.pv.static .stars{animation:none}
+.shine{background:linear-gradient(100deg,var(--k-D9AE5F) 20%,var(--k-FFF1C9) 40%,var(--k-D9AE5F) 60%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+.pbtn{display:inline-flex;align-items:center;min-height:26px;padding:0 10px;border-radius:999px;font:800 10px Manrope,"Noto Sans Ethiopic",sans-serif}
+.colc{display:flex;flex-direction:column;gap:8px;padding:16px;border-radius:14px;background:var(--k-0A1028);border:1px solid var(--k-18224A);color:var(--k-EDF0F7);transition:.25s}
+.colc:hover{border-color:rgb(var(--r-217-174-95) / .45);transform:translateY(-2px);color:var(--k-EDF0F7)}
+.prog{height:6px;border-radius:3px;background:var(--k-1C2850);overflow:hidden}
+.prog span{display:block;height:100%;background:linear-gradient(90deg,var(--k-D9AE5F),var(--k-F3D48C));transition:width .3s}
+.serp{padding:14px;border-radius:12px;background:var(--k-F7F8FB);color:var(--k-1A1A2E);display:flex;flex-direction:column;gap:4px;font-family:Arial,sans-serif}
+.serp .u{font-size:12px;color:var(--k-3A5A40)}
+.serp .t{font-size:17px;color:var(--k-1A3FA0)}
+.serp .d{font-size:13px;color:var(--k-4A4A5A);line-height:1.45}
+.live{display:inline-flex;align-items:center;gap:6px;font:800 11px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--k-4BE39A)}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--k-4BE39A);animation:pulseGr 1.6s infinite}
+@keyframes twinkle{from{opacity:.25}to{opacity:.7}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spin3{to{transform:perspective(600px) rotateX(70deg) rotate(360deg)}}
+@keyframes shine{to{background-position:-220% 0}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes pulseGr{0%{box-shadow:0 0 0 0 rgb(var(--r-75-227-154) / .7)}100%{box-shadow:0 0 0 8px rgb(var(--r-75-227-154) / 0)}}
+.still *,.still *::before,.still *::after{animation:none!important}
+@media (prefers-reduced-motion:reduce){.crm *,.crm *::before,.crm *::after{animation:none!important;transition:none!important}}
+@media (max-width:760px){.sec{grid-template-columns:minmax(0,1fr) auto 40px}.sec .grip,.sec .lang2{display:none}}

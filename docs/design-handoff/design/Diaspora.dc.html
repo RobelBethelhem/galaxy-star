@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Galaxy Star — Diaspora &amp; Investment</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../assets/css/gs-web.css">
+<script src="../assets/js/lenis-1.3.4.min.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Noto+Sans+Ethiopic:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div class="{{rootCls}}" style="font-family: Manrope, system-ui, sans-serif; color: var(--ink)">
+<div class="progress" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="hdr-in" style="max-width: none">
+    <a class="brand" href="{{L.home}}" aria-label="Galaxy Star Real Estate — home"><img class="b-dark" src="../assets/brand/gs-lockup-dark.min.png" alt="Galaxy Star Real Estate"><img class="b-light" src="../assets/brand/gs-lockup-light.min.png" alt="Galaxy Star Real Estate"></a>
+    <nav class="{{navCls}}" aria-label="Main" onMouseLeave="{{navOpen}}">
+      <div class="nav">
+        <div class="nv"><a class="nv-t" href="{{N.props}}" aria-haspopup="true">Properties<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a><div class="mega" role="group" aria-label="Properties menu"><div class="mega-in"><div><h6>Browse by type</h6><div class="ml"><a href="{{N.props}}#t-apartment" data-go="props|t-apartment" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3"></path></svg></span><span>Apartments<small>Studios to 4 bed duplexes</small></span></a><a href="{{N.props}}#t-villa" data-go="props|t-villa" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg></span><span>Villas<small>Private pools and gardens</small></span></a><a href="{{N.props}}#t-townhouse" data-go="props|t-townhouse" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 21V10l5-4 5 4v11M12 21V10l5-4 5 4v11M2 21h20M6 14h2M16 14h2"></path></svg></span><span>Townhouses<small>Gardens and parking for two</small></span></a><a href="{{N.props}}#t-penthouse" data-go="props|t-penthouse" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V9l8-5 8 5v12M4 21h16M9 21v-5h6v5"></path></svg></span><span>Penthouses<small>Top-floor terraces</small></span></a><a href="{{N.props}}#t-office" data-go="props|t-office" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V3h12v18M15 8h6v13M3 21h18M7 7h4M7 11h4M7 15h4"></path></svg></span><span>Offices &amp; retail<small>Buy or lease</small></span></a></div></div><div><h6>Popular areas</h6><div class="ml"><a href="{{N.props}}#a-Bole" data-go="props|a-Bole" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12zM12 7.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"></path></svg></span><span>Bole<small>Airport corridor</small></span></a><a href="{{N.props}}#a-CMC" data-go="props|a-CMC" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12zM12 7.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"></path></svg></span><span>CMC<small>Gated family compounds</small></span></a><a href="{{N.props}}#a-Ayat" data-go="props|a-Ayat" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12zM12 7.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"></path></svg></span><span>Ayat<small>Schools and ring road</small></span></a><a href="{{N.props}}#a-Sarbet" data-go="props|a-Sarbet" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12zM12 7.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"></path></svg></span><span>Sarbet<small>Entry prices from 5.9M</small></span></a><a href="{{N.home}}#walk" data-go="main|walk" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM10 8.5v7l6-3.5z"></path></svg></span><span>Virtual walk-through<small>Tour a home room by room</small></span></a></div></div><a class="mf" href="{{N.props}}#all" data-go="props|all" onClick="{{navGo}}"><img src="../assets/img/gs-villa-pool.jpg" alt="" loading="lazy" style="object-position: center"><span class="mk">18 listings · live availability</span><b>Find your home</b><span>Filters, map and side-by-side compare →</span></a></div></div></div>
+        <div class="nv"><a class="nv-t" href="{{N.projs}}" aria-haspopup="true">Projects<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a><div class="mega" role="group" aria-label="Projects menu"><div class="mega-in"><div><h6>By status</h6><div class="ml"><a href="{{N.projs}}#s-uc" data-go="projs|s-uc" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V9h7v12M11 13h9v8M2 21h20M6 9V4l9 3M15 7v6"></path></svg></span><span>Under construction<small>Follow progress month by month</small></span></a><a href="{{N.projs}}#s-rd" data-go="projs|s-rd" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 7a4 4 0 1 1-3.9 5H3v3h3v3h3v-3h2.1A4 4 0 0 1 15 7z"></path></svg></span><span>Ready to move<small>Move in this month</small></span></a><a href="{{N.projs}}#s-cs" data-go="projs|s-cs" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z"></path></svg></span><span>Coming soon<small>Early-bird launch list</small></span></a><a href="{{N.projs}}#s-so" data-go="projs|s-so" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span><span>Sold out<small>Delivered and fully sold</small></span></a></div></div><div><h6>Featured</h6><div class="ml"><a href="{{N.projs}}#p-sarbet" data-go="projs|p-sarbet" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3"></path></svg></span><span>Sarbet Heights<small>From ETB 5.9M · handover Q3 2027</small></span></a><a href="{{N.projs}}#p-plaza" data-go="projs|p-plaza" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V3h12v18M15 8h6v13M3 21h18M7 7h4M7 11h4M7 15h4"></path></svg></span><span>Galaxy Plaza Megenagna<small>Homes, offices and retail</small></span></a><a href="{{N.projs}}#p-lebu" data-go="projs|p-lebu" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg></span><span>Lebu Hillside Villas<small>Private pools · Q4 2027</small></span></a><a href="{{N.projs}}#record" data-go="projs|record" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"></path></svg></span><span>Delivery record<small>8 of 8 handed over on time</small></span></a></div></div><a class="mf" href="{{N.projs}}#p-summit" data-go="projs|p-summit" onClick="{{navGo}}"><img src="../assets/img/gs-hero.jpg" alt="" loading="lazy" style="object-position: center"><span class="mk">Launching Jan 2027</span><b>Summit Park Residences</b><span>Early-bird prices for the launch list →</span></a></div></div></div>
+        <a class="cur" href="{{N.dia}}" aria-current="page">Diaspora &amp; Investment</a>
+        <div class="nv"><a class="nv-t" href="{{N.ins}}" aria-haspopup="true">Insights<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a><div class="mega" role="group" aria-label="Insights menu"><div class="mega-in"><div><h6>Read</h6><div class="ml"><a href="{{N.ins}}#c-market" data-go="ins|c-market" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></span><span>Market reports<small>Prices, demand and trends</small></span></a><a href="{{N.ins}}#c-guides" data-go="ins|c-guides" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21a2 2 0 0 1 2-2h13"></path></svg></span><span>Buyer guides<small>Title, payment plans, off-plan</small></span></a><a href="{{N.ins}}#c-diaspora" data-go="ins|c-diaspora" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"></path></svg></span><span>Diaspora<small>Buying from abroad</small></span></a><a href="{{N.ins}}#c-news" data-go="ins|c-news" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2zM17 9h3v10a2 2 0 0 1-2 2M8 9h5M8 13h5M8 17h3"></path></svg></span><span>Project news<small>Milestones and site updates</small></span></a></div></div><div><h6>Newsroom</h6><div class="ml"><a href="{{N.ins}}#c-press" data-go="ins|c-press" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11v2a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1zM17 8a5 5 0 0 1 0 8"></path></svg></span><span>Press releases<small>Official company announcements</small></span></a><a href="{{N.ins}}#press" data-go="ins|press" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v13H4zM9 7V4h6v3M4 12h16"></path></svg></span><span>Media kit<small>Logos, photos and fact sheet</small></span></a><a href="{{N.ins}}#subscribe" data-go="ins|subscribe" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 6 9-6"></path></svg></span><span>Monthly brief<small>Market news in your inbox</small></span></a></div></div><a class="mf" href="{{N.ins}}#r-a01" data-go="ins|r-a01" onClick="{{navGo}}"><img src="../assets/img/gs-tower.jpg" alt="" loading="lazy" style="object-position: center 30%"><span class="mk">Market report · 7 min read</span><b>Addis Ababa homes market: Q3 2026 review</b><span>Read the latest report →</span></a></div></div></div>
+        <div class="nv"><a class="nv-t" href="{{N.about}}" aria-haspopup="true">About<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a><div class="mega" role="group" aria-label="About menu"><div class="mega-in"><div><h6>Company</h6><div class="ml"><a href="{{N.about}}#top" data-go="about|top" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 11v6M12 7.5v.5"></path></svg></span><span>About Galaxy Star<small>Who we are and what we stand for</small></span></a><a href="{{N.about}}#story" data-go="about|story" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2"></path></svg></span><span>Our story<small>From 2017 to today</small></span></a><a href="{{N.about}}#team" data-go="about|team" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21v-1a6 6 0 0 1 12 0v1M16 3.5a4 4 0 0 1 0 7.5M18 21v-1a6 6 0 0 0-3-5.2"></path></svg></span><span>Leadership<small>The people accountable to you</small></span></a><a href="{{N.about}}#process" data-go="about|process" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6l4 4M3 21l9-9M12 4l6 6-3 3-6-6z"></path></svg></span><span>How we build<small>Seven steps from title to keys</small></span></a></div></div><div><h6>Work with us</h6><div class="ml"><a href="{{N.about}}#careers" data-go="about|careers" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18v12H3zM8 8V5h8v3M3 13h18"></path></svg></span><span>Careers<small>Open roles in Addis Ababa</small></span></a><a href="{{N.home}}#contact" data-go="main|contact" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg></span><span>Contact &amp; sales gallery<small>Visit, call or WhatsApp</small></span></a><a href="{{N.about}}#visit" data-go="about|visit" onClick="{{navGo}}"><span class="mi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"></path></svg></span><span>Book a meeting<small>With an advisor, in person or online</small></span></a></div></div><a class="mf" href="{{N.projs}}#record" data-go="projs|record" onClick="{{navGo}}"><img src="../assets/img/gs-keys.jpg" alt="" loading="lazy" style="object-position: center"><span class="mk">Track record</span><b>8 of 8 projects handed over on time</b><span>See the delivery record →</span></a></div></div></div>
+        <a href="{{N.home}}#contact" data-go="main|contact" onClick="{{navGo}}">Contact</a>
+      </div>
+    </nav>
+    <div class="hdr-actions">
+      <div class="lang" role="group" aria-label="Language"><button type="button" class="on">EN</button><button type="button">አማ</button></div>
+      <button type="button" class="icon-btn theme-btn" onClick="{{toggleTheme}}" aria-label="{{themeLabel}}">
+        <sc-if value="{{isDark}}" hint-placeholder-val="{{ true }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg></sc-if>
+        <sc-if value="{{isLight}}" hint-placeholder-val="{{ false }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"></path></svg></sc-if>
+      </button>
+      <a class="btn btn-gold btn-sm btn-book" href="#book">Book a consultation</a>
+      <button type="button" class="icon-btn menu-btn" onClick="{{openMenu}}" aria-label="Open menu" aria-expanded="{{menuExpanded}}" aria-controls="mnav"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M10 17h10"></path></svg></button>
+    </div>
+  </div>
+</header>
+
+<section class="hero hero-photo" style="padding: 56px 0 72px">
+  <div class="bgimg px-bg"><img src="../assets/img/gs-house-dusk.jpg" alt="Family home lit at dusk"></div>
+  <div class="veil" aria-hidden="true"></div>
+  <div class="fade" aria-hidden="true"></div>
+  <div class="wrap" style="position: relative; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+    <div class="px-text" style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 26px">
+      <span class="kicker rise"><span class="dot"></span>Diaspora &amp; investment</span>
+      <h1 class="disp rise d1" style="margin: 0; font-size: clamp(38px, 4.6vw, 66px); font-weight: 400; line-height: 1.05; letter-spacing: -.03em">Own in Addis.<br><span class="shine">From anywhere.</span></h1>
+      <p class="lead rise d2">Shortlist, tour, reserve and verify a home in Addis Ababa without booking a flight. A dedicated diaspora advisor works in your time zone and keeps every document on record.</p>
+      <div class="rise d3" style="display: flex; flex-wrap: wrap; gap: 12px">
+        <a class="btn btn-gold" href="#book">Book a virtual consultation</a>
+        <a class="btn btn-wa" href="#book"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3 20.5l1.5-4.6A8.5 8.5 0 1 1 20.5 11.6z"></path></svg>WhatsApp the diaspora desk</a>
+      </div>
+      <a class="lnk rise d4" href="#book"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></svg>Download the diaspora buyer's guide (PDF)</a>
+    </div>
+    <div class="px-mid" aria-hidden="true">
+      <div class="net">
+        <div class="globe"><div class="mer"></div><div class="mer m2"></div><div class="mer m3"></div><div class="par" style="top: 22%"></div><div class="par" style="top: 40%"></div><div class="par" style="top: 58%"></div><div class="par" style="top: 76%"></div></div>
+        <svg width="560" height="520" viewBox="0 0 560 520" style="position: absolute; inset: 0">
+          <path class="arc" d="M40 170 Q170 40 380 330"></path><path class="arc" d="M80 80 Q240 10 380 330"></path><path class="arc" d="M230 50 Q330 90 380 330"></path><path class="arc" d="M300 120 Q400 170 380 330"></path><path class="arc" d="M340 24 Q470 120 380 330"></path><path class="arc" d="M510 250 Q470 230 380 330"></path>
+        </svg>
+        <span class="flyer" style="offset-path: path('M40 170 Q170 40 380 330')"></span>
+        <span class="flyer" style="offset-path: path('M80 80 Q240 10 380 330'); animation-delay: -.6s"></span>
+        <span class="flyer" style="offset-path: path('M230 50 Q330 90 380 330'); animation-delay: -1.2s"></span>
+        <span class="flyer" style="offset-path: path('M300 120 Q400 170 380 330'); animation-delay: -1.8s"></span>
+        <span class="flyer" style="offset-path: path('M340 24 Q470 120 380 330'); animation-delay: -2.4s"></span>
+        <span class="flyer" style="offset-path: path('M510 250 Q470 230 380 330'); animation-delay: -3s"></span>
+        <span class="city" style="left: 40px; top: 170px"><i></i>Washington DC</span>
+        <span class="city" style="left: 80px; top: 80px"><i></i>Toronto</span>
+        <span class="city" style="left: 230px; top: 50px"><i></i>London</span>
+        <span class="city" style="left: 300px; top: 120px"><i></i>Frankfurt</span>
+        <span class="city" style="left: 340px; top: 24px"><i></i>Stockholm</span>
+        <span class="city" style="left: 470px; top: 250px"><i></i>Dubai</span>
+        <span class="hub"></span>
+        <span class="city home" style="left: 404px; top: 366px"><i></i>Addis Ababa</span>
+      </div>
+    </div>
+  </div>
+  <div class="wrap reveal" style="position: relative; margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px">
+    <div class="feat"><span class="ico" style="width: 46px; height: 46px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="13" height="12" rx="2.5"></rect><path d="M15.5 10.5l6-3v9l-6-3"></path></svg></span><span style="display: flex; flex-direction: column; gap: 3px"><strong style="font-size: 15px">Live video tours</strong><span class="mini">WhatsApp, Zoom or Google Meet</span></span></div>
+    <div class="feat"><span class="ico" style="width: 46px; height: 46px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></span><span style="display: flex; flex-direction: column; gap: 3px"><strong style="font-size: 15px">Your time zone</strong><span class="mini">Evening and weekend slots</span></span></div>
+    <div class="feat"><span class="ico" style="width: 46px; height: 46px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"></path><path d="M14 3v5h5M10 14l2 2 4-4"></path></svg></span><span style="display: flex; flex-direction: column; gap: 3px"><strong style="font-size: 15px">Documents on record</strong><span class="mini">Every step shared digitally</span></span></div>
+    <div class="feat"><span class="ico" style="width: 46px; height: 46px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c1-3.5 3.5-5.5 6.5-5.5s5.5 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5c2 .6 3.3 2.5 3.8 5.5"></path></svg></span><span style="display: flex; flex-direction: column; gap: 3px"><strong style="font-size: 15px">Representative support</strong><span class="mini">Power-of-attorney guidance</span></span></div>
+  </div>
+</section>
+
+<section id="journey" class="sec alt">
+  <div class="wrap" style="display: flex; flex-direction: column; gap: 36px">
+    <div class="reveal" style="display: flex; flex-wrap: wrap; gap: 20px 60px; justify-content: space-between; align-items: flex-end">
+      <div style="display: flex; flex-direction: column; gap: 16px; max-width: 640px"><span class="kicker">The buying journey</span><h2 class="h2">Six steps from shortlist to keys — all of them possible from abroad.</h2></div>
+      <p class="lead" style="max-width: 420px">Select a step to see exactly what happens and what you receive.</p>
+    </div>
+    <div class="track" aria-hidden="true"><div class="bar" style="width: {{stepPct}}%"></div></div>
+    <div role="tablist" aria-label="Buying journey steps" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px">
+      <sc-for list="{{steps}}" as="s" hint-placeholder-count="6"><button type="button" role="tab" aria-selected="{{s.sel}}" class="{{s.cls}}" onClick="{{s.pick}}"><span class="num">{{s.n}}</span><strong style="font-size: 15px">{{s.t}}</strong></button></sc-for>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 20px">
+      <div class="panel detail" role="tabpanel" style="flex: 3 1 520px; min-width: 0">
+        <span class="kicker">Step {{cur.n}} of 6</span>
+        <h3 class="h3" style="font-size: 26px">{{cur.t}}</h3>
+        <p class="t-ink2" style="margin: 0; font-size: 16px; line-height: 1.8">{{cur.body}}</p>
+        <div style="display: flex; flex-direction: column; gap: 10px">
+          <span class="fld">You receive</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px"><sc-for list="{{cur.get}}" as="g" hint-placeholder-count="3"><span class="getp"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>{{g}}</span></sc-for></div>
+        </div>
+      </div>
+      <div class="panel" style="flex: 2 1 340px; min-width: 0">
+        <h3 class="h3" style="font-size: 20px">Documents you may need</h3>
+        <ul class="t-ink2" style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; font-size: 15px">
+          <li style="display: flex; gap: 12px"><span class="t-gold">✦</span>Valid passport</li>
+          <li style="display: flex; gap: 12px"><span class="t-gold">✦</span>Ethiopian Origin ID (Yellow Card), if you hold foreign citizenship</li>
+          <li style="display: flex; gap: 12px"><span class="t-gold">✦</span>Power of attorney, if a representative signs for you</li>
+          <li style="display: flex; gap: 12px"><span class="t-gold">✦</span>Proof of transfer for payments sent from abroad</li>
+        </ul>
+        <span class="mini" style="line-height: 1.6">Requirements depend on your citizenship and how you buy. Our documentation team confirms your exact list during the consultation.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="book" class="sec">
+  <div class="stars" aria-hidden="true" style="opacity: calc(var(--star-op) * .5)"></div>
+  <div class="wrap" style="position: relative; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+    <div class="reveal" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+      <span class="kicker"><span class="dot"></span>Virtual consultation</span>
+      <h2 class="h2">30 minutes with your advisor, at a time that suits you.</h2>
+      <p class="lead">Pick your city and we show every slot in your local time and in Addis Ababa time. You get a calendar invite and a WhatsApp reminder.</p>
+      <div class="frame" style="height: 230px"><img src="../assets/img/gs-advisors.jpg" alt="Diaspora advisors preparing a client consultation" loading="lazy"><span class="lbl">Diaspora desk · video calls in your time zone</span></div>
+      <div class="panel" style="padding: 20px; gap: 12px"><strong style="font-size: 15px">In the call we cover</strong><span class="t-muted" style="line-height: 1.7; font-size: 14px">Your budget and timeline · shortlisted homes on video · payment plans in ETB or USD · documents for your situation · next steps to reserve.</span></div>
+    </div>
+    <div class="glowb" style="flex: 1 1 620px; min-width: 0">
+      <div class="inner" style="padding: clamp(22px, 3vw, 34px)">
+        <sc-if value="{{open}}" hint-placeholder-val="{{ true }}">
+          <div style="display: flex; flex-direction: column; gap: 20px">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
+              <label class="fld">Where are you?<select onChange="{{setZone}}"><option value="0">Washington DC · Eastern Time</option><option value="1">Toronto · Eastern Time</option><option value="2">London · GMT</option><option value="3">Frankfurt · CET</option><option value="4">Stockholm · CET</option><option value="5">Dubai · GST</option><option value="6">Addis Ababa · EAT</option></select></label>
+              <label class="fld">Call on<select><option>WhatsApp video</option><option>Zoom</option><option>Google Meet</option><option>Phone call</option></select></label>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 10px"><span class="fld">Day</span><div style="display: flex; flex-wrap: wrap; gap: 8px"><sc-for list="{{days}}" as="d" hint-placeholder-count="5"><button type="button" class="{{d.cls}}" onClick="{{d.pick}}">{{d.label}}</button></sc-for></div></div>
+            <div style="display: flex; flex-direction: column; gap: 10px"><span class="fld">Time · {{zoneName}}</span><div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px"><sc-for list="{{slots}}" as="t" hint-placeholder-count="6"><button type="button" class="{{t.cls}}" onClick="{{t.pick}}"><b>{{t.local}}</b><span>{{t.addis}} Addis</span></button></sc-for></div></div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px">
+              <label class="fld">Full name *<input type="text" autocomplete="name" class="{{nameCls}}" onChange="{{setName}}" placeholder="Your name"></label>
+              <label class="fld">WhatsApp number *<input type="tel" autocomplete="tel" class="{{phoneCls}}" onChange="{{setPhone}}" placeholder="+1 202 …"></label>
+              <label class="fld">Email<input type="email" autocomplete="email" placeholder="you@example.com"></label>
+              <label class="fld">Budget<select><option>Not sure yet</option><option>Under USD 100k</option><option>USD 100k – 250k</option><option>USD 250k – 500k</option><option>USD 500k +</option></select></label>
+            </div>
+            <sc-if value="{{err}}" hint-placeholder-val="{{ false }}"><span class="err">Add your name and WhatsApp number so your advisor can confirm.</span></sc-if>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between"><span class="mini">{{summary}}</span><button type="button" class="btn btn-gold" onClick="{{submit}}">Book consultation</button></div>
+          </div>
+        </sc-if>
+        <sc-if value="{{done}}" hint-placeholder-val="{{ false }}">
+          <div role="status" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px; padding: 36px 8px">
+            <div class="okring"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></div>
+            <h3 class="h3">You are booked.</h3>
+            <p class="t-body" style="margin: 0; max-width: 460px; font-size: 16px; line-height: 1.7">{{summary}}. A calendar invite and WhatsApp reminder are on their way. Reference <strong class="t-gold">GS-000128</strong>.</p>
+            <button type="button" class="btn btn-ghost btn-sm" onClick="{{reset}}">Change booking</button>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pband" aria-labelledby="keys-h">
+  <div class="pimg"><img src="../assets/img/gs-keys.jpg" alt="House model with a set of keys"></div>
+  <div class="pveil" aria-hidden="true"></div>
+  <div class="wrap" style="width: 100%; padding-top: 80px; padding-bottom: 80px">
+    <div class="reveal" style="max-width: 560px; display: flex; flex-direction: column; gap: 20px">
+      <span class="kicker"><span class="dot"></span>Handover</span>
+      <h2 id="keys-h" class="h2">Keys handed to you — or to the person you trust.</h2>
+      <p class="lead">Registration, documents and keys are completed together, in person or through your representative with power of attorney.</p>
+      <div style="display: flex; gap: 12px; flex-wrap: wrap"><a class="btn btn-gold" href="#book">Plan my purchase</a><a class="btn btn-wa" href="#book">WhatsApp the diaspora desk</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap" style="display: flex; flex-direction: column; gap: 32px">
+    <div class="reveal" style="display: flex; flex-direction: column; gap: 16px; max-width: 700px"><span class="kicker">Investment paths</span><h2 class="h2">Buy for family, for income, or for business.</h2></div>
+    <div class="reveal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px">
+      <a class="path" href="{{L.homeProps}}"><div class="cimg mid" style="margin: -28px -28px 6px; border-radius: 22px 22px 0 0"><img src="../assets/img/gs-white-house.jpg" alt="White family home" loading="lazy"></div><strong class="disp" style="font-size: 19px; font-weight: 500">A home for family</strong><p>Ready-to-move apartments and villas for parents or relatives, with handover to your representative.</p><span class="lnk" style="font-size: 14px">See ready homes →</span></a>
+      <a class="path" href="{{L.homeProps}}"><div class="cimg mid" style="margin: -28px -28px 6px; border-radius: 22px 22px 0 0"><img src="../assets/img/gs-tower.jpg" alt="Apartment tower" loading="lazy" style="object-position: center 30%"></div><strong class="disp" style="font-size: 19px; font-weight: 500">Rental investment</strong><p>Off-plan entry with a payment plan, in areas close to business districts and international schools.</p><span class="lnk" style="font-size: 14px">See off-plan units →</span></a>
+      <a class="path" href="{{L.homeProps}}"><div class="cimg mid" style="margin: -28px -28px 6px; border-radius: 22px 22px 0 0"><img src="../assets/img/gs-glass.jpg" alt="Glass commercial building" loading="lazy"></div><strong class="disp" style="font-size: 19px; font-weight: 500">Commercial space</strong><p>Office floors and retail units in Kazanchis and Bole, to buy or lease.</p><span class="lnk" style="font-size: 14px">See commercial →</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 40px">
+    <div class="reveal" style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 16px"><span class="kicker">Questions</span><h2 class="h2">Buying from abroad, answered.</h2><a class="lnk" href="{{L.homeInsights}}">Read the full diaspora checklist →</a></div>
+    <div style="flex: 2 1 560px; min-width: 0">
+      <sc-for list="{{faqs}}" as="f" hint-placeholder-count="5">
+        <div class="{{f.cls}}">
+          <button type="button" aria-expanded="{{f.open}}" onClick="{{f.toggle}}">{{f.q}}<span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></button>
+          <sc-if value="{{f.open}}" hint-placeholder-val="{{ false }}"><p>{{f.a}}</p></sc-if>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section style="padding: 0 0 96px">
+  <div class="wrap">
+    <div class="banner reveal">
+      <div class="stars" aria-hidden="true"></div>
+      <div style="position: relative; display: flex; flex-direction: column; gap: 12px; max-width: 620px"><h2 class="disp" style="margin: 0; font-size: clamp(24px, 2.6vw, 34px); font-weight: 400">Talk to the diaspora desk today.</h2><span class="t-body" style="font-size: 16px">WhatsApp +251 [00 000 0000] · Replies in English and Amharic</span></div>
+      <div style="position: relative; display: flex; flex-wrap: wrap; gap: 12px"><a class="btn btn-wa" href="#book">WhatsApp us</a><a class="btn btn-gold" href="#book">Book a consultation</a></div>
+    </div>
+  </div>
+</section>
+
+<footer style="padding: 32px 0; border-top: 1px solid var(--line)">
+  <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+    <span class="mini">© 2026 Galaxy Star Real Estate</span>
+    <div style="display: flex; gap: 20px; font-size: 14px"><a href="{{L.home}}" class="t-body">Home</a><a href="{{L.homeProps}}" class="t-body">Properties</a><a href="{{L.homeContact}}" class="t-body">Contact</a><a href="{{L.homeContact}}" class="t-body">Privacy</a></div>
+  </div>
+</footer>
+<div class="{{mnavCls}}" id="mnav">
+  <button type="button" class="scrim" tabindex="-1" aria-label="Close menu" onClick="{{closeMenu}}"></button>
+  <div class="panel" role="dialog" aria-modal="true" aria-label="Site menu">
+    <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+      <a class="brand" href="{{L.home}}" aria-label="Galaxy Star Real Estate — home" onClick="{{closeMenu}}"><img class="b-dark" src="../assets/brand/gs-lockup-dark.min.png" alt="Galaxy Star Real Estate"><img class="b-light" src="../assets/brand/gs-lockup-light.min.png" alt="Galaxy Star Real Estate"></a>
+      <button type="button" class="icon-btn" aria-label="Close menu" onClick="{{closeMenu}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+    </div>
+    <nav class="mlinks" aria-label="Menu">
+      <sc-for list="{{mlinks}}" as="m" hint-placeholder-count="5"><a href="{{m.href}}" class="{{m.cls}}" onClick="{{closeMenu}}">{{m.label}}<span class="mn">{{m.n}}</span></a></sc-for>
+    </nav>
+    <div class="mquick" aria-label="Quick links"><sc-for list="{{mquick}}" as="q" hint-placeholder-count="6"><a href="{{q.href}}" data-go="{{q.go}}" onClick="{{navGo}}">{{q.label}}</a></sc-for></div>
+    <div class="mrow">
+      <div class="lang" role="group" aria-label="Language"><button type="button" class="on">EN</button><button type="button">አማ</button></div>
+      <button type="button" class="btn btn-ghost btn-sm" onClick="{{toggleTheme}}">{{themeText}}</button>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px">
+      <a class="btn btn-gold" href="#book" onClick="{{closeMenu}}">Book a consultation</a>
+      <a class="btn btn-wa" href="#book" onClick="{{closeMenu}}">WhatsApp the diaspora desk</a>
+    </div>
+    <span class="mini" style="line-height: 1.7">Diaspora desk · WhatsApp +251 [00 000 0000]<br>Replies in English and Amharic</span>
+  </div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["dark","light"],"default":"dark","section":"Theme"},"motion":{"editor":"boolean","default":true,"section":"Motion"},"$preview":{"width":1440,"height":5600}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.PAGE = 'dia';
+    this.state = { theme: props.theme === 'light' ? 'light' : 'dark', io: false, menu: false, step: 0, zone: 0, day: 1, slot: 4, name: '', phone: '', tried: false, done: false, faq: 0 };
+  }
+  navGo(e) {
+    const el = e && e.currentTarget;
+    const go = el && el.getAttribute ? el.getAttribute('data-go') || '' : '';
+    if (!go) return;
+    const i = go.indexOf('|');
+    const pg = i < 0 ? go : go.slice(0, i);
+    const h = i < 0 ? '' : go.slice(i + 1);
+    try { window.localStorage.setItem('gs-nav-intent', JSON.stringify({ pg, h, t: Date.now() })); } catch (err) { /* storage unavailable */ }
+    try { window.name = 'gs-nav:' + JSON.stringify({ pg, h, t: Date.now() }); } catch (err) { /* ignore */ }
+    if (this.state.menu) { this.setState({ menu: false }); if (this._lenis) this._lenis.start(); }
+    if (el.blur) el.blur();
+    if (el.closest && el.closest('.mega')) this.setState({ navShut: true });
+    if (pg !== this.PAGE) return;
+    if (e.preventDefault) e.preventDefault();
+    this.goHere(h, true);
+  }
+  goHere(h, scroll) {
+    if (!h || h === 'top' || h === 'all') {
+      if (h === 'all' && this.resetFilters) this.resetFilters();
+      if (scroll) setTimeout(() => (h === 'all' ? this.scrollToId('results') : this.scrollToTop()), 60);
+      return;
+    }
+    const r = this.applyFilter ? this.applyFilter(h) : false;
+    if (!scroll || r === 'open') return;
+    setTimeout(() => this.scrollToId(r ? 'results' : h), 60);
+  }
+  scrollToId(id) {
+    if (window.innerHeight >= 1300) return;
+    const el = document.getElementById(id);
+    if (!el) return;
+    if (this._lenis) this._lenis.scrollTo(el, { offset: -90 }); else el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  scrollToTop() {
+    if (window.innerHeight >= 1300) return;
+    if (this._lenis) this._lenis.scrollTo(0); else window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  navInit() {
+    const read = () => { let h = ''; try { h = decodeURIComponent((window.location.hash || '').slice(1)); } catch (err) { h = ''; } return h; };
+    this._onHash = () => this.goHere(read(), true);
+    this._onStore = (ev) => {
+      if (!ev || ev.key !== 'gs-nav-intent' || !ev.newValue) return;
+      try { const it = JSON.parse(ev.newValue); if (it && it.pg === this.PAGE) this.goHere(it.h, false); } catch (err) { /* ignore */ }
+    };
+    window.addEventListener('hashchange', this._onHash);
+    window.addEventListener('storage', this._onStore);
+    let h0 = read();
+    if (!h0) { try { const it = JSON.parse(window.localStorage.getItem('gs-nav-intent') || 'null'); if (it && it.pg === this.PAGE && Date.now() - it.t < 15000) h0 = it.h; } catch (err) { /* ignore */ } }
+    if (!h0) { try { const wn = window.name || ''; if (wn.indexOf('gs-nav:') === 0) { const it = JSON.parse(wn.slice(7)); if (it && it.pg === this.PAGE) { if (Date.now() - it.t < 15000) h0 = it.h; window.name = ''; } } } catch (err) { /* ignore */ } }
+    if (h0) this.goHere(h0, true);
+  }
+  navCleanup() {
+    if (this._onHash) window.removeEventListener('hashchange', this._onHash);
+    if (this._onStore) window.removeEventListener('storage', this._onStore);
+  }
+  componentDidMount() {
+    this.navInit();
+    const mm = (q) => !!(window.matchMedia && window.matchMedia(q).matches);
+    if (mm('(prefers-reduced-motion: reduce)') || this.props.motion === false) return;
+    if (window.innerHeight < 1300 && window.Lenis) {
+      try { this._lenis = new window.Lenis({ lerp: 0.09, smoothWheel: true, anchors: { offset: -84 }, autoRaf: true }); } catch (err) { this._lenis = null; }
+    }
+    if ('IntersectionObserver' in window) {
+      this._io = new IntersectionObserver((entries) => entries.forEach((en) => {
+        if (en.isIntersecting) { en.target.style.setProperty('--in', '1'); this._io.unobserve(en.target); }
+      }), { rootMargin: '0px 0px -10% 0px' });
+      this.setState({ io: true }, () => { document.querySelectorAll('.gs .reveal, .gs .frame').forEach((el) => this._io.observe(el)); });
+    }
+  }
+  componentWillUnmount() { this.navCleanup();
+    if (this._lenis) this._lenis.destroy();
+    if (this._io) this._io.disconnect();
+  }
+  componentDidUpdate(prev) {
+    if (prev.theme !== this.props.theme && this.props.theme) this.setState({ theme: this.props.theme === 'light' ? 'light' : 'dark' });
+  }
+  renderVals() {
+    const s = this.state;
+    const light = s.theme === 'light';
+    const pg = (n) => (light ? n + 'Light' : n) + '.dc.html';
+    const N = { home: pg('Main'), props: pg('Properties'), projs: pg('Projects'), dia: pg('Diaspora'), ins: pg('Insights'), about: pg('About'), contact: pg('Main') + '#contact', walk: pg('Main') + '#walk' };
+    const NAVCUR = 'dia';
+    const home = light ? 'MainLight.dc.html' : 'Main.dc.html';
+    const steps = [
+      { t: 'Discover & shortlist', body: 'Browse verified listings with live availability. Ask for a recorded video walkthrough of any unit and we send it to your WhatsApp.', get: ['Shortlist with live status', 'Video walkthroughs', 'Brochures & floor plans'] },
+      { t: 'Virtual consultation', body: 'Meet your diaspora advisor on video at a time that suits your time zone. Agree budget, timeline and the homes worth seeing live.', get: ['Named advisor', 'Indicative payment plan', 'Document checklist for you'] },
+      { t: 'Live video site visit', body: 'Your advisor walks the unit, building and neighbourhood with you on a live call — or meets your representative on site.', get: ['Live tour', 'Recorded copy', 'Site visit notes'] },
+      { t: 'Reserve', body: 'Reserve the unit against your name. The reservation date, expiry and deposit terms are confirmed in writing, and the unit shows as Reserved on the website.', get: ['Written reservation', 'Expiry date', 'Unit removed from sale'] },
+      { t: 'Verification & contract', body: 'We share title deed, permit and encumbrance checks, then the sale contract and payment schedule. Sign in person, or through a representative with power of attorney.', get: ['Verification summary', 'Draft contract', 'Payment schedule'] },
+      { t: 'Payment & handover', body: 'Pay by bank transfer on the agreed schedule. At handover, keys, documents and registration are completed with you or your representative.', get: ['Payment receipts', 'Keys & documents', 'Registration on record'] }
+    ];
+    const zones = [['Washington DC', -8], ['Toronto', -8], ['London', -3], ['Frankfurt', -2], ['Stockholm', -2], ['Dubai', 1], ['Addis Ababa', 0]];
+    const z = zones[s.zone];
+    const pad = (h) => String(((h % 24) + 24) % 24).padStart(2, '0') + ':00';
+    const addis = [9, 11, 14, 16, 18, 20];
+    const dayList = ['Mon 2 Nov', 'Tue 3 Nov', 'Wed 4 Nov', 'Thu 5 Nov', 'Sat 7 Nov'];
+    const localH = (h) => ((h + z[1]) % 24 + 24) % 24;
+    const okName = s.name.trim().length > 1;
+    const okPhone = s.phone.replace(/\D/g, '').length >= 7;
+    const faqs = [
+      ['Can I buy if I hold foreign citizenship?', 'Many buyers of Ethiopian origin who hold foreign citizenship purchase residential property using the Ethiopian Origin ID. Your situation is confirmed with our documentation team before you reserve, so you know what applies to you.'],
+      ['How do I pay from abroad?', 'Payments are made by bank transfer according to the schedule in your contract. Every payment is acknowledged in writing and recorded against your file.'],
+      ['Can someone sign on my behalf?', 'Yes — a family member or lawyer can act for you with a valid power of attorney. We explain what the document should cover during your consultation.'],
+      ['How do I know the title is genuine?', 'We complete title deed, permit and encumbrance checks before a unit is listed, and share the verification summary with you before you pay.'],
+      ['What if I cannot visit before handover?', 'Everything up to handover can be done remotely: live video tours, digital documents and a representative on site for the keys.']
+    ];
+    return {
+      rootCls: 'gs ' + s.theme + (this.props.motion === false ? ' still' : '') + (s.io ? ' io' : ''),
+      isLight: light, isDark: !light,
+      themeLabel: light ? 'Switch to dark theme' : 'Switch to light theme',
+      toggleTheme: () => this.setState({ theme: light ? 'dark' : 'light' }),
+      themeText: light ? 'Switch to dark' : 'Switch to light',
+      mnavCls: 'mnav' + (s.menu ? ' open' : ''), menuExpanded: s.menu ? 'true' : 'false',
+      openMenu: () => { this.setState({ menu: true }); if (this._lenis) this._lenis.stop(); },
+      closeMenu: () => { this.setState({ menu: false }); if (this._lenis) this._lenis.start(); },
+      mlinks: [[N.props, 'Properties', 'props'], [N.projs, 'Projects', 'projs'], [N.dia, 'Diaspora & Investment', 'dia'], [N.ins, 'Insights', 'ins'], [N.about, 'About us', 'about'], [N.contact, 'Contact', 'contact']].map(([href, label, k], i) => ({ href, label, cls: k === NAVCUR ? 'cur' : '', n: '0' + (i + 1) })),
+      mquick: [['props', 't-villa', 'Villas'], ['props', 't-apartment', 'Apartments'], ['projs', 's-uc', 'Under construction'], ['projs', 's-cs', 'Coming soon'], ['main', 'walk', 'Virtual walk-through'], ['ins', 'c-press', 'Press releases']].map(([k, h, label]) => ({ href: (k === this.PAGE ? '' : { props: N.props, projs: N.projs, ins: N.ins, main: N.home }[k]) + '#' + h, label, go: k + '|' + h })),
+      N, navGo: (e) => this.navGo(e), navCls: 'nav-main' + (this.state.navShut ? ' shut' : ''), navOpen: () => { if (this.state.navShut) this.setState({ navShut: false }); },
+      L: { home, homeProps: light ? 'PropertiesLight.dc.html' : 'Properties.dc.html', homeProjects: light ? 'ProjectsLight.dc.html' : 'Projects.dc.html', homeInsights: home + '#insights', homeContact: home + '#contact', dia: light ? 'DiasporaLight.dc.html' : 'Diaspora.dc.html' },
+      steps: steps.map((x, i) => ({ n: i + 1, t: x.t, sel: i === s.step ? 'true' : 'false', cls: 'step' + (i === s.step ? ' on' : i < s.step ? ' done' : ''), pick: () => this.setState({ step: i }) })),
+      cur: { ...steps[s.step], n: s.step + 1 }, stepPct: Math.round(((s.step + 1) / steps.length) * 100),
+      setZone: (e) => this.setState({ zone: Number(e.target.value) || 0 }),
+      zoneName: z[0] + ' time',
+      days: dayList.map((label, i) => ({ label, cls: 'chipb' + (i === s.day ? ' on' : ''), pick: () => this.setState({ day: i }) })),
+      slots: addis.map((h, i) => { const lh = localH(h); const odd = lh < 7 || lh > 22; return { local: pad(lh), addis: pad(h), cls: 'tslot' + (i === s.slot ? ' on' : '') + (odd ? ' off' : ''), pick: () => this.setState({ slot: i }) }; }),
+      summary: dayList[s.day] + ', ' + pad(localH(addis[s.slot])) + ' ' + z[0] + ' time (' + pad(addis[s.slot]) + ' in Addis)',
+      setName: (e) => this.setState({ name: e.target.value }), setPhone: (e) => this.setState({ phone: e.target.value }),
+      nameCls: s.tried && !okName ? 'bad' : '', phoneCls: s.tried && !okPhone ? 'bad' : '',
+      err: s.tried && !(okName && okPhone),
+      submit: () => { if (okName && okPhone) this.setState({ done: true }); else this.setState({ tried: true }); },
+      open: !s.done, done: s.done, reset: () => this.setState({ done: false }),
+      faqs: faqs.map(([q, a], i) => ({ q, a, open: i === s.faq, cls: 'faq' + (i === s.faq ? ' open' : ''), toggle: () => this.setState({ faq: s.faq === i ? -1 : i }) }))
+    };
+  }
+}
+</script>
+</body>
+</html>

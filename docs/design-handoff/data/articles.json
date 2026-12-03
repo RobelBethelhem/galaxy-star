@@ -1,0 +1,728 @@
+{
+  "_note": "Insights articles and press releases (published) plus scheduled/in-review/draft items from CRM > Insights & newsroom. CTA targets use page keys (props, projs, dia) and deep-link hashes (see HANDOFF.md > Deep links). [00] values are deliberate placeholders.",
+  "categories": {
+    "market": "Market report",
+    "guides": "Buyer guide",
+    "diaspora": "Diaspora",
+    "news": "Project news",
+    "press": "Press release"
+  },
+  "articles": [
+    {
+      "id": "a01",
+      "category": "market",
+      "categoryLabel": "Market report",
+      "status": "published",
+      "date": "2026-10-28",
+      "readMinutes": 7,
+      "views": 3120,
+      "coverImage": "assets/img/gs-tower.jpg",
+      "coverObjectPosition": "center 30%",
+      "title": "Addis Ababa homes market: Q3 2026 review",
+      "excerpt": "Where buyer demand moved this quarter, which home types sold fastest and what to watch before year-end.",
+      "body": [
+        {
+          "type": "lead",
+          "text": "Demand for ready-to-move homes stayed strong through the third quarter, while off-plan buyers focused on projects with clear, construction-linked payment plans. Here is what we saw across our sales galleries and website."
+        },
+        {
+          "type": "key_figures",
+          "items": [
+            {
+              "value": "[00]%",
+              "label": "Change in website enquiries vs Q2"
+            },
+            {
+              "value": "[00] days",
+              "label": "Average time from first enquiry to reservation"
+            },
+            {
+              "value": "[00]%",
+              "label": "Share of enquiries from the diaspora"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Ready-to-move homes sold first"
+        },
+        {
+          "type": "paragraph",
+          "text": "Buyers who need to move within a year continued to favour finished buildings in Bole and Old Airport, where they can inspect the actual unit, the title and the building services before paying. Larger 3 bed layouts were the most requested size."
+        },
+        {
+          "type": "heading",
+          "text": "Off-plan buyers want written schedules"
+        },
+        {
+          "type": "paragraph",
+          "text": "For homes completing in 2027 and later, the question we heard most was not price but certainty: when is each installment due, and what happens if the schedule slips. Projects with milestone-linked plans and monthly progress reporting converted fastest."
+        },
+        {
+          "type": "cta",
+          "text": "Comparing off-plan projects?",
+          "page": "projs",
+          "hash": "#s-uc",
+          "button": "See projects under construction"
+        },
+        {
+          "type": "heading",
+          "text": "What to watch before year-end"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Launch pricing for new projects, which usually rises after the first release",
+            "Exchange-rate movements, which affect diaspora buyers paying in USD",
+            "Handover dates on projects completing in the first half of 2027"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Figures in this report come from Galaxy Star’s own enquiry records and are updated every quarter."
+        }
+      ]
+    },
+    {
+      "id": "p01",
+      "category": "press",
+      "categoryLabel": "Press release",
+      "status": "published",
+      "date": "2026-10-21",
+      "readMinutes": 3,
+      "views": 1880,
+      "coverImage": "assets/img/gs-hero.jpg",
+      "coverObjectPosition": "center",
+      "title": "Galaxy Star opens the launch list for Summit Park Residences",
+      "excerpt": "Registrations open for 160 homes around a two-acre private park in Summit, ahead of the January 2027 launch.",
+      "body": [
+        {
+          "type": "lead",
+          "text": "ADDIS ABABA, 21 October 2026 — Galaxy Star Real Estate today opened registrations for Summit Park Residences, a 160-home development around a two-acre private park in Summit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Launch-list members will receive floor plans and pricing before the public release in January 2027, first choice of floors and views, and early-bird pricing. Homes range from 1 to 3 bedrooms, and reservations require a 10% down payment."
+        },
+        {
+          "type": "quote",
+          "text": "“Families told us they want green space they can walk to. Summit Park is built around it.” — [Spokesperson name], [Title], Galaxy Star"
+        },
+        {
+          "type": "heading",
+          "text": "Key facts"
+        },
+        {
+          "type": "list",
+          "items": [
+            "160 homes: 1, 2 and 3 bedrooms",
+            "Residents’ pool club, gym and children’s play areas",
+            "Expected handover: 2029",
+            "10% down to reserve, installments linked to construction milestones"
+          ]
+        },
+        {
+          "type": "cta",
+          "text": "Want first choice of floors?",
+          "page": "projs",
+          "hash": "#p-summit",
+          "button": "Join the launch list"
+        }
+      ]
+    },
+    {
+      "id": "g01",
+      "category": "guides",
+      "categoryLabel": "Buyer guide",
+      "status": "published",
+      "date": "2026-10-14",
+      "readMinutes": 6,
+      "views": 2410,
+      "coverImage": "assets/img/gs-enter.jpg",
+      "coverObjectPosition": "center",
+      "title": "Off-plan or ready to move? How to choose",
+      "excerpt": "Both can be the right decision. The difference is how much you value certainty today against price and choice tomorrow.",
+      "body": [
+        {
+          "type": "lead",
+          "text": "Both can be the right decision. The difference is how much you value certainty today against price and choice tomorrow."
+        },
+        {
+          "type": "heading",
+          "text": "When ready-to-move makes sense"
+        },
+        {
+          "type": "list",
+          "items": [
+            "You need to move in within 12 months",
+            "You want to inspect the exact unit, view and finishes",
+            "You plan to rent it out straight away"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "When off-plan makes sense"
+        },
+        {
+          "type": "list",
+          "items": [
+            "You want the widest choice of floors and layouts",
+            "You prefer to spread payments over construction",
+            "You are buying early in a growing neighbourhood"
+          ]
+        },
+        {
+          "type": "image",
+          "image": "enter",
+          "caption": "A finished living room at a ready-to-move Galaxy Star home."
+        },
+        {
+          "type": "heading",
+          "text": "Questions to ask either way"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ask to see the title deed and building permit, the written payment schedule and the handover date in the sale contract. A good developer will also share monthly construction progress for off-plan homes."
+        },
+        {
+          "type": "cta",
+          "text": "See both side by side",
+          "page": "props",
+          "hash": "",
+          "button": "Compare homes"
+        }
+      ]
+    },
+    {
+      "id": "d01",
+      "category": "diaspora",
+      "categoryLabel": "Diaspora",
+      "status": "published",
+      "date": "2026-10-07",
+      "readMinutes": 8,
+      "views": 2950,
+      "coverImage": "assets/img/gs-keys.jpg",
+      "coverObjectPosition": "center",
+      "title": "Buying from abroad: the diaspora checklist, step by step",
+      "excerpt": "The steps that keep the process safe when you cannot be in Addis Ababa in person.",
+      "body": [
+        {
+          "type": "lead",
+          "text": "Many Ethiopians abroad buy a home in Addis Ababa without travelling until handover. These are the steps that keep the process safe when you cannot be there in person."
+        },
+        {
+          "type": "heading",
+          "text": "1. Start with a video consultation"
+        },
+        {
+          "type": "paragraph",
+          "text": "Book a call in your time zone to agree a budget, preferred areas and timeline. Your advisor then sends a shortlist with floor plans and payment plans."
+        },
+        {
+          "type": "heading",
+          "text": "2. Verify before you pay"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ask for the title deed, the building permit and an encumbrance check. Galaxy Star shares these documents for every listed unit."
+        },
+        {
+          "type": "heading",
+          "text": "3. Reserve and sign remotely"
+        },
+        {
+          "type": "paragraph",
+          "text": "Reserve with a deposit, then sign the sale contract through a registered power of attorney."
+        },
+        {
+          "type": "cta",
+          "text": "Buying from abroad?",
+          "page": "dia",
+          "hash": "",
+          "button": "See the diaspora service"
+        },
+        {
+          "type": "heading",
+          "text": "4. Pay in a way that suits you"
+        },
+        {
+          "type": "paragraph",
+          "text": "Installments can be paid in USD from abroad or in ETB locally, following a schedule written into your contract."
+        },
+        {
+          "type": "heading",
+          "text": "5. Follow progress and take handover"
+        },
+        {
+          "type": "paragraph",
+          "text": "You receive monthly site updates for off-plan homes, and a video walk-through at handover if you cannot attend."
+        }
+      ]
+    },
+    {
+      "id": "n01",
+      "category": "news",
+      "categoryLabel": "Project news",
+      "status": "published",
+      "date": "2026-10-02",
+      "readMinutes": 2,
+      "views": 740,
+      "coverImage": "assets/img/gs-facade.jpg",
+      "coverObjectPosition": "center",
+      "title": "Sarbet Heights reaches floor 7",
+      "excerpt": "The structure passes the halfway mark on schedule, with handover still on track for Q3 2027.",
+      "body": [
+        {
+          "type": "lead",
+          "text": "Construction at Sarbet Heights passed the halfway mark of the structure this month, with the floor 7 slab poured on schedule."
+        },
+        {
+          "type": "key_figures",
+          "items": [
+            {
+              "value": "48%",
+              "label": "Overall progress"
+            },
+            {
+              "value": "7 of 12",
+              "label": "Floors complete"
+            },
+            {
+              "value": "Q3 2027",
+              "label": "Handover on track"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Block work is under way on floors 3 to 5 and the lift shafts are rising. Studio, 1 and 2 bed homes remain available with a 30% down payment."
+        },
+        {
+          "type": "cta",
+          "text": "Follow every milestone",
+          "page": "projs",
+          "hash": "#p-sarbet",
+          "button": "Open Sarbet Heights"
+        }
+      ]
+    },
+    {
+      "id": "g02",
+      "category": "guides",
+      "categoryLabel": "Buyer guide",
+      "status": "published",
+      "date": "2026-09-23",
+      "readMinutes": 6,
+      "views": 4210,
+      "coverImage": "assets/img/gs-docs.jpg",
+      "coverObjectPosition": "center",
+      "title": "How to verify a title deed in Addis Ababa before you pay",
+      "excerpt": "A title check takes days, not weeks, and it is the most important step before paying any deposit.",
+      "body": [
+        {
+          "type": "lead",
+          "text": "A title check takes days, not weeks. It is the most important step before paying any deposit."
+        },
+        {
+          "type": "heading",
+          "text": "What to ask for"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A copy of the title deed (land holding certificate) in the developer’s name",
+            "The approved building permit and drawings",
+            "An encumbrance check confirming there is no mortgage or dispute on the plot"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "How to check it"
+        },
+        {
+          "type": "paragraph",
+          "text": "Compare the plot number and owner on the title with the permit, then confirm with the land administration office. Your lawyer or Galaxy Star’s legal team can do this with you."
+        },
+        {
+          "type": "quote",
+          "text": "If a seller cannot show the title and permit for the plot you are buying, walk away."
+        },
+        {
+          "type": "cta",
+          "text": "Every Galaxy Star listing is title-checked",
+          "page": "props",
+          "hash": "",
+          "button": "Browse verified homes"
+        }
+      ]
+    },
+    {
+      "id": "m02",
+      "category": "market",
+      "categoryLabel": "Market report",
+      "status": "published",
+      "date": "2026-09-16",
+      "readMinutes": 5,
+      "views": 3380,
+      "coverImage": "assets/img/gs-house-dusk.jpg",
+      "coverObjectPosition": "center",
+      "title": "Bole, CMC or Ayat? Where your budget goes further",
+      "excerpt": "Three popular neighbourhoods, three different trade-offs between price, space and commute.",
+      "body": [
+        {
+          "type": "lead",
+          "text": "Three popular neighbourhoods, three different trade-offs between price, space and commute."
+        },
+        {
+          "type": "key_figures",
+          "items": [
+            {
+              "value": "From 16.2M",
+              "label": "2 bed apartment in Bole"
+            },
+            {
+              "value": "From 27.5M",
+              "label": "3 bed townhouse in CMC"
+            },
+            {
+              "value": "From 10.8M",
+              "label": "2 bed apartment in Ayat"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Bole: convenience and rental demand"
+        },
+        {
+          "type": "paragraph",
+          "text": "Closest to the airport and the business corridor, with the strongest rental demand. Expect less space for the same budget."
+        },
+        {
+          "type": "heading",
+          "text": "CMC: space and gated compounds"
+        },
+        {
+          "type": "paragraph",
+          "text": "Villas and townhouses with gardens and parking for two cars, popular with families who want room to grow."
+        },
+        {
+          "type": "heading",
+          "text": "Ayat: value near schools"
+        },
+        {
+          "type": "paragraph",
+          "text": "More bedrooms for the budget, close to international schools and the ring road."
+        },
+        {
+          "type": "cta",
+          "text": "See what your budget buys",
+          "page": "props",
+          "hash": "",
+          "button": "Browse homes by area"
+        }
+      ]
+    },
+    {
+      "id": "d02",
+      "category": "diaspora",
+      "categoryLabel": "Diaspora",
+      "status": "published",
+      "date": "2026-09-02",
+      "readMinutes": 5,
+      "views": 1990,
+      "coverImage": "assets/img/gs-advisors.jpg",
+      "coverObjectPosition": "center",
+      "title": "Paying in USD: how diaspora installment plans work",
+      "excerpt": "How the schedule, currency and receipts work when you pay from abroad.",
+      "body": [
+        {
+          "type": "lead",
+          "text": "Most of our diaspora buyers pay in installments from abroad. This is how the schedule, currency and receipts work."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Your schedule is set in ETB in the contract, with the USD amount confirmed before each payment",
+            "Payments go to the project’s company account, never to an individual",
+            "Every payment receives an official receipt within two working days"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "What happens when the exchange rate moves"
+        },
+        {
+          "type": "paragraph",
+          "text": "Because the contract is in ETB, the USD amount for each installment is confirmed in writing before you pay. Your advisor sends the figure and the bank details together."
+        },
+        {
+          "type": "cta",
+          "text": "See a sample schedule in USD",
+          "page": "projs",
+          "hash": "#p-sarbet",
+          "button": "Open a payment plan"
+        }
+      ]
+    },
+    {
+      "id": "p02",
+      "category": "press",
+      "categoryLabel": "Press release",
+      "status": "published",
+      "date": "2026-07-22",
+      "readMinutes": 3,
+      "views": 920,
+      "coverImage": "assets/img/gs-glass.jpg",
+      "coverObjectPosition": "center",
+      "title": "Galaxy Plaza Megenagna completes basement and piling works",
+      "excerpt": "The 20-storey mixed-use development moves to the retail podium frame, with handover on schedule for Q2 2028.",
+      "body": [
+        {
+          "type": "lead",
+          "text": "ADDIS ABABA, 22 July 2026 — Galaxy Star Real Estate has completed piling and both basement parking levels at Galaxy Plaza Megenagna, its 20-storey mixed-use development."
+        },
+        {
+          "type": "paragraph",
+          "text": "The tower crane is now lifting the frame of the three-level retail podium. Handover remains scheduled for Q2 2028."
+        },
+        {
+          "type": "list",
+          "items": [
+            "20 storeys: retail podium, eight office floors and residences above",
+            "420 parking spaces across two basement levels",
+            "Homes, office suites and shops available with 20% down"
+          ]
+        },
+        {
+          "type": "cta",
+          "text": "Homes, offices and shops",
+          "page": "projs",
+          "hash": "#p-plaza",
+          "button": "Explore Galaxy Plaza"
+        }
+      ]
+    },
+    {
+      "id": "n03",
+      "category": "news",
+      "categoryLabel": "Project news",
+      "status": "published",
+      "date": "2026-06-10",
+      "readMinutes": 4,
+      "views": 1720,
+      "coverImage": "assets/img/gs-lounge.jpg",
+      "coverObjectPosition": "center",
+      "title": "Inside the Bole Sky penthouse collection",
+      "excerpt": "Four top-floor homes with wraparound terraces and private plunge pools. One remains.",
+      "body": [
+        {
+          "type": "lead",
+          "text": "Four top-floor homes with wraparound terraces and private plunge pools sit above Bole Sky Residences. One remains for sale."
+        },
+        {
+          "type": "image",
+          "image": "lounge",
+          "caption": "Penthouse living room with city views."
+        },
+        {
+          "type": "paragraph",
+          "text": "Each penthouse has five bedrooms, a grand living room opening onto the terrace and a separate dining room. Floor-to-ceiling glazing faces the city on three sides."
+        },
+        {
+          "type": "cta",
+          "text": "See the last penthouse",
+          "page": "props",
+          "hash": "#t-penthouse",
+          "button": "View penthouses"
+        }
+      ]
+    },
+    {
+      "id": "g03",
+      "category": "guides",
+      "categoryLabel": "Buyer guide",
+      "status": "published",
+      "date": "2026-07-08",
+      "readMinutes": 5,
+      "views": 2240,
+      "coverImage": "assets/img/gs-living-bright.jpg",
+      "coverObjectPosition": "center",
+      "title": "Understanding construction-linked payment plans",
+      "excerpt": "How paying as the building rises works, and what to check in the schedule.",
+      "body": [
+        {
+          "type": "lead",
+          "text": "A construction-linked plan means you pay as the building rises, rather than in fixed monthly amounts."
+        },
+        {
+          "type": "key_figures",
+          "items": [
+            {
+              "value": "30%",
+              "label": "On signing"
+            },
+            {
+              "value": "50%",
+              "label": "During construction, in installments"
+            },
+            {
+              "value": "20%",
+              "label": "On handover, with keys and title"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "What to check in the schedule"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Which milestone triggers each installment",
+            "How progress is verified and reported to you",
+            "What happens to your payments if a milestone is late"
+          ]
+        },
+        {
+          "type": "cta",
+          "text": "Try it on a real project",
+          "page": "projs",
+          "hash": "#s-uc",
+          "button": "See payment plans"
+        }
+      ]
+    },
+    {
+      "id": "n02",
+      "category": "news",
+      "categoryLabel": "Project news",
+      "status": "published",
+      "date": "2026-03-18",
+      "readMinutes": 2,
+      "views": 610,
+      "coverImage": "assets/img/gs-arrive.jpg",
+      "coverObjectPosition": "center",
+      "title": "Lebu Hillside Villas receives building permit",
+      "excerpt": "Construction starts on 18 villas with private pools, with handover planned for Q4 2027.",
+      "body": [
+        {
+          "type": "lead",
+          "text": "Lebu Hillside Villas has received its building permit, and site works begin this month on the first six villas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Each of the 18 villas has five en-suite bedrooms, a private pool and a landscaped garden with city views."
+        },
+        {
+          "type": "cta",
+          "text": "Choose your villa early",
+          "page": "projs",
+          "hash": "#p-lebu",
+          "button": "Explore Lebu Hillside Villas"
+        }
+      ]
+    },
+    {
+      "id": "p03",
+      "category": "press",
+      "categoryLabel": "Press release",
+      "status": "published",
+      "date": "2025-03-12",
+      "readMinutes": 3,
+      "views": 1340,
+      "coverImage": "assets/img/gs-villa-pool.jpg",
+      "coverObjectPosition": "center",
+      "title": "CMC Garden Villas handed over four weeks early",
+      "excerpt": "Twenty-four villa owners received keys and title documents ahead of the contract date.",
+      "body": [
+        {
+          "type": "lead",
+          "text": "ADDIS ABABA, 12 March 2025 — Galaxy Star Real Estate has handed over CMC Garden Villas four weeks ahead of the date in its sale contracts."
+        },
+        {
+          "type": "paragraph",
+          "text": "All 24 owners received their keys, title documents and a closed snag list at handover."
+        },
+        {
+          "type": "cta",
+          "text": "Two villas remain",
+          "page": "projs",
+          "hash": "#p-cmcvilla",
+          "button": "Explore CMC Garden Villas"
+        }
+      ]
+    }
+  ],
+  "editorialQueue": [
+    {
+      "id": "n04",
+      "category": "news",
+      "status": "scheduled",
+      "date": "2026-11-12",
+      "coverImage": "assets/img/gs-living-bright.jpg",
+      "title": "CMC Townhomes: windows complete on block A",
+      "excerpt": "Facade works reach the halfway point at CMC Townhomes.",
+      "outline": [
+        {
+          "type": "Lead",
+          "text": "Windows are now installed on 22 of 36 homes…"
+        },
+        {
+          "type": "CTA",
+          "text": "Follow the build → CMC Townhomes"
+        }
+      ],
+      "cta": {
+        "button": "Follow the build",
+        "target": "projs|s-uc"
+      }
+    },
+    {
+      "id": "g04",
+      "category": "guides",
+      "status": "in_review",
+      "date": "2026-11-18",
+      "coverImage": "assets/img/gs-villa-pool.jpg",
+      "title": "Villa or townhouse? Space, cost and upkeep compared",
+      "excerpt": "What changes when you choose a detached villa over a townhouse.",
+      "outline": [
+        {
+          "type": "Lead",
+          "text": "Families moving up from an apartment usually compare…"
+        },
+        {
+          "type": "CTA",
+          "text": "See villas → Properties · Villas"
+        }
+      ],
+      "cta": {
+        "button": "See villas",
+        "target": "props|t-villa"
+      }
+    },
+    {
+      "id": "m03",
+      "category": "market",
+      "status": "draft",
+      "date": "2026-12-02",
+      "coverImage": "assets/img/gs-arrive.jpg",
+      "title": "Five neighbourhoods to watch in 2027",
+      "excerpt": "Infrastructure, schools and new projects shaping demand next year.",
+      "outline": [
+        {
+          "type": "Lead",
+          "text": "Draft — add the opening paragraph"
+        },
+        {
+          "type": "Heading",
+          "text": "Lebu"
+        }
+      ],
+      "cta": {
+        "button": "See projects coming soon",
+        "target": "projs|s-cs"
+      }
+    }
+  ]
+}

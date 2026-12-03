@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Galaxy Star CRM — Lead GS-000123</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../assets/css/crm-tokens.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:var(--k-070C1F)}
+*{box-sizing:border-box}
+a{color:var(--k-F3D48C);text-decoration:none}a:hover{color:var(--k-FFE7B0)}
+.crm{font-family:Manrope,system-ui,sans-serif;color:var(--k-EDF0F7);background:var(--k-070C1F);min-height:100vh;display:flex;flex-wrap:wrap;font-size:14px}
+.disp{font-family:Unbounded,Manrope,sans-serif}
+.side{flex:1 1 240px;background:var(--k-0A1028);border-right:1px solid var(--k-18224A);padding:20px 14px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.side::before{content:"";position:absolute;inset:0 0 auto 0;height:180px;pointer-events:none;background-image:radial-gradient(1px 1px at 20px 30px,var(--k-FFFFFF),transparent),radial-gradient(1px 1px at 120px 70px,var(--k-CFD8FF),transparent),radial-gradient(1.4px 1.4px at 200px 40px,var(--k-F3D48C),transparent),radial-gradient(1px 1px at 60px 120px,var(--k-FFFFFF),transparent);background-size:240px 160px;opacity:.5;animation:twinkle 4s ease-in-out infinite alternate}
+.ng{display:flex;flex-direction:column;gap:2px;position:relative}
+.ngt{font:800 10px/1 Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--k-7E89AD);padding:10px 12px 8px}
+.ni{display:flex;align-items:center;gap:12px;min-height:40px;padding:0 12px;border-radius:10px;color:var(--k-B7BFD8);font-weight:600;font-size:14px;position:relative;transition:background .2s,color .2s}
+.ni:hover{background:rgb(var(--r-255-255-255) / .05);color:var(--k-EDF0F7)}
+.ni.on{background:linear-gradient(90deg,rgb(var(--r-217-174-95) / .18),rgb(var(--r-217-174-95) / .02));color:var(--k-F3D48C)}
+.ni.on::before{content:"";position:absolute;left:-14px;top:8px;bottom:8px;width:3px;border-radius:0 3px 3px 0;background:var(--k-D9AE5F);box-shadow:0 0 12px rgb(var(--r-217-174-95) / .8)}
+.badge{margin-left:auto;min-width:22px;height:20px;padding:0 6px;border-radius:999px;background:rgb(var(--r-255-138-138) / .14);color:var(--k-FF9C9C);font:800 11px/20px Manrope,sans-serif;text-align:center}
+.badge.g{background:rgb(var(--r-217-174-95) / .16);color:var(--k-F3D48C)}
+.main{flex:999 1 640px;min-width:0;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px clamp(16px,2.5vw,32px);border-bottom:1px solid var(--k-18224A);background:rgb(var(--r-7-12-31) / .88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);position:sticky;top:0;z-index:20}
+.search{flex:1 1 280px;display:flex;align-items:center;gap:10px;height:44px;padding:0 14px;border-radius:12px;background:var(--k-0E1631);border:1px solid var(--k-1C2850);color:var(--k-8690B0)}
+.search input{flex:1;background:none;border:0;color:var(--k-EDF0F7);font:500 14px Manrope,sans-serif;outline:none;min-width:0}
+.content{padding:22px clamp(16px,2.5vw,32px) 48px;display:flex;flex-direction:column;gap:18px;min-width:0}
+.card{background:var(--k-0E1631);border:1px solid var(--k-1C2850);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.ct{margin:0;font-size:14px;font-weight:800}
+.sub{font-size:12px;color:var(--k-8690B0)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 14px;border-radius:10px;font:700 13px Manrope,sans-serif;border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:.2s;color:var(--k-EDF0F7)}
+.btn-gold{background:var(--k-D9AE5F);color:var(--k-0A0F24)}.btn-gold:hover{background:var(--k-F3D48C);color:var(--k-0A0F24)}
+.btn-ghost{background:var(--k-111A3A);border-color:var(--k-26326A)}.btn-ghost:hover{border-color:var(--k-D9AE5F);color:var(--k-F3D48C)}
+.btn-wa{background:var(--k-25D366);color:var(--k-052712)}.btn-wa:hover{background:var(--k-4BE083);color:var(--k-052712)}
+.btn-danger{background:rgb(var(--r-255-138-138) / .08);border-color:rgb(var(--r-255-138-138) / .4);color:var(--k-FF9C9C)}.btn-danger:hover{background:rgb(var(--r-255-138-138) / .16);color:var(--k-FFB8B8)}
+.sel,.inp{height:40px;border-radius:10px;border:1px solid var(--k-26326A);background:var(--k-111A3A);color:var(--k-EDF0F7);font:600 13px Manrope,sans-serif;padding:0 10px;width:100%}
+.inp:focus,.sel:focus,textarea:focus{outline:none;border-color:var(--k-D9AE5F);box-shadow:0 0 0 3px rgb(var(--r-217-174-95) / .18)}
+textarea.inp{height:88px;padding:10px 12px;resize:vertical;line-height:1.5}
+.lbl{display:flex;flex-direction:column;gap:6px;font:800 10px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--k-8690B0)}
+.p{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font:800 11px/1.4 Manrope,sans-serif;white-space:nowrap;border:1px solid}
+.p::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.p-neg{color:var(--k-FFB38A);border-color:rgb(var(--r-255-179-138) / .35);background:rgb(var(--r-255-179-138) / .08)}
+.p-res{color:var(--k-F7C25A);border-color:rgb(var(--r-247-194-90) / .4);background:rgb(var(--r-247-194-90) / .1)}
+.p-ok{color:var(--k-4BE39A);border-color:rgb(var(--r-75-227-154) / .35);background:rgb(var(--r-75-227-154) / .08)}
+.p-late{color:var(--k-FF9C9C);border-color:rgb(var(--r-255-156-156) / .4);background:rgb(var(--r-255-156-156) / .08)}
+.p-lost{color:var(--k-A3ACC6);border-color:rgb(var(--r-163-172-198) / .3);background:rgb(var(--r-163-172-198) / .06)}
+.av{width:28px;height:28px;border-radius:50%;flex:none;font:800 10px Manrope,sans-serif;display:inline-flex;align-items:center;justify-content:center;color:var(--k-0A0F24);background:var(--k-F7A8C8)}
+.kv{display:grid;grid-template-columns:118px minmax(0,1fr);gap:10px 12px;font-size:13px}
+.kv dt{color:var(--k-8690B0);font-weight:700}
+.kv dd{margin:0;font-weight:700;color:var(--k-EDF0F7);min-width:0;overflow-wrap:anywhere}
+.steps{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;position:relative}
+.stp{display:flex;flex-direction:column;gap:8px;align-items:flex-start;padding:10px 10px 12px;border:0;border-radius:12px;background:none;color:var(--k-8690B0);font:700 12px Manrope,sans-serif;cursor:pointer;text-align:left;min-height:44px}
+.stp:hover{background:rgb(var(--r-255-255-255) / .03);color:var(--k-EDF0F7)}
+.stp .bar{width:100%;height:6px;border-radius:3px;background:var(--k-1C2850);position:relative;overflow:hidden}
+.stp .bar::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--k-D9AE5F),var(--k-F3D48C));transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.stp.done{color:var(--k-C9D0E6)}
+.stp.done .bar::after{transform:scaleX(1)}
+.stp.cur{color:var(--k-F3D48C)}
+.stp.cur .bar::after{transform:scaleX(1);animation:glow 1.8s ease-in-out infinite}
+.stp.lost .bar::after{background:var(--k-5A6488);transform:scaleX(1)}
+.g3{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start}
+.colL{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:18px}
+.colC{flex:2 1 440px;min-width:0;display:flex;flex-direction:column;gap:18px}
+.colR{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:18px}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;border-bottom:1px solid var(--k-1C2850)}
+.tabs button{min-height:40px;padding:0 12px;border:0;background:none;color:var(--k-8690B0);font:700 13px Manrope,sans-serif;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button.on{color:var(--k-F3D48C);border-color:var(--k-D9AE5F)}
+.tl{position:relative;display:flex;flex-direction:column;gap:0;padding-left:28px}
+.tl::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--k-D9AE5F),var(--k-1C2850) 40%)}
+.ev{position:relative;padding:0 0 20px;display:flex;flex-direction:column;gap:6px;animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
+.ev .dot{position:absolute;left:-28px;top:0;width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--k-0E1631);border:2px solid var(--k-3A4577);color:var(--k-A3ACC6)}
+.ev .dot.g{border-color:var(--k-D9AE5F);color:var(--k-F3D48C)}
+.ev .dot.r{border-color:var(--k-FF9C9C);color:var(--k-FF9C9C)}
+.ev .dot.gr{border-color:var(--k-4BE39A);color:var(--k-4BE39A)}
+.ev .body{padding:12px 14px;border-radius:12px;background:var(--k-0A1028);border:1px solid var(--k-18224A);font-size:13px;line-height:1.55;color:var(--k-C9D0E6)}
+.ev.new .body{border-color:rgb(var(--r-217-174-95) / .5);background:rgb(var(--r-217-174-95) / .06)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{min-height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--k-26326A);background:var(--k-0A1028);color:var(--k-C9D0E6);font:700 12px Manrope,sans-serif;cursor:pointer}
+.chip:hover{border-color:var(--k-D9AE5F);color:var(--k-F3D48C)}
+.chip.on{border-color:var(--k-D9AE5F);background:rgb(var(--r-217-174-95) / .14);color:var(--k-F3D48C)}
+.prop{display:flex;gap:12px;align-items:center;padding:12px;border-radius:14px;background:var(--k-0A1028);border:1px solid var(--k-18224A);color:var(--k-EDF0F7)}
+.prop:hover{border-color:rgb(var(--r-217-174-95) / .5);color:var(--k-EDF0F7)}
+.thumb{width:64px;height:56px;border-radius:10px;flex:none;position:relative;overflow:hidden;background:linear-gradient(180deg,var(--k-050A20),var(--k-1D2558))}
+.thumb i{position:absolute;bottom:0;background-color:var(--k-0C1534);background-image:linear-gradient(90deg,var(--k-070D26) 1.5px,transparent 1.5px),linear-gradient(0deg,var(--k-070D26) 2px,transparent 2px),linear-gradient(180deg,rgb(var(--r-243-212-140) / .6),rgb(var(--r-217-174-95) / .1));background-size:6px 7px,6px 7px,100% 100%}
+.utm{font:600 12px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--k-C9D0E6);background:var(--k-070C1F);border:1px solid var(--k-18224A);border-radius:10px;padding:10px 12px;overflow-wrap:anywhere}
+.utm b{color:var(--k-F3D48C);font-weight:600}
+.task{display:flex;flex-direction:column;gap:10px;padding:14px;border-radius:14px;border:1px solid rgb(var(--r-255-156-156) / .4);background:linear-gradient(180deg,rgb(var(--r-255-138-138) / .07),var(--k-0E1631))}
+.task.ok{border-color:rgb(var(--r-75-227-154) / .4);background:linear-gradient(180deg,rgb(var(--r-75-227-154) / .06),var(--k-0E1631))}
+.modal{display:flex;flex-direction:column;gap:12px;padding:16px;border-radius:14px;border:1px solid var(--k-D9AE5F);background:var(--k-101A40);animation:rise .4s ease both}
+.alert{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:12px;font-size:13px;line-height:1.5;font-weight:600}
+.alert.ok{background:rgb(var(--r-75-227-154) / .08);border:1px solid rgb(var(--r-75-227-154) / .35);color:var(--k-8FF0C0)}
+.alert.warn{background:rgb(var(--r-247-194-90) / .08);border:1px solid rgb(var(--r-247-194-90) / .35);color:var(--k-F7D48A)}
+@keyframes twinkle{from{opacity:.25}to{opacity:.7}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes glow{50%{filter:brightness(1.4)}}
+.still *,.still *::before,.still *::after{animation:none!important}
+@media (prefers-reduced-motion:reduce){.crm *,.crm *::before,.crm *::after{animation:none!important;transition:none!important}}
+@media (max-width:760px){.steps{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+</helmet>
+<div class="{{rootCls}}">
+  <aside class="side" aria-label="CRM navigation">
+    <a href="{{CP.CrmDashboard}}" aria-label="Galaxy Star CRM — dashboard" style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 4px 8px 12px; position: relative"><img class="lg lg-d" src="../assets/brand/gs-lockup-dark.min.png" alt="Galaxy Star Real Estate"><img class="lg lg-l" src="../assets/brand/gs-lockup-light.min.png" alt="Galaxy Star Real Estate"><span style="font-size: 10px; font-weight: 800; letter-spacing: .3em; color: var(--k-8690B0)">CRM · CMS</span></a>
+    <sc-for list="{{nav}}" as="g" hint-placeholder-count="6">
+      <nav class="ng" aria-label="{{g.title}}">
+        <span class="ngt">{{g.title}}</span>
+        <sc-for list="{{g.items}}" as="it" hint-placeholder-count="2">
+          <a class="{{it.cls}}" href="{{it.href}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{it.icon}}"></path></svg><span>{{it.label}}</span><sc-if value="{{it.hasBadge}}" hint-placeholder-val="{{ false }}"><span class="{{it.badgeCls}}">{{it.badge}}</span></sc-if></a>
+        </sc-for>
+      </nav>
+    </sc-for>
+    <div style="margin-top: auto; display: flex; gap: 10px; align-items: center; padding: 10px 8px; position: relative">
+      <span class="av" style="width: 36px; height: 36px; font-size: 12px; background: var(--k-D9AE5F)">ST</span>
+      <span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 13px">Selam Tesfaye</strong><span class="sub">Sales Manager</span></span>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search</span><input type="search" placeholder="Search leads, properties, IDs…"></label>
+      <a class="btn btn-ghost" href="{{CP.CrmPipeline}}">← Back to pipeline</a><button type="button" class="ib" onClick="{{toggleTheme}}" aria-label="{{themeLabel}}"><sc-if value="{{isDarkT}}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg></sc-if><sc-if value="{{isLightT}}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"></path></svg></sc-if></button>
+      
+    </header>
+
+    <main class="content">
+      <div class="card" style="gap: 18px">
+        <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; justify-content: space-between">
+          <div style="display: flex; gap: 16px; align-items: center; min-width: 0">
+            <span style="width: 60px; height: 60px; border-radius: 18px; flex: none; display: inline-flex; align-items: center; justify-content: center; font: 500 18px Unbounded, sans-serif; color: var(--k-0A0F24); background: linear-gradient(135deg, var(--k-F3D48C), var(--k-B98E4A))">AG</span>
+            <div style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
+              <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap"><h1 class="disp" style="margin: 0; font-size: 24px; font-weight: 400">Abel Girma</h1><span class="{{stagePill}}">{{stageName}}</span><span class="p p-late">High priority</span></div>
+              <span class="sub" style="font-size: 13px">GS-000123 · Diaspora buyer · Washington DC, USA · created 29 Oct 2026 from Facebook Lead Ad</span>
+            </div>
+          </div>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap">
+            <a class="btn btn-ghost" href="{{CP.CrmLead}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>Call</a>
+            <a class="btn btn-wa" href="{{CP.CrmLead}}">WhatsApp</a>
+            <a class="btn btn-ghost" href="{{CP.CrmLead}}">Email</a>
+            <a class="btn btn-ghost" href="{{CP.CrmSchedule}}">Schedule visit</a>
+            <button type="button" class="btn btn-gold" onClick="{{openReserve}}">Reserve property</button>
+            <button type="button" class="btn btn-danger" onClick="{{openLost}}">Mark lost</button>
+          </div>
+        </div>
+        <nav aria-label="Sales stage" class="steps">
+          <sc-for list="{{steps}}" as="s" hint-placeholder-count="7">
+            <button type="button" class="{{s.cls}}" onClick="{{s.pick}}" aria-current="{{s.cur}}"><span class="bar"></span>{{s.label}}</button>
+          </sc-for>
+        </nav>
+        <sc-if value="{{lostOpen}}" hint-placeholder-val="{{ false }}">
+          <div class="modal" role="dialog" aria-label="Mark lead as lost">
+            <strong style="font-size: 14px">Mark Abel Girma as lost?</strong>
+            <span class="sub">A loss reason is required for the Lost Lead report. This is logged in the audit trail and can be reopened by a Sales Manager.</span>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-end">
+              <label class="lbl" style="flex: 1 1 240px">Loss reason *
+                <select class="sel" onChange="{{setReason}}"><option value="">Choose a reason…</option><option>Budget too low</option><option>Bought elsewhere / competitor</option><option>Location not suitable</option><option>Financing not available</option><option>No response after 5 attempts</option><option>Timing — not buying now</option><option>Other</option></select>
+              </label>
+              <button type="button" class="btn btn-ghost" onClick="{{closeLost}}">Cancel</button>
+              <button type="button" class="btn btn-danger" onClick="{{confirmLost}}">Confirm lost</button>
+            </div>
+            <sc-if value="{{reasonErr}}" hint-placeholder-val="{{ false }}"><span style="color: var(--k-FF9C9C); font-size: 12px; font-weight: 700">Choose a loss reason to continue.</span></sc-if>
+          </div>
+        </sc-if>
+      </div>
+
+      <div class="g3">
+        <div class="colL">
+          <section class="card" aria-labelledby="c-h">
+            <h2 id="c-h" class="ct">Contact</h2>
+            <dl class="kv" style="margin: 0">
+              <dt>Phone</dt><dd>+1 202 555 7741</dd>
+              <dt>WhatsApp</dt><dd>+1 202 555 7741 <span class="p p-ok" style="margin-left: 4px">Verified</span></dd>
+              <dt>Email</dt><dd>abel.girma@example.com</dd>
+              <dt>Prefers</dt><dd>WhatsApp, evenings ET</dd>
+              <dt>Language</dt><dd>English · አማርኛ</dd>
+              <dt>Time zone</dt><dd>Eastern Time (Addis −8 h)</dd>
+            </dl>
+          </section>
+          <section class="card" aria-labelledby="d-h">
+            <h2 id="d-h" class="ct">Lead details</h2>
+            <dl class="kv" style="margin: 0">
+              <dt>Company</dt><dd style="color: var(--k-8690B0)">—</dd>
+              <dt>Purpose</dt><dd>Investment</dd>
+              <dt>Budget</dt><dd>ETB 50M – 60M</dd>
+              <dt>Agent</dt><dd><label style="display: block"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Assigned agent</span><select class="sel" onChange="{{setAgent}}"><option>Yonas Kebede · Diaspora desk</option><option>Selam Tesfaye</option><option>Dawit Mengistu</option><option>Hana Girma</option><option>Liya Abebe</option></select></label></dd>
+              <dt>Priority</dt><dd><label style="display: block"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Priority</span><select class="sel"><option>High</option><option>Medium</option><option>Low</option></select></label></dd>
+            </dl>
+            <span class="lbl">Interested property</span>
+            <a class="prop" href="{{CP.CrmInventory}}">
+              <span class="thumb" aria-hidden="true"><i style="left: 6px; width: 14px; height: 34px"></i><i style="left: 23px; width: 18px; height: 48px"></i><i style="left: 44px; width: 14px; height: 28px"></i></span>
+              <span style="display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1"><strong style="font-size: 13px">Bole Sky Penthouse · PH-1801</strong><span class="sub">Project: Bole Sky · 296 m² · ETB 58.5M</span></span>
+              <span class="{{propPill}}">{{propStatus}}</span>
+            </a>
+          </section>
+          <section class="card" aria-labelledby="a-h">
+            <h2 id="a-h" class="ct">Source &amp; attribution</h2>
+            <dl class="kv" style="margin: 0">
+              <dt>Source</dt><dd>Facebook</dd>
+              <dt>Campaign</dt><dd>Diaspora Q4 · Lead Ad</dd>
+              <dt>First touch</dt><dd>Facebook Lead Ad · 29 Oct</dd>
+              <dt>Last touch</dt><dd>Website · payment plan · 31 Oct</dd>
+              <dt>Pages viewed</dt><dd>7 · 3 sessions</dd>
+            </dl>
+            <div class="utm">utm_source=<b>facebook</b><br>utm_medium=<b>paid_social</b><br>utm_campaign=<b>diaspora_q4</b><br>utm_content=<b>penthouse_video</b><br>landing=<b>/en/properties/bole-sky-penthouse</b></div>
+            <span class="sub">Captured automatically from the website form — no manual entry.</span>
+          </section>
+        </div>
+
+        <div class="colC">
+          <section class="card" aria-labelledby="log-h">
+            <h2 id="log-h" class="ct">Log activity</h2>
+            <div class="tabs" role="tablist" aria-label="Activity type">
+              <sc-for list="{{tabs}}" as="t" hint-placeholder-count="5"><button type="button" role="tab" aria-selected="{{t.sel}}" class="{{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for>
+            </div>
+            <label class="lbl"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Activity text</span>
+              <textarea class="inp" placeholder="{{placeholder}}" onChange="{{setNote}}" style="text-transform: none; letter-spacing: 0; font-weight: 500"></textarea>
+            </label>
+            <div style="display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center">
+              <span class="sub">Visible to Sales Manager and assigned agent</span>
+              <button type="button" class="btn btn-gold" onClick="{{addNote}}">Save {{tabLabel}}</button>
+            </div>
+          </section>
+          <section class="card" aria-labelledby="tl-h">
+            <div style="display: flex; justify-content: space-between; gap: 10px; align-items: center"><h2 id="tl-h" class="ct">Activity timeline</h2><span class="sub">{{evCount}} events · newest first</span></div>
+            <ol class="tl" style="list-style: none; margin: 0">
+              <sc-for list="{{events}}" as="e" hint-placeholder-count="7">
+                <li class="{{e.cls}}">
+                  <span class="{{e.dotCls}}" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="6"></circle></svg></span>
+                  <span style="display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap"><strong style="font-size: 13px">{{e.title}}</strong><span class="sub">{{e.when}} · {{e.by}}</span></span>
+                  <div class="body">{{e.text}}</div>
+                </li>
+              </sc-for>
+            </ol>
+          </section>
+        </div>
+
+        <div class="colR">
+          <section class="card" aria-labelledby="nf-h">
+            <h2 id="nf-h" class="ct">Next follow-up</h2>
+            <div class="{{taskCls}}">
+              <div style="display: flex; justify-content: space-between; gap: 8px; align-items: center"><strong style="font-size: 13px">Call Abel — payment schedule</strong><span class="{{taskPill}}">{{taskDue}}</span></div>
+              <span class="sub">Assigned to Yonas K. · created by system after calculator use</span>
+              <div style="display: flex; gap: 6px; flex-wrap: wrap">
+                <button type="button" class="btn btn-ghost" onClick="{{taskDone}}" style="min-height: 36px">{{taskBtn}}</button>
+                <button type="button" class="chip" onClick="{{snoozeTomorrow}}">Tomorrow 18:00</button>
+                <button type="button" class="chip" onClick="{{snoozeWeek}}">Next week</button>
+              </div>
+            </div>
+            <span class="lbl">Add next action</span>
+            <div class="chips">
+              <sc-for list="{{actions}}" as="a" hint-placeholder-count="5"><button type="button" class="{{a.cls}}" onClick="{{a.pick}}">{{a.label}}</button></sc-for>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+              <label class="lbl">Date<input class="inp" type="date" value="2026-11-03"></label>
+              <label class="lbl">Time<input class="inp" type="time" value="18:00"></label>
+            </div>
+            <button type="button" class="btn btn-ghost" onClick="{{addTask}}">Add “{{actionLabel}}” task</button>
+          </section>
+
+          <section class="card" aria-labelledby="sv-h">
+            <div style="display: flex; justify-content: space-between; gap: 10px; align-items: center"><h2 id="sv-h" class="ct">Site visits</h2><a href="{{CP.CrmSchedule}}" style="font-size: 12px; font-weight: 800">+ Schedule</a></div>
+            <div style="display: flex; gap: 10px; align-items: center; padding: 12px; border-radius: 12px; background: var(--k-0A1028); border: 1px solid var(--k-18224A)">
+              <span style="display: flex; flex-direction: column; gap: 3px; flex: 1"><strong style="font-size: 13px">Video tour · PH-1801</strong><span class="sub">30 Oct, 18:00 Addis · Yonas K. · 42 min · recording shared</span></span>
+              <span class="p p-ok">Completed</span>
+            </div>
+            <div style="display: flex; gap: 10px; align-items: center; padding: 12px; border-radius: 12px; background: var(--k-0A1028); border: 1px solid var(--k-18224A)">
+              <span style="display: flex; flex-direction: column; gap: 3px; flex: 1"><strong style="font-size: 13px">Representative visit · PH-1801</strong><span class="sub">Wed 4 Nov, 18:00 · brother (POA) on site</span></span>
+              <span class="p" style="color: var(--k-9FB0FF); border-color: rgb(var(--r-159-176-255) / .35)">Scheduled</span>
+            </div>
+          </section>
+
+          <section class="card" aria-labelledby="rs-h">
+            <h2 id="rs-h" class="ct">Reservation</h2>
+            <sc-if value="{{noRes}}" hint-placeholder-val="{{ true }}"><span class="sub" style="font-size: 13px">No reservation yet. Reserving holds PH-1801 for this lead and switches the website to “Reserved”.</span></sc-if>
+            <sc-if value="{{resOpen}}" hint-placeholder-val="{{ false }}">
+              <div class="modal" role="dialog" aria-label="Reserve property">
+                <strong style="font-size: 14px">Reserve PH-1801 for Abel Girma</strong>
+                <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+                  <label class="lbl">Reserved on<input class="inp" type="date" value="2026-11-01"></label>
+                  <label class="lbl">Expires<input class="inp" type="date" value="2026-11-08"></label>
+                </div>
+                <label class="lbl">Responsible agent<select class="sel"><option>Yonas Kebede</option><option>Selam Tesfaye</option></select></label>
+                <label class="lbl">Notes<input class="inp" type="text" placeholder="Deposit received by bank transfer…" style="text-transform: none; letter-spacing: 0"></label>
+                <div style="display: flex; gap: 8px; justify-content: flex-end"><button type="button" class="btn btn-ghost" onClick="{{closeReserve}}">Cancel</button><button type="button" class="btn btn-gold" onClick="{{confirmReserve}}">Confirm reservation</button></div>
+              </div>
+            </sc-if>
+            <sc-if value="{{reserved}}" hint-placeholder-val="{{ false }}">
+              <div style="display: flex; flex-direction: column; gap: 10px">
+                <div class="alert ok"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5L20 7"></path></svg>PH-1801 reserved until 8 Nov. The public website now shows “Reserved”.</div>
+                <dl class="kv" style="margin: 0"><dt>Reserved on</dt><dd>1 Nov 2026</dd><dt>Expires</dt><dd>8 Nov 2026</dd><dt>Agent</dt><dd>Yonas Kebede</dd></dl>
+                <button type="button" class="btn btn-danger" onClick="{{release}}">Release reservation…</button>
+              </div>
+            </sc-if>
+          </section>
+
+          <sc-if value="{{isLost}}" hint-placeholder-val="{{ false }}">
+            <section class="card" aria-labelledby="oc-h">
+              <h2 id="oc-h" class="ct">Outcome</h2>
+              <div class="alert warn">Lost · {{reason}}. Included in the Lost Lead report.</div>
+              <button type="button" class="btn btn-ghost" onClick="{{reopen}}">Reopen lead</button>
+            </section>
+          </sc-if>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["dark","light"],"default":"dark","section":"Theme"},"motion":{"editor":"boolean","default":true,"section":"Motion"},"$preview":{"width":1440,"height":1850}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { stage: 4, lost: false, lostOpen: false, reason: '', reasonErr: false, tab: 'note', note: '', added: [], task: 'late', action: 0, resOpen: false, reserved: false };
+  }
+  get CPX() {
+    const l = (this.state && this.state.theme ? this.state.theme : (this.props.theme === 'light' ? 'light' : 'dark')) === 'light';
+    const o = {};
+    ['CrmDashboard', 'CrmLeads', 'CrmPipeline', 'CrmLead', 'CrmSchedule', 'CrmInventory', 'CrmListings', 'CrmProjects', 'CrmLeadGen', 'CrmWebsite', 'CrmContent', 'CrmCompany', 'CrmReports', 'Main', 'Properties', 'Projects', 'Property', 'Diaspora', 'Insights', 'About'].forEach((n) => { o[n] = (l ? n + 'Light' : n) + '.dc.html'; });
+    return o;
+  }
+  renderVals() {
+    const THEME = this.state.theme || (this.props.theme === 'light' ? 'light' : 'dark');
+    const CP = this.CPX;
+    const s = this.state;
+    const I = {
+      dash: 'M4 13h6V4H4zM14 20h6v-9h-6zM14 4v4h6V4zM4 20h6v-3H4z',
+      leads: 'M16 20v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M22 20v-1a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8',
+      user: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6',
+      cal: 'M3 6.5A2.5 2.5 0 0 1 5.5 4h13A2.5 2.5 0 0 1 21 6.5v12a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5zM16 2.5v3M8 2.5v3M3 10h18',
+      bld: 'M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3',
+      grid: 'M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z',
+      form: 'M4 4h16v6H4zM4 14h10v6H4zM18 14v6M15 17h6',
+      mega: 'M3 11v3a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM15 8a5 5 0 0 1 0 8M18 5a9 9 0 0 1 0 14',
+      globe: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18',
+      img: 'M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15.5 9.5h.01',
+      chart: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
+      shield: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4'
+    };
+    const active = 'lead';
+    const N = (key, label, href, icon, badge, badgeCls) => ({ label, href, icon, cls: 'ni' + (key === active ? ' on' : ''), hasBadge: !!badge, badge: badge || '', badgeCls: badgeCls || 'badge' });
+    const nav = [
+      { title: 'Overview', items: [N('dash', 'Dashboard', CP.CrmDashboard, I.dash)] },
+      { title: 'Sales', items: [N('inbox', 'Leads inbox', CP.CrmLeads, 'M4 13h4l2 3h4l2-3h4M4 13l2-8h12l2 8v6H4z', '18', 'badge'), N('pipe', 'Pipeline', CP.CrmPipeline, I.leads, '12', 'badge g'), N('lead', 'Customers', CP.CrmLead, I.user), N('sched', 'Follow-ups & visits', CP.CrmSchedule, I.cal, '7')] },
+      { title: 'Inventory', items: [N('inv', 'Units & reservations', CP.CrmInventory, I.bld), N('listings', 'Website listings', CP.CrmListings, 'M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z'), N('projects', 'Projects', CP.CrmProjects, 'M4 21V9h7v12M11 13h9v8M2 21h20M6 9V4l9 3M15 7v6')] },
+      { title: 'Marketing', items: [N('gen', 'Lead capture & forms', CP.CrmLeadGen, I.form), N('camp', 'Campaigns & UTM', CP.CrmLeadGen, I.mega)] },
+      { title: 'Website CMS', items: [N('web', 'Home & pages', CP.CrmWebsite, I.globe), N('content', 'Insights & newsroom', CP.CrmContent, 'M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2zM17 9h3v10a2 2 0 0 1-2 2M8 9h5M8 13h5M8 17h3'), N('company', 'Menu, about & careers', CP.CrmCompany, 'M3 8h18v12H3zM8 8V5h8v3M3 13h18')] },
+      { title: 'Admin', items: [N('rep', 'Reports', CP.CrmReports, I.chart), N('roles', 'Users, roles & audit', CP.CrmReports, I.shield)] }
+    ];
+    const names = ['New', 'Contacted', 'Qualified', 'Site visit', 'Negotiation', 'Reserved', 'Sold'];
+    const stage = s.reserved && s.stage < 5 ? 5 : s.stage;
+    const steps = names.map((label, i) => ({ label, cur: !s.lost && i === stage ? 'step' : 'false', cls: 'stp' + (s.lost ? (i <= stage ? ' lost' : '') : i < stage ? ' done' : i === stage ? ' cur' : ''), pick: () => this.setState({ stage: i, lost: false, added: [{ title: 'Stage changed', when: 'just now', by: 'Selam T.', text: names[stage] + ' → ' + names[i] + ' · logged in audit trail', kind: 'g' }].concat(s.added) }) }));
+    const tabDefs = [['note', 'Note', 'note', 'Add a sales note — what was discussed, objections, next step…'], ['call', 'Call log', 'call log', 'Call outcome, duration, what was agreed…'], ['wa', 'WhatsApp', 'WhatsApp log', 'Paste or summarise the WhatsApp conversation…'], ['email', 'Email', 'email log', 'Subject and summary of the email sent…'], ['task', 'Task', 'task', 'Describe the task…']];
+    const tab = tabDefs.find((t) => t[0] === s.tab);
+    const base = [
+      { title: 'Follow-up overdue', when: '1 Nov, 09:12', by: 'System', text: '“Call Abel — payment schedule” was due 31 Oct, 15:00. Yonas K. and the Sales Manager were notified.', kind: 'r' },
+      { title: 'Used the payment plan calculator', when: '31 Oct, 21:40', by: 'Website', text: 'Bole Sky Penthouse · 40% down · 36 months → tapped “Send me this plan” on WhatsApp. Follow-up task created automatically.', kind: 'g' },
+      { title: 'Video site visit completed', when: '30 Oct, 18:00', by: 'Yonas K.', text: '42-minute live tour of PH-1801 and the rooftop. Asked about USD payments and power of attorney for his brother. Recording shared.', kind: 'gr' },
+      { title: 'Stage changed', when: '30 Oct, 10:05', by: 'Yonas K.', text: 'Site visit → Negotiation', kind: '' },
+      { title: 'Brochure sent on WhatsApp', when: '29 Oct, 20:15', by: 'Yonas K.', text: 'Bole Sky 2027 brochure (PDF) · delivered and read.', kind: '' },
+      { title: 'Lead created', when: '29 Oct, 19:02', by: 'Facebook Lead Ad', text: 'Diaspora Q4 campaign · auto-assigned to Yonas K. by the “Diaspora desk” routing rule. Contact details validated.', kind: 'g' }
+    ];
+    const all = s.added.concat(base);
+    const events = all.map((e, i) => ({ ...e, cls: 'ev' + (i < s.added.length ? ' new' : ''), dotCls: 'dot' + (e.kind ? ' ' + e.kind : '') }));
+    const actions = ['Call customer', 'Send brochure', 'Schedule viewing', 'Follow up after viewing', 'Send payment information'];
+    const taskState = { late: ['Overdue 1 day', 'p p-late', 'task', 'Mark done'], done: ['Done', 'p p-ok', 'task ok', 'Undo'], tom: ['Tomorrow 18:00', 'p p-res', 'task ok', 'Mark done'], week: ['Mon 9 Nov', 'p p-res', 'task ok', 'Mark done'] }[s.task];
+    const add = (ev) => this.setState({ added: [ev].concat(s.added) });
+    return {
+      rootCls: 'crm' + (THEME === 'light' ? ' light' : '') + (this.props.motion === false ? ' still' : ''), CP, isLightT: THEME === 'light', isDarkT: THEME !== 'light', themeLabel: THEME === 'light' ? 'Switch to dark theme' : 'Switch to light theme', toggleTheme: () => this.setState({ theme: THEME === 'light' ? 'dark' : 'light' }),
+      nav, steps,
+      stageName: s.lost ? 'Lost' : names[stage], stagePill: s.lost ? 'p p-lost' : stage >= 5 ? 'p p-res' : 'p p-neg',
+      lostOpen: s.lostOpen, reasonErr: s.reasonErr,
+      openLost: () => this.setState({ lostOpen: true }), closeLost: () => this.setState({ lostOpen: false, reasonErr: false }),
+      setReason: (e) => this.setState({ reason: e.target.value, reasonErr: false }),
+      confirmLost: () => { if (!s.reason) { this.setState({ reasonErr: true }); return; } this.setState({ lost: true, lostOpen: false, added: [{ title: 'Marked lost', when: 'just now', by: 'Selam T.', text: 'Reason: ' + s.reason, kind: 'r' }].concat(s.added) }); },
+      isLost: s.lost, reason: s.reason,
+      reopen: () => this.setState({ lost: false, added: [{ title: 'Lead reopened', when: 'just now', by: 'Selam T.', text: 'Back to ' + names[stage], kind: 'g' }].concat(s.added) }),
+      setAgent: (e) => add({ title: 'Lead reassigned', when: 'just now', by: 'Selam T.', text: 'Assigned to ' + e.target.value.split(' ·')[0] + ' · agent notified', kind: 'g' }),
+      tabs: tabDefs.map(([id, label]) => ({ label, sel: id === s.tab ? 'true' : 'false', cls: id === s.tab ? 'on' : '', pick: () => this.setState({ tab: id }) })),
+      placeholder: tab[3], tabLabel: tab[2],
+      setNote: (e) => this.setState({ note: e.target.value }),
+      addNote: () => { if (!s.note.trim()) return; add({ title: tab[1] + ' added', when: 'just now', by: 'Selam T.', text: s.note.trim(), kind: '' }); },
+      evCount: events.length, events,
+      taskDue: taskState[0], taskPill: taskState[1], taskCls: taskState[2], taskBtn: taskState[3],
+      taskDone: () => this.setState({ task: s.task === 'done' ? 'late' : 'done' }),
+      snoozeTomorrow: () => this.setState({ task: 'tom' }), snoozeWeek: () => this.setState({ task: 'week' }),
+      actions: actions.map((label, i) => ({ label, cls: 'chip' + (i === s.action ? ' on' : ''), pick: () => this.setState({ action: i }) })),
+      actionLabel: actions[s.action],
+      addTask: () => add({ title: 'Task created', when: 'just now', by: 'Selam T.', text: actions[s.action] + ' · Tue 3 Nov, 18:00 · Yonas K.', kind: 'g' }),
+      noRes: !s.resOpen && !s.reserved, resOpen: s.resOpen, reserved: s.reserved,
+      openReserve: () => this.setState({ resOpen: !s.reserved }), closeReserve: () => this.setState({ resOpen: false }),
+      confirmReserve: () => this.setState({ resOpen: false, reserved: true, added: [{ title: 'PH-1801 reserved', when: 'just now', by: 'Selam T.', text: 'Reserved until 8 Nov 2026 · website status set to Reserved · audit entry created', kind: 'g' }].concat(s.added) }),
+      release: () => this.setState({ reserved: false, stage: 4, added: [{ title: 'Reservation released', when: 'just now', by: 'Selam T.', text: 'PH-1801 returned to Available on the website', kind: 'r' }].concat(s.added) }),
+      propStatus: s.reserved ? 'Reserved' : 'Available', propPill: s.reserved ? 'p p-res' : 'p p-ok'
+    };
+  }
+}
+</script>
+</body>
+</html>

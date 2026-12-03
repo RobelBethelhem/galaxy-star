@@ -1,0 +1,485 @@
+{
+  "_note": "Sample website leads shown in CRM > Leads inbox. Names are fictional sample data; phone numbers are masked. sla = minutes left before the 15-minute first-response target (negative = breached; null = not tracked).",
+  "sources": {
+    "prop": "Property enquiry",
+    "proj": "Project interest",
+    "visit": "Site visit",
+    "bro": "Brochure & plans",
+    "launch": "Launch list & waitlist",
+    "search": "Saved search & brief",
+    "news": "Newsletter & media",
+    "meet": "Meeting request",
+    "dia": "Diaspora consult"
+  },
+  "leads": [
+    {
+      "id": "GS-000131",
+      "name": "Abebe Tadesse",
+      "src": "prop",
+      "form": "Request info",
+      "page": "Properties › quick view",
+      "interest": "3 bed apartment · Bole Sky Residences",
+      "ref": "GS-P-0142 · plan 3 bed · ETB 21.4M",
+      "filters": "Apartments · Bole · 3+ beds · up to ETB 25M",
+      "compare": "GS-P-0142, GS-P-0801, GS-P-0310",
+      "utm": "instagram / paid_social / bole-sky-oct",
+      "ago": "4 min ago",
+      "sla": 11,
+      "status": "new",
+      "owner": "",
+      "score": 82,
+      "where": "Addis Ababa",
+      "lang": "Amharic",
+      "phone": "+251 91 *** 4471",
+      "suggest": "Hana G. · Bole Sky team",
+      "visits": "3 visits · 14 pages",
+      "journey": [
+        {
+          "what": "Landed from an Instagram ad",
+          "where": "Home · 2 days ago",
+          "kind": "in"
+        },
+        {
+          "what": "Filtered Properties: Apartments, Bole, 3+ beds, up to 25M",
+          "where": "Properties · today 10:02",
+          "kind": "f"
+        },
+        {
+          "what": "Compared 3 homes side by side",
+          "where": "Properties · 10:09",
+          "kind": "c"
+        },
+        {
+          "what": "Saved GS-P-0142 and opened the 3 bed floor plan",
+          "where": "Quick view · 10:11",
+          "kind": "s"
+        },
+        {
+          "what": "Submitted “Request info”",
+          "where": "Quick view · 10:12",
+          "kind": "ok"
+        }
+      ]
+    },
+    {
+      "id": "GS-000132",
+      "name": "Liya Haile",
+      "src": "launch",
+      "form": "Join the launch list",
+      "page": "Projects › Summit Park Residences",
+      "interest": "Summit Park · 2 bed · launch list",
+      "ref": "Project summit · unit 2 bed",
+      "filters": "Areas: Summit, CMC · Apartment",
+      "compare": "—",
+      "utm": "google / cpc / summit-launch",
+      "ago": "9 min ago",
+      "sla": null,
+      "status": "nurture",
+      "owner": "Marketing nurture",
+      "score": 64,
+      "where": "Toronto, Canada (GMT-5)",
+      "lang": "English",
+      "phone": "+1 416 *** 2210",
+      "suggest": "Marketing nurture · launch sequence",
+      "visits": "2 visits · 9 pages",
+      "journey": [
+        {
+          "what": "Searched “new apartments Addis Ababa”",
+          "where": "Google · yesterday",
+          "kind": "in"
+        },
+        {
+          "what": "Opened the Summit Park launch spotlight",
+          "where": "Projects · 18:40",
+          "kind": "f"
+        },
+        {
+          "what": "Read “Buying from abroad: the diaspora checklist”",
+          "where": "Insights · 18:46",
+          "kind": "s"
+        },
+        {
+          "what": "Joined the launch list (2 bed)",
+          "where": "Projects · 18:52",
+          "kind": "ok"
+        }
+      ]
+    },
+    {
+      "id": "GS-000133",
+      "name": "Daniel Mekonnen",
+      "src": "visit",
+      "form": "Request a site visit",
+      "page": "Projects › Sarbet Heights",
+      "interest": "Sarbet Heights · 1 bed · Tue 3 Nov",
+      "ref": "Project sarbet · unit 1 bed · ETB 8.4M",
+      "filters": "Status: Under construction",
+      "compare": "Sarbet Heights, Galaxy Plaza",
+      "utm": "facebook / paid_social / sarbet-1bed",
+      "ago": "14 min ago",
+      "sla": 1,
+      "status": "new",
+      "owner": "Yonas K.",
+      "score": 77,
+      "where": "Addis Ababa",
+      "lang": "Amharic",
+      "phone": "+251 92 *** 8830",
+      "suggest": "Yonas K. · Sarbet team",
+      "visits": "1 visit · 7 pages",
+      "journey": [
+        {
+          "what": "Clicked a Facebook ad",
+          "where": "Projects · today 09:55",
+          "kind": "in"
+        },
+        {
+          "what": "Compared Sarbet Heights and Galaxy Plaza",
+          "where": "Projects · 10:01",
+          "kind": "c"
+        },
+        {
+          "what": "Opened the payment plan (30 / 50 / 20)",
+          "where": "Project page · 10:04",
+          "kind": "s"
+        },
+        {
+          "what": "Requested a site visit on Tue 3 Nov",
+          "where": "Project page · 10:06",
+          "kind": "ok"
+        }
+      ]
+    },
+    {
+      "id": "GS-000134",
+      "name": "Sara Bekele",
+      "src": "meet",
+      "form": "Book a meeting",
+      "page": "About › Visit us",
+      "interest": "Video call · buying from abroad · Tue 3 Nov",
+      "ref": "Topic: Buying from abroad",
+      "filters": "—",
+      "compare": "—",
+      "utm": "direct / none",
+      "ago": "22 min ago",
+      "sla": -7,
+      "status": "new",
+      "owner": "",
+      "score": 71,
+      "where": "Washington DC, USA (GMT-5)",
+      "lang": "English",
+      "phone": "+1 202 *** 9917",
+      "suggest": "Diaspora desk",
+      "visits": "4 visits · 21 pages",
+      "journey": [
+        {
+          "what": "Read the diaspora checklist",
+          "where": "Insights · last week",
+          "kind": "in"
+        },
+        {
+          "what": "Browsed Diaspora & Investment",
+          "where": "Diaspora · Monday",
+          "kind": "f"
+        },
+        {
+          "what": "Viewed the leadership and track record",
+          "where": "About · today",
+          "kind": "s"
+        },
+        {
+          "what": "Booked a video call",
+          "where": "About · 09:48",
+          "kind": "ok"
+        }
+      ]
+    },
+    {
+      "id": "GS-000129",
+      "name": "Michael Girma",
+      "src": "proj",
+      "form": "Register interest",
+      "page": "Projects › Galaxy Plaza Megenagna",
+      "interest": "Galaxy Plaza · office suite",
+      "ref": "Project plaza · unit Office suite · ETB 17.9M",
+      "filters": "Type: Mixed-use",
+      "compare": "—",
+      "utm": "linkedin / organic",
+      "ago": "38 min ago",
+      "sla": null,
+      "status": "contacted",
+      "owner": "Hana G.",
+      "score": 69,
+      "where": "Addis Ababa",
+      "lang": "English",
+      "phone": "+251 91 *** 0552",
+      "suggest": "Hana G. · commercial",
+      "visits": "2 visits · 6 pages",
+      "journey": [
+        {
+          "what": "Opened a LinkedIn post",
+          "where": "Insights · today",
+          "kind": "in"
+        },
+        {
+          "what": "Read the Galaxy Plaza press release",
+          "where": "Insights · 09:20",
+          "kind": "s"
+        },
+        {
+          "what": "Registered interest in an office suite",
+          "where": "Project page · 09:26",
+          "kind": "ok"
+        }
+      ]
+    },
+    {
+      "id": "GS-000130",
+      "name": "Hirut Alemayehu",
+      "src": "search",
+      "form": "Tell us your brief",
+      "page": "Properties › Personal search",
+      "interest": "3 bed in Bole or CMC, ready by mid-2027, under 25M",
+      "ref": "Brief · parking for two cars",
+      "filters": "Townhouses · CMC · 3+ beds",
+      "compare": "—",
+      "utm": "google / organic",
+      "ago": "1 h ago",
+      "sla": null,
+      "status": "contacted",
+      "owner": "Selam T.",
+      "score": 74,
+      "where": "Addis Ababa",
+      "lang": "Amharic",
+      "phone": "+251 93 *** 1108",
+      "suggest": "Selam T.",
+      "visits": "5 visits · 30 pages",
+      "journey": [
+        {
+          "what": "Searched Properties for townhouses",
+          "where": "Properties · this week",
+          "kind": "f"
+        },
+        {
+          "what": "Found 0 results for CMC + 4 beds under 20M",
+          "where": "Properties · 08:41",
+          "kind": "c"
+        },
+        {
+          "what": "Sent “Tell us your brief”",
+          "where": "Properties · 08:44",
+          "kind": "ok"
+        }
+      ]
+    },
+    {
+      "id": "GS-000128",
+      "name": "Tewodros Assefa",
+      "src": "bro",
+      "form": "Brochure download",
+      "page": "Projects › Lebu Hillside Villas",
+      "interest": "Lebu Hillside Villas · brochure",
+      "ref": "Project lebu · 5 bed villa · ETB 54.0M",
+      "filters": "—",
+      "compare": "—",
+      "utm": "instagram / organic",
+      "ago": "2 h ago",
+      "sla": null,
+      "status": "contacted",
+      "owner": "Dawit M.",
+      "score": 58,
+      "where": "Addis Ababa",
+      "lang": "Amharic",
+      "phone": "+251 91 *** 7720",
+      "suggest": "Dawit M. · villas",
+      "visits": "1 visit · 5 pages",
+      "dup": "Same phone as GS-000098 Tewodros A. (2025 enquiry, Ayat Townhomes).",
+      "journey": [
+        {
+          "what": "Opened Lebu Hillside Villas",
+          "where": "Projects · 07:50",
+          "kind": "f"
+        },
+        {
+          "what": "Downloaded the brochure",
+          "where": "Project page · 07:58",
+          "kind": "ok"
+        }
+      ]
+    },
+    {
+      "id": "GS-000126",
+      "name": "Meron Alemu",
+      "src": "bro",
+      "form": "Send me this payment plan",
+      "page": "Projects › Sarbet Heights",
+      "interest": "Sarbet Heights · 2 bed · plan in USD",
+      "ref": "Project sarbet · 2 bed · ETB 12.9M · USD view",
+      "filters": "—",
+      "compare": "—",
+      "utm": "whatsapp / referral",
+      "ago": "5 h ago",
+      "sla": null,
+      "status": "qualified",
+      "owner": "Selam T.",
+      "score": 88,
+      "where": "Dubai, UAE (GMT+4)",
+      "lang": "Amharic",
+      "phone": "+971 50 *** 3381",
+      "suggest": "Diaspora desk",
+      "visits": "6 visits · 44 pages",
+      "journey": [
+        {
+          "what": "Opened a link shared on WhatsApp",
+          "where": "Projects · last week",
+          "kind": "in"
+        },
+        {
+          "what": "Switched the payment plan to USD",
+          "where": "Project page · 06:10",
+          "kind": "s"
+        },
+        {
+          "what": "Requested the payment plan",
+          "where": "Project page · 06:12",
+          "kind": "ok"
+        }
+      ]
+    },
+    {
+      "id": "GS-000127",
+      "name": "Meklit Worku",
+      "src": "search",
+      "form": "Save search",
+      "page": "Properties › Save search",
+      "interest": "Alert: Villas · CMC · up to ETB 60M · weekly",
+      "ref": "Saved search · 2 matches today",
+      "filters": "Villas · CMC · up to ETB 60M",
+      "compare": "—",
+      "utm": "google / organic",
+      "ago": "3 h ago",
+      "sla": null,
+      "status": "nurture",
+      "owner": "Marketing nurture",
+      "score": 45,
+      "where": "Addis Ababa",
+      "lang": "English",
+      "phone": "—",
+      "suggest": "Marketing nurture",
+      "visits": "2 visits · 11 pages",
+      "journey": [
+        {
+          "what": "Filtered villas in CMC",
+          "where": "Properties · 07:02",
+          "kind": "f"
+        },
+        {
+          "what": "Saved the search with weekly alerts",
+          "where": "Properties · 07:05",
+          "kind": "ok"
+        }
+      ]
+    },
+    {
+      "id": "GS-000124",
+      "name": "Hiwot Tadesse",
+      "src": "launch",
+      "form": "Join the waitlist",
+      "page": "Properties › Bole Sky 4 bed duplex",
+      "interest": "Waitlist · 4 bed duplex (reserved)",
+      "ref": "GS-P-0150 · reserved",
+      "filters": "Apartments · Bole · 4+ beds",
+      "compare": "—",
+      "utm": "direct / none",
+      "ago": "Yesterday",
+      "sla": null,
+      "status": "contacted",
+      "owner": "Hana G.",
+      "score": 61,
+      "where": "Addis Ababa",
+      "lang": "Amharic",
+      "phone": "+251 91 *** 6604",
+      "suggest": "Hana G. · Bole Sky team",
+      "visits": "3 visits · 12 pages",
+      "journey": [
+        {
+          "what": "Opened the 4 bed duplex",
+          "where": "Properties · yesterday",
+          "kind": "f"
+        },
+        {
+          "what": "Joined the waitlist",
+          "where": "Quick view · yesterday",
+          "kind": "ok"
+        }
+      ]
+    },
+    {
+      "id": "GS-000125",
+      "name": "Samuel Kebede",
+      "src": "news",
+      "form": "Monthly brief",
+      "page": "Insights › Subscribe",
+      "interest": "Newsletter · market reports, buyer guides",
+      "ref": "Topics: market, guides · monthly",
+      "filters": "—",
+      "compare": "—",
+      "utm": "google / organic",
+      "ago": "Yesterday",
+      "sla": null,
+      "status": "nurture",
+      "owner": "Marketing nurture",
+      "score": 30,
+      "where": "Addis Ababa",
+      "lang": "English",
+      "phone": "—",
+      "suggest": "Marketing nurture",
+      "visits": "1 visit · 3 pages",
+      "journey": [
+        {
+          "what": "Read “Bole, CMC or Ayat?”",
+          "where": "Insights · yesterday",
+          "kind": "f"
+        },
+        {
+          "what": "Subscribed to the monthly brief",
+          "where": "Insights · yesterday",
+          "kind": "ok"
+        }
+      ]
+    },
+    {
+      "id": "GS-000122",
+      "name": "Yared Wolde",
+      "src": "dia",
+      "form": "Book a consultation",
+      "page": "Diaspora & Investment",
+      "interest": "Video consultation · London · ETB 15–25M",
+      "ref": "Time zone GMT · Sat 7 Nov 11:00",
+      "filters": "—",
+      "compare": "—",
+      "utm": "youtube / paid_video / diaspora-uk",
+      "ago": "2 days ago",
+      "sla": null,
+      "status": "qualified",
+      "owner": "Diaspora desk",
+      "score": 79,
+      "where": "London, UK (GMT)",
+      "lang": "Amharic",
+      "phone": "+44 77 *** 5120",
+      "suggest": "Diaspora desk",
+      "visits": "4 visits · 26 pages",
+      "journey": [
+        {
+          "what": "Watched a YouTube ad",
+          "where": "Diaspora · Thursday",
+          "kind": "in"
+        },
+        {
+          "what": "Used the consultation booker",
+          "where": "Diaspora · Thursday",
+          "kind": "ok"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1252 @@
+{
+  "page": "article",
+  "design": "Insights",
+  "path": "/insights/addis-ababa-homes-market-q3-2026-review",
+  "generatedAt": "2026-11-10T13:14:19.868Z",
+  "passMarkDefault": 0.5,
+  "summary": {
+    "variants": 48,
+    "passing": 12,
+    "review": 0,
+    "domDifferences": 192,
+    "worstMismatchPercent": 0.071
+  },
+  "results": [
+    {
+      "variant": "page",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 152,
+      "size": {
+        "reference": [
+          1440,
+          2171
+        ],
+        "ours": [
+          1440,
+          2171
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "page-dark-1440.jpg"
+    },
+    {
+      "variant": "page",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 79,
+      "size": {
+        "reference": [
+          390,
+          3930
+        ],
+        "ours": [
+          390,
+          3930
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "page-dark-390.jpg"
+    },
+    {
+      "variant": "page",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.007,
+      "mismatchedPixels": 223,
+      "size": {
+        "reference": [
+          1440,
+          2171
+        ],
+        "ours": [
+          1440,
+          2171
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "page-light-1440.jpg"
+    },
+    {
+      "variant": "page",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.006,
+      "mismatchedPixels": 87,
+      "size": {
+        "reference": [
+          390,
+          3930
+        ],
+        "ours": [
+          390,
+          3930
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "page-light-390.jpg"
+    },
+    {
+      "variant": "guide",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 118,
+      "size": {
+        "reference": [
+          1440,
+          1802
+        ],
+        "ours": [
+          1440,
+          1802
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "guide-dark-1440.jpg"
+    },
+    {
+      "variant": "guide",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.004,
+      "mismatchedPixels": 51,
+      "size": {
+        "reference": [
+          390,
+          3073
+        ],
+        "ours": [
+          390,
+          3073
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "guide-dark-390.jpg"
+    },
+    {
+      "variant": "guide",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.006,
+      "mismatchedPixels": 154,
+      "size": {
+        "reference": [
+          1440,
+          1802
+        ],
+        "ours": [
+          1440,
+          1802
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "guide-light-1440.jpg"
+    },
+    {
+      "variant": "guide",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.01,
+      "mismatchedPixels": 119,
+      "size": {
+        "reference": [
+          390,
+          3073
+        ],
+        "ours": [
+          390,
+          3073
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "guide-light-390.jpg"
+    },
+    {
+      "variant": "guide-image",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 76,
+      "size": {
+        "reference": [
+          1440,
+          2363
+        ],
+        "ours": [
+          1440,
+          2363
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "guide-image-dark-1440.jpg"
+    },
+    {
+      "variant": "guide-image",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.006,
+      "mismatchedPixels": 80,
+      "size": {
+        "reference": [
+          390,
+          3667
+        ],
+        "ours": [
+          390,
+          3667
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "guide-image-dark-390.jpg"
+    },
+    {
+      "variant": "guide-image",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.001,
+      "mismatchedPixels": 22,
+      "size": {
+        "reference": [
+          1440,
+          2363
+        ],
+        "ours": [
+          1440,
+          2363
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "guide-image-light-1440.jpg"
+    },
+    {
+      "variant": "guide-image",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.006,
+      "mismatchedPixels": 91,
+      "size": {
+        "reference": [
+          390,
+          3667
+        ],
+        "ours": [
+          390,
+          3667
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "guide-image-light-390.jpg"
+    },
+    {
+      "variant": "press",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 104,
+      "size": {
+        "reference": [
+          1440,
+          2123
+        ],
+        "ours": [
+          1440,
+          2123
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "press-dark-1440.jpg"
+    },
+    {
+      "variant": "press",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 71,
+      "size": {
+        "reference": [
+          390,
+          3623
+        ],
+        "ours": [
+          390,
+          3623
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "press-dark-390.jpg"
+    },
+    {
+      "variant": "press",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 153,
+      "size": {
+        "reference": [
+          1440,
+          2123
+        ],
+        "ours": [
+          1440,
+          2123
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "press-light-1440.jpg"
+    },
+    {
+      "variant": "press",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.006,
+      "mismatchedPixels": 84,
+      "size": {
+        "reference": [
+          390,
+          3623
+        ],
+        "ours": [
+          390,
+          3623
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "press-light-390.jpg"
+    },
+    {
+      "variant": "diaspora",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 142,
+      "size": {
+        "reference": [
+          1440,
+          2166
+        ],
+        "ours": [
+          1440,
+          2166
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "diaspora-dark-1440.jpg"
+    },
+    {
+      "variant": "diaspora",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.003,
+      "mismatchedPixels": 43,
+      "size": {
+        "reference": [
+          390,
+          3589
+        ],
+        "ours": [
+          390,
+          3589
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "diaspora-dark-390.jpg"
+    },
+    {
+      "variant": "diaspora",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.006,
+      "mismatchedPixels": 177,
+      "size": {
+        "reference": [
+          1440,
+          2166
+        ],
+        "ours": [
+          1440,
+          2166
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "diaspora-light-1440.jpg"
+    },
+    {
+      "variant": "diaspora",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 65,
+      "size": {
+        "reference": [
+          390,
+          3589
+        ],
+        "ours": [
+          390,
+          3589
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "diaspora-light-390.jpg"
+    },
+    {
+      "variant": "progress",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.008,
+      "mismatchedPixels": 99,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "progress-dark-1440.jpg"
+    },
+    {
+      "variant": "progress",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.008,
+      "mismatchedPixels": 25,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "progress-dark-390.jpg"
+    },
+    {
+      "variant": "progress",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.01,
+      "mismatchedPixels": 127,
+      "size": {
+        "reference": [
+          1440,
+          900
+        ],
+        "ours": [
+          1440,
+          900
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "progress-light-1440.jpg"
+    },
+    {
+      "variant": "progress",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 16,
+      "size": {
+        "reference": [
+          390,
+          844
+        ],
+        "ours": [
+          390,
+          844
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "progress-light-390.jpg"
+    },
+    {
+      "variant": "copied",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.012,
+      "mismatchedPixels": 12,
+      "size": {
+        "reference": [
+          1440,
+          68
+        ],
+        "ours": [
+          1440,
+          68
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "copied-dark-1440.jpg"
+    },
+    {
+      "variant": "copied",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          115
+        ],
+        "ours": [
+          390,
+          115
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "copied-dark-390.jpg"
+    },
+    {
+      "variant": "copied",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.021,
+      "mismatchedPixels": 21,
+      "size": {
+        "reference": [
+          1440,
+          68
+        ],
+        "ours": [
+          1440,
+          68
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "copied-light-1440.jpg"
+    },
+    {
+      "variant": "copied",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          390,
+          115
+        ],
+        "ours": [
+          390,
+          115
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "copied-light-390.jpg"
+    },
+    {
+      "variant": "copied-foot",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          740,
+          63
+        ],
+        "ours": [
+          740,
+          63
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "copied-foot-dark-1440.jpg"
+    },
+    {
+      "variant": "copied-foot",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          358,
+          91
+        ],
+        "ours": [
+          358,
+          91
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "copied-foot-dark-390.jpg"
+    },
+    {
+      "variant": "copied-foot",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          740,
+          63
+        ],
+        "ours": [
+          740,
+          63
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "copied-foot-light-1440.jpg"
+    },
+    {
+      "variant": "copied-foot",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          358,
+          91
+        ],
+        "ours": [
+          358,
+          91
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "copied-foot-light-390.jpg"
+    },
+    {
+      "variant": "brief-errors",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.025,
+      "mismatchedPixels": 19,
+      "size": {
+        "reference": [
+          366,
+          209
+        ],
+        "ours": [
+          366,
+          209
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-errors-dark-1440.jpg"
+    },
+    {
+      "variant": "brief-errors",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.025,
+      "mismatchedPixels": 19,
+      "size": {
+        "reference": [
+          358,
+          209
+        ],
+        "ours": [
+          358,
+          209
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-errors-dark-390.jpg"
+    },
+    {
+      "variant": "brief-errors",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.031,
+      "mismatchedPixels": 24,
+      "size": {
+        "reference": [
+          366,
+          209
+        ],
+        "ours": [
+          366,
+          209
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-errors-light-1440.jpg"
+    },
+    {
+      "variant": "brief-errors",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.032,
+      "mismatchedPixels": 24,
+      "size": {
+        "reference": [
+          358,
+          209
+        ],
+        "ours": [
+          358,
+          209
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-errors-light-390.jpg"
+    },
+    {
+      "variant": "brief-sent",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.055,
+      "mismatchedPixels": 19,
+      "size": {
+        "reference": [
+          366,
+          94
+        ],
+        "ours": [
+          366,
+          94
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-sent-dark-1440.jpg"
+    },
+    {
+      "variant": "brief-sent",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.056,
+      "mismatchedPixels": 19,
+      "size": {
+        "reference": [
+          358,
+          94
+        ],
+        "ours": [
+          358,
+          94
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-sent-dark-390.jpg"
+    },
+    {
+      "variant": "brief-sent",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.07,
+      "mismatchedPixels": 24,
+      "size": {
+        "reference": [
+          366,
+          94
+        ],
+        "ours": [
+          366,
+          94
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-sent-light-1440.jpg"
+    },
+    {
+      "variant": "brief-sent",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.071,
+      "mismatchedPixels": 24,
+      "size": {
+        "reference": [
+          358,
+          94
+        ],
+        "ours": [
+          358,
+          94
+        ]
+      },
+      "domDifferences": [],
+      "passMark": 0.5,
+      "pass": true,
+      "image": "brief-sent-light-390.jpg"
+    },
+    {
+      "variant": "related",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          1280,
+          321
+        ],
+        "ours": [
+          1280,
+          321
+        ]
+      },
+      "domDifferences": [
+        "- missing section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "related-dark-1440.jpg"
+    },
+    {
+      "variant": "related",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 5,
+      "size": {
+        "reference": [
+          390,
+          749
+        ],
+        "ours": [
+          390,
+          749
+        ]
+      },
+      "domDifferences": [
+        "- missing section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "related-dark-390.jpg"
+    },
+    {
+      "variant": "related",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0,
+      "mismatchedPixels": 0,
+      "size": {
+        "reference": [
+          1280,
+          321
+        ],
+        "ours": [
+          1280,
+          321
+        ]
+      },
+      "domDifferences": [
+        "- missing section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "related-light-1440.jpg"
+    },
+    {
+      "variant": "related",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.002,
+      "mismatchedPixels": 5,
+      "size": {
+        "reference": [
+          390,
+          749
+        ],
+        "ours": [
+          390,
+          749
+        ]
+      },
+      "domDifferences": [
+        "- missing section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "related-light-390.jpg"
+    },
+    {
+      "variant": "page-am",
+      "theme": "dark",
+      "width": 1440,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 152,
+      "size": {
+        "reference": [
+          1440,
+          2171
+        ],
+        "ours": [
+          1440,
+          2171
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "page-am-dark-1440.jpg"
+    },
+    {
+      "variant": "page-am",
+      "theme": "dark",
+      "width": 390,
+      "mismatchPercent": 0.005,
+      "mismatchedPixels": 79,
+      "size": {
+        "reference": [
+          390,
+          3930
+        ],
+        "ours": [
+          390,
+          3930
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "page-am-dark-390.jpg"
+    },
+    {
+      "variant": "page-am",
+      "theme": "light",
+      "width": 1440,
+      "mismatchPercent": 0.007,
+      "mismatchedPixels": 223,
+      "size": {
+        "reference": [
+          1440,
+          2171
+        ],
+        "ours": [
+          1440,
+          2171
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "page-am-light-1440.jpg"
+    },
+    {
+      "variant": "page-am",
+      "theme": "light",
+      "width": 390,
+      "mismatchPercent": 0.006,
+      "mismatchedPixels": 87,
+      "size": {
+        "reference": [
+          390,
+          3930
+        ],
+        "ours": [
+          390,
+          3930
+        ]
+      },
+      "domDifferences": [
+        "- missing div.pv > div.pv-bar > div > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div > a.icon-btn  (a.icon-btn (+2 inside))",
+        "- missing div.pv > div.pv-bar > div.shr > button.icon-btn  (button.icon-btn (+2 inside))",
+        "+ extra   div.pv > div.pv-bar > div.shr > a.icon-btn[2]  (a.icon-btn (+2 inside))",
+        "- missing div.pv > section.wide.wrap > div.sim > button.simc  (button.simc (+4 inside))",
+        "+ extra   div.pv > section.wide.wrap > div.sim > a.simc  (a.simc (+4 inside))"
+      ],
+      "passMark": 0.5,
+      "pass": false,
+      "image": "page-am-light-390.jpg"
+    }
+  ]
+}

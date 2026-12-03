@@ -1,0 +1,5031 @@
+{
+  "pages": [
+    {
+      "id": "home",
+      "label": "Home",
+      "groups": [
+        {
+          "name": "Available now › Filters",
+          "texts": [
+            {
+              "text": "Available",
+              "kind": "text"
+            },
+            {
+              "text": "Ready to move",
+              "kind": "text"
+            },
+            {
+              "text": "Off-plan",
+              "kind": "text"
+            },
+            {
+              "text": "Commercial",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Available now › Available now",
+          "texts": [
+            {
+              "text": "Filter properties",
+              "kind": "label"
+            }
+          ]
+        },
+        {
+          "name": "Available now › Price alert",
+          "texts": [
+            {
+              "text": "Enter a WhatsApp number or email.",
+              "kind": "text"
+            },
+            {
+              "text": "Get new listings before they go public",
+              "kind": "text"
+            },
+            {
+              "text": "Price alerts by area, budget and bedrooms — on WhatsApp or email.",
+              "kind": "text"
+            },
+            {
+              "text": "Alert created — we will message you first.",
+              "kind": "text"
+            },
+            {
+              "text": "WhatsApp number or email",
+              "kind": "text"
+            },
+            {
+              "text": "Create price alert",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Collections › Delivered",
+          "texts": [
+            {
+              "text": "Proof of execution",
+              "kind": "text"
+            },
+            {
+              "text": "Delivered, not promised.",
+              "kind": "text"
+            },
+            {
+              "text": "Completed projects with real photography, unit counts and handover dates — so you can judge us on what is already standing.",
+              "kind": "text"
+            },
+            {
+              "text": "Delivered",
+              "kind": "text"
+            },
+            {
+              "text": "View project story →",
+              "kind": "text"
+            },
+            {
+              "text": "Handover stories",
+              "kind": "text"
+            },
+            {
+              "text": "Play video story",
+              "kind": "label"
+            }
+          ]
+        },
+        {
+          "name": "Collections › Insights",
+          "texts": [
+            {
+              "text": "Insights",
+              "kind": "text"
+            },
+            {
+              "text": "Straight answers to the questions buyers actually ask.",
+              "kind": "text"
+            },
+            {
+              "text": "All insights →",
+              "kind": "text"
+            },
+            {
+              "text": "Read article →",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Contact form › Submit label",
+          "texts": [
+            {
+              "text": "Send enquiry",
+              "kind": "text"
+            },
+            {
+              "text": "Email me the brochure",
+              "kind": "text"
+            },
+            {
+              "text": "Book consultation",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Contact form › Contact form",
+          "texts": [
+            {
+              "text": "Your enquiry is with your advisor. Your reference is",
+              "kind": "text"
+            },
+            {
+              "text": "— keep it for any follow-up.",
+              "kind": "text"
+            },
+            {
+              "text": "Continue on WhatsApp",
+              "kind": "text"
+            },
+            {
+              "text": "Send another enquiry",
+              "kind": "text"
+            },
+            {
+              "text": "What would you like to do?",
+              "kind": "label"
+            },
+            {
+              "text": "Full name *",
+              "kind": "text"
+            },
+            {
+              "text": "Your name",
+              "kind": "hint"
+            },
+            {
+              "text": "Please enter your name.",
+              "kind": "text"
+            },
+            {
+              "text": "Phone / WhatsApp *",
+              "kind": "text"
+            },
+            {
+              "text": "Country code",
+              "kind": "label"
+            },
+            {
+              "text": "9X XXX XXXX",
+              "kind": "hint"
+            },
+            {
+              "text": "Enter a number we can reach you on.",
+              "kind": "text"
+            },
+            {
+              "text": "Email",
+              "kind": "text"
+            },
+            {
+              "text": "you@example.com",
+              "kind": "hint"
+            },
+            {
+              "text": "Interested in",
+              "kind": "text"
+            },
+            {
+              "text": "Any property",
+              "kind": "text"
+            },
+            {
+              "text": "Budget (ETB)",
+              "kind": "text"
+            },
+            {
+              "text": "Purpose",
+              "kind": "text"
+            },
+            {
+              "text": "Preferred date",
+              "kind": "text"
+            },
+            {
+              "text": "Preferred time",
+              "kind": "text"
+            },
+            {
+              "text": "Message",
+              "kind": "text"
+            },
+            {
+              "text": "Anything we should know — size, floor, move-in date…",
+              "kind": "hint"
+            },
+            {
+              "text": "I agree to be contacted by Galaxy Star about this enquiry by phone, WhatsApp or email.",
+              "kind": "text"
+            },
+            {
+              "text": "Please confirm we may contact you.",
+              "kind": "text"
+            },
+            {
+              "text": "Protected by our privacy policy. We never share your details.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Contact › Contact",
+          "texts": [
+            {
+              "text": "Talk to an advisor",
+              "kind": "text"
+            },
+            {
+              "text": "Tell us what you are looking for. A named advisor replies.",
+              "kind": "text"
+            },
+            {
+              "text": "Your message goes straight to the advisor responsible for that property — not a shared inbox.",
+              "kind": "text"
+            },
+            {
+              "text": "Your advisors · English & አማርኛ",
+              "kind": "text"
+            },
+            {
+              "text": "WhatsApp",
+              "kind": "text"
+            },
+            {
+              "text": "Call the sales office",
+              "kind": "text"
+            },
+            {
+              "text": "Visit the sales gallery",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Hero › Hero",
+          "texts": [
+            {
+              "text": "Home",
+              "kind": "text"
+            },
+            {
+              "text": "Galaxy Star — Live higher. Own with certainty.",
+              "kind": "label"
+            },
+            {
+              "text": "Bole · Tower B",
+              "kind": "text"
+            },
+            {
+              "text": "Bole Sky Residences",
+              "kind": "text"
+            },
+            {
+              "text": "Scroll to walk through",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Hero › Hero scene",
+          "texts": [
+            {
+              "text": "Inside · 3 bed · 168 m²",
+              "kind": "text"
+            },
+            {
+              "text": "3 bed · 168 m² ·",
+              "kind": "text"
+            },
+            {
+              "text": "Virtual tour",
+              "kind": "text"
+            },
+            {
+              "text": "Walk through from anywhere",
+              "kind": "text"
+            },
+            {
+              "text": "Title deed verified",
+              "kind": "text"
+            },
+            {
+              "text": "Step 3 of 4 · Contract review",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Listing card › Listing card body",
+          "texts": [
+            {
+              "text": "Price on request",
+              "kind": "text"
+            },
+            {
+              "text": "View details",
+              "kind": "text"
+            },
+            {
+              "text": "Book viewing",
+              "kind": "text"
+            },
+            {
+              "text": "Join the waitlist",
+              "kind": "text"
+            },
+            {
+              "text": "Notify me about similar homes",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Plan calculator › Phone error",
+          "texts": [
+            {
+              "text": "Enter a WhatsApp number so we can send your plan.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Plan calculator › Plan calculator",
+          "texts": [
+            {
+              "text": "Down payment",
+              "kind": "text"
+            },
+            {
+              "text": "Monthly installment",
+              "kind": "text"
+            },
+            {
+              "text": "Indicative only. Your advisor confirms the final schedule in writing.",
+              "kind": "text"
+            },
+            {
+              "text": "Plan sent. Your advisor will follow up on WhatsApp.",
+              "kind": "text"
+            },
+            {
+              "text": "WhatsApp number",
+              "kind": "text"
+            },
+            {
+              "text": "WhatsApp number, e.g. +251 9…",
+              "kind": "hint"
+            },
+            {
+              "text": "Send me this plan",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Search console › Purposes",
+          "texts": [
+            {
+              "text": "Residence",
+              "kind": "text"
+            },
+            {
+              "text": "Investment",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Search console › Areas",
+          "texts": [
+            {
+              "text": "Any area",
+              "kind": "text"
+            },
+            {
+              "text": "Bole",
+              "kind": "text"
+            },
+            {
+              "text": "Ayat",
+              "kind": "text"
+            },
+            {
+              "text": "Sarbet",
+              "kind": "text"
+            },
+            {
+              "text": "Kazanchis",
+              "kind": "text"
+            },
+            {
+              "text": "Lebu",
+              "kind": "text"
+            },
+            {
+              "text": "Old Airport",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Search console › Types",
+          "texts": [
+            {
+              "text": "Any type",
+              "kind": "text"
+            },
+            {
+              "text": "Apartment",
+              "kind": "text"
+            },
+            {
+              "text": "Villa",
+              "kind": "text"
+            },
+            {
+              "text": "Penthouse",
+              "kind": "text"
+            },
+            {
+              "text": "Office / retail",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Search console › Beds",
+          "texts": [
+            {
+              "text": "Any",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Search console › Budgets",
+          "texts": [
+            {
+              "text": "Any budget",
+              "kind": "text"
+            },
+            {
+              "text": "Under 10M",
+              "kind": "text"
+            },
+            {
+              "text": "10M – 20M",
+              "kind": "text"
+            },
+            {
+              "text": "20M – 40M",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Search console › Search console",
+          "texts": [
+            {
+              "text": "Find a property",
+              "kind": "label"
+            },
+            {
+              "text": "Live availability from our inventory",
+              "kind": "text"
+            },
+            {
+              "text": "Location",
+              "kind": "text"
+            },
+            {
+              "text": "Property type",
+              "kind": "text"
+            },
+            {
+              "text": "Bedrooms",
+              "kind": "text"
+            },
+            {
+              "text": "Search properties",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Statement",
+          "texts": [
+            {
+              "text": "We sell homes you can verify — title checked, permits matched, every payment in writing, keys handed over on record. Certainty, from Addis Ababa or from anywhere.",
+              "kind": "text"
+            },
+            {
+              "text": "Our promise",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Gold words",
+          "texts": [
+            {
+              "text": "Certainty,",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Scenes",
+          "texts": [
+            {
+              "text": "01 · ARRIVE",
+              "kind": "text"
+            },
+            {
+              "text": "Come home at golden hour",
+              "kind": "text"
+            },
+            {
+              "text": "A landscaped approach, warm façade lighting and a private entrance — the first impression, every evening.",
+              "kind": "text"
+            },
+            {
+              "text": "02 · ENTER",
+              "kind": "text"
+            },
+            {
+              "text": "Light that fills the room",
+              "kind": "text"
+            },
+            {
+              "text": "Tall windows pull daylight deep into an open plan made for family life and long evenings.",
+              "kind": "text"
+            },
+            {
+              "text": "03 · GATHER",
+              "kind": "text"
+            },
+            {
+              "text": "A kitchen built for gathering",
+              "kind": "text"
+            },
+            {
+              "text": "Island seating, generous storage and room to host — finishes you can inspect before you reserve.",
+              "kind": "text"
+            },
+            {
+              "text": "04 · REST",
+              "kind": "text"
+            },
+            {
+              "text": "Quiet, finished, yours",
+              "kind": "text"
+            },
+            {
+              "text": "Calm bedrooms with built-in storage and soft layered light, handed over with documents on record.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Rail",
+          "texts": [
+            {
+              "text": "01 · Arrive",
+              "kind": "text"
+            },
+            {
+              "text": "02 · Enter",
+              "kind": "text"
+            },
+            {
+              "text": "03 · Gather",
+              "kind": "text"
+            },
+            {
+              "text": "04 · Rest",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Walk",
+          "texts": [
+            {
+              "text": "Walk through Bole Sky",
+              "kind": "text"
+            },
+            {
+              "text": "Scroll to step inside.",
+              "kind": "text"
+            },
+            {
+              "text": "From the front door to the bedroom in four scenes. Each room slides over the last as you scroll — then book the real walkthrough.",
+              "kind": "text"
+            },
+            {
+              "text": "Walkthrough scenes",
+              "kind": "label"
+            },
+            {
+              "text": "Book the real tour",
+              "kind": "text"
+            },
+            {
+              "text": "Walk it for real.",
+              "kind": "text"
+            },
+            {
+              "text": "Book a private viewing or a live video tour — your advisor meets you at the door, or on your screen.",
+              "kind": "text"
+            },
+            {
+              "text": "Book a viewing",
+              "kind": "text"
+            },
+            {
+              "text": "Take the 360° tour",
+              "kind": "text"
+            },
+            {
+              "text": "WhatsApp an advisor",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Why",
+          "texts": [
+            {
+              "text": "Projects delivered",
+              "kind": "text"
+            },
+            {
+              "text": "Source: completed project register",
+              "kind": "text"
+            },
+            {
+              "text": "Homes handed over",
+              "kind": "text"
+            },
+            {
+              "text": "Source: signed handover certificates",
+              "kind": "text"
+            },
+            {
+              "text": "Years building in Addis Ababa",
+              "kind": "text"
+            },
+            {
+              "text": "Source: company registration",
+              "kind": "text"
+            },
+            {
+              "text": "Title deeds transferred",
+              "kind": "text"
+            },
+            {
+              "text": "Source: registration records",
+              "kind": "text"
+            },
+            {
+              "text": "Why Galaxy Star?",
+              "kind": "text"
+            },
+            {
+              "text": "Evidence,",
+              "kind": "text"
+            },
+            {
+              "text": "not adjectives.",
+              "kind": "text"
+            },
+            {
+              "text": "Every figure here comes from our delivery and registration records and is published from the CMS by our team. No rounding up, no unsupported claims.",
+              "kind": "text"
+            },
+            {
+              "text": "How we verify every property before you pay",
+              "kind": "text"
+            },
+            {
+              "text": "Read the full verification guide →",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Photo band",
+          "texts": [
+            {
+              "text": "See it before you sign",
+              "kind": "text"
+            },
+            {
+              "text": "Every home shown as it is — then verified on paper.",
+              "kind": "text"
+            },
+            {
+              "text": "Book a viewing or a live video tour to see the actual unit, finishes and view before you reserve.",
+              "kind": "text"
+            },
+            {
+              "text": "Explore a property",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Page › Home page",
+          "texts": [
+            {
+              "text": "Live inventory",
+              "kind": "text"
+            },
+            {
+              "text": "Available now. Updated the moment a unit is reserved.",
+              "kind": "text"
+            },
+            {
+              "text": "View all properties →",
+              "kind": "text"
+            },
+            {
+              "text": "Payment plan",
+              "kind": "text"
+            },
+            {
+              "text": "See your monthly plan before you call us.",
+              "kind": "text"
+            },
+            {
+              "text": "Pick a home, move the sliders, and send the plan to your WhatsApp. An advisor confirms the exact schedule in writing.",
+              "kind": "text"
+            },
+            {
+              "text": "Installments in ETB or USD for diaspora buyers",
+              "kind": "text"
+            },
+            {
+              "text": "Schedule written into your sale contract",
+              "kind": "text"
+            },
+            {
+              "text": "No obligation — it is your plan to keep",
+              "kind": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "properties",
+      "label": "Properties",
+      "groups": [
+        {
+          "name": "Brief › Brief error",
+          "texts": [
+            {
+              "text": "Add your name and WhatsApp number so we can send your shortlist.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Brief › Brief",
+          "texts": [
+            {
+              "text": "Personal search",
+              "kind": "text"
+            },
+            {
+              "text": "Tell us your brief. We will shortlist for you.",
+              "kind": "text"
+            },
+            {
+              "text": "An advisor checks our full inventory — including upcoming and off-market units — and sends a shortlist with floor plans and payment plans to your WhatsApp.",
+              "kind": "text"
+            },
+            {
+              "text": "Your current search:",
+              "kind": "text"
+            },
+            {
+              "text": "Full name *",
+              "kind": "text"
+            },
+            {
+              "text": "Your name",
+              "kind": "hint"
+            },
+            {
+              "text": "WhatsApp *",
+              "kind": "text"
+            },
+            {
+              "text": "+251 9X XXX XXXX",
+              "kind": "hint"
+            },
+            {
+              "text": "What are you looking for?",
+              "kind": "text"
+            },
+            {
+              "text": "e.g. 3 bed in Bole or CMC, ready by mid-2027, under ETB 25M, needs parking for two cars…",
+              "kind": "hint"
+            },
+            {
+              "text": "Your filters are attached automatically.",
+              "kind": "text"
+            },
+            {
+              "text": "Send my brief",
+              "kind": "text"
+            },
+            {
+              "text": "Brief received.",
+              "kind": "text"
+            },
+            {
+              "text": "Your advisor will send a shortlist on WhatsApp. Reference",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Compare › Compare tray",
+          "texts": [
+            {
+              "text": "Homes to compare",
+              "kind": "label"
+            },
+            {
+              "text": "Add one more",
+              "kind": "text"
+            },
+            {
+              "text": "Compare now",
+              "kind": "text"
+            },
+            {
+              "text": "Clear comparison",
+              "kind": "label"
+            }
+          ]
+        },
+        {
+          "name": "Compare › Table",
+          "texts": [
+            {
+              "text": "Compare homes",
+              "kind": "label"
+            },
+            {
+              "text": "Close",
+              "kind": "label"
+            },
+            {
+              "text": "View details",
+              "kind": "text"
+            },
+            {
+              "text": "★ marks the best value in each row. Price per m² helps compare homes of different sizes.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Filter bar › Min prices",
+          "texts": [
+            {
+              "text": "Min price",
+              "kind": "text"
+            },
+            {
+              "text": "ETB 5M+",
+              "kind": "text"
+            },
+            {
+              "text": "ETB 10M+",
+              "kind": "text"
+            },
+            {
+              "text": "ETB 20M+",
+              "kind": "text"
+            },
+            {
+              "text": "ETB 30M+",
+              "kind": "text"
+            },
+            {
+              "text": "ETB 50M+",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Filter bar › Max prices",
+          "texts": [
+            {
+              "text": "Max price",
+              "kind": "text"
+            },
+            {
+              "text": "Up to 10M",
+              "kind": "text"
+            },
+            {
+              "text": "Up to 15M",
+              "kind": "text"
+            },
+            {
+              "text": "Up to 20M",
+              "kind": "text"
+            },
+            {
+              "text": "Up to 30M",
+              "kind": "text"
+            },
+            {
+              "text": "Up to 50M",
+              "kind": "text"
+            },
+            {
+              "text": "Up to 70M",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Filter bar › Beds",
+          "texts": [
+            {
+              "text": "Any",
+              "kind": "text"
+            },
+            {
+              "text": "Studio",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Filter bar › Sizes",
+          "texts": [
+            {
+              "text": "Any size",
+              "kind": "text"
+            },
+            {
+              "text": "50 m²+",
+              "kind": "text"
+            },
+            {
+              "text": "100 m²+",
+              "kind": "text"
+            },
+            {
+              "text": "150 m²+",
+              "kind": "text"
+            },
+            {
+              "text": "250 m²+",
+              "kind": "text"
+            },
+            {
+              "text": "400 m²+",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Filter bar › Completion",
+          "texts": [
+            {
+              "text": "Ready to move",
+              "kind": "text"
+            },
+            {
+              "text": "Off-plan",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Filter bar › Sorts",
+          "texts": [
+            {
+              "text": "Newest first",
+              "kind": "text"
+            },
+            {
+              "text": "Price: low to high",
+              "kind": "text"
+            },
+            {
+              "text": "Price: high to low",
+              "kind": "text"
+            },
+            {
+              "text": "Largest first",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Filter bar › Views",
+          "texts": [
+            {
+              "text": "Grid",
+              "kind": "text"
+            },
+            {
+              "text": "List",
+              "kind": "text"
+            },
+            {
+              "text": "Map",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Filter bar › Filter bar",
+          "texts": [
+            {
+              "text": "Filters",
+              "kind": "label"
+            },
+            {
+              "text": "Location",
+              "kind": "text"
+            },
+            {
+              "text": "All areas",
+              "kind": "text"
+            },
+            {
+              "text": "Minimum price",
+              "kind": "text"
+            },
+            {
+              "text": "Maximum price",
+              "kind": "text"
+            },
+            {
+              "text": "Bedrooms",
+              "kind": "label"
+            },
+            {
+              "text": "More filters",
+              "kind": "text"
+            },
+            {
+              "text": "Sort",
+              "kind": "text"
+            },
+            {
+              "text": "View",
+              "kind": "label"
+            },
+            {
+              "text": "Save search",
+              "kind": "text"
+            },
+            {
+              "text": "Bathrooms",
+              "kind": "text"
+            },
+            {
+              "text": "Size",
+              "kind": "text"
+            },
+            {
+              "text": "Minimum size",
+              "kind": "text"
+            },
+            {
+              "text": "Completion",
+              "kind": "text"
+            },
+            {
+              "text": "Buying options",
+              "kind": "text"
+            },
+            {
+              "text": "Payment plan available",
+              "kind": "text"
+            },
+            {
+              "text": "Include sold",
+              "kind": "text"
+            },
+            {
+              "text": "Amenities",
+              "kind": "text"
+            },
+            {
+              "text": "Clear all",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Hero search › Hero search",
+          "texts": [
+            {
+              "text": "Search by area, project or listing ID",
+              "kind": "text"
+            },
+            {
+              "text": "Search Bole, Sarbet, villa, GS-P-0142…",
+              "kind": "hint"
+            },
+            {
+              "text": "Search",
+              "kind": "text"
+            },
+            {
+              "text": "Property type",
+              "kind": "label"
+            }
+          ]
+        },
+        {
+          "name": "Listing card › Listing card",
+          "texts": [
+            {
+              "text": "Compare",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Quick view › Modes",
+          "texts": [
+            {
+              "text": "Request info",
+              "kind": "text"
+            },
+            {
+              "text": "Send enquiry",
+              "kind": "text"
+            },
+            {
+              "text": "Enquiry received",
+              "kind": "text"
+            },
+            {
+              "text": "Book viewing",
+              "kind": "text"
+            },
+            {
+              "text": "Request viewing",
+              "kind": "text"
+            },
+            {
+              "text": "Viewing requested",
+              "kind": "text"
+            },
+            {
+              "text": "Brochure",
+              "kind": "text"
+            },
+            {
+              "text": "Send me the brochure",
+              "kind": "text"
+            },
+            {
+              "text": "Brochure on its way",
+              "kind": "text"
+            },
+            {
+              "text": "Payment plan",
+              "kind": "text"
+            },
+            {
+              "text": "Send me this payment plan",
+              "kind": "text"
+            },
+            {
+              "text": "Payment plan on its way",
+              "kind": "text"
+            },
+            {
+              "text": "Waitlist",
+              "kind": "text"
+            },
+            {
+              "text": "Join the waitlist",
+              "kind": "text"
+            },
+            {
+              "text": "You are on the waitlist",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Quick view › Enquiry error",
+          "texts": [
+            {
+              "text": "Add your name and a reachable number.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Quick view › Sheet",
+          "texts": [
+            {
+              "text": "Switch between floors",
+              "kind": "text"
+            },
+            {
+              "text": "Unit layout",
+              "kind": "text"
+            },
+            {
+              "text": "Properties",
+              "kind": "text"
+            },
+            {
+              "text": "✓ Comparing",
+              "kind": "text"
+            },
+            {
+              "text": "+ Compare",
+              "kind": "text"
+            },
+            {
+              "text": "Available",
+              "kind": "text"
+            },
+            {
+              "text": "On request",
+              "kind": "text"
+            },
+            {
+              "text": "Title",
+              "kind": "text"
+            },
+            {
+              "text": "Verified",
+              "kind": "text"
+            },
+            {
+              "text": "Floor plan",
+              "kind": "label"
+            },
+            {
+              "text": "Plan:",
+              "kind": "text"
+            },
+            {
+              "text": "Area:",
+              "kind": "text"
+            },
+            {
+              "text": "From:",
+              "kind": "text"
+            },
+            {
+              "text": "Approved plans are shared during verification.",
+              "kind": "text"
+            },
+            {
+              "text": "Indicative layout — approved plans are shared during verification.",
+              "kind": "text"
+            },
+            {
+              "text": "Enquire about this plan",
+              "kind": "text"
+            },
+            {
+              "text": "Verification",
+              "kind": "text"
+            },
+            {
+              "text": "Title deed checked",
+              "kind": "text"
+            },
+            {
+              "text": "Permit & plans matched",
+              "kind": "text"
+            },
+            {
+              "text": "Encumbrance check",
+              "kind": "text"
+            },
+            {
+              "text": "Open the full property page →",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Quick view › Enquiry",
+          "texts": [
+            {
+              "text": "Your advisor will contact you on WhatsApp shortly.",
+              "kind": "text"
+            },
+            {
+              "text": "Send another request",
+              "kind": "text"
+            },
+            {
+              "text": "Interested in this home?",
+              "kind": "text"
+            },
+            {
+              "text": "Choose an action",
+              "kind": "label"
+            },
+            {
+              "text": "Viewing day",
+              "kind": "label"
+            },
+            {
+              "text": "Full name",
+              "kind": "text"
+            },
+            {
+              "text": "Phone / WhatsApp",
+              "kind": "text"
+            },
+            {
+              "text": "Attached:",
+              "kind": "text"
+            },
+            {
+              "text": "WhatsApp an advisor",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Results › Results",
+          "texts": [
+            {
+              "text": "Can't find it? Tell us what you need →",
+              "kind": "text"
+            },
+            {
+              "text": "Active filters",
+              "kind": "label"
+            },
+            {
+              "text": "Map of matching homes",
+              "kind": "label"
+            },
+            {
+              "text": "Show more homes",
+              "kind": "text"
+            },
+            {
+              "text": "No listed homes match all of that — yet.",
+              "kind": "text"
+            },
+            {
+              "text": "Some units are sold before they reach the website. Send us this search and an advisor will reply with matching homes, including off-market and upcoming units.",
+              "kind": "text"
+            },
+            {
+              "text": "Send me matches",
+              "kind": "text"
+            },
+            {
+              "text": "Clear filters",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Save search › Contact error",
+          "texts": [
+            {
+              "text": "Enter a WhatsApp number or email.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Save search › Dialog",
+          "texts": [
+            {
+              "text": "Save this search",
+              "kind": "label"
+            },
+            {
+              "text": "Get new matches first",
+              "kind": "text"
+            },
+            {
+              "text": "Search:",
+              "kind": "text"
+            },
+            {
+              "text": "WhatsApp number or email *",
+              "kind": "text"
+            },
+            {
+              "text": "+251 9X XXX XXXX or you@example.com",
+              "kind": "hint"
+            },
+            {
+              "text": "How often",
+              "kind": "label"
+            },
+            {
+              "text": "Save search & notify me",
+              "kind": "text"
+            },
+            {
+              "text": "You can stop alerts any time. Your search is shared only with your advisor.",
+              "kind": "text"
+            },
+            {
+              "text": "Search saved.",
+              "kind": "text"
+            },
+            {
+              "text": "Done",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Page › Generate metadata",
+          "texts": [
+            {
+              "text": "Find a property",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Page › Properties page",
+          "texts": [
+            {
+              "text": "Property search · live inventory",
+              "kind": "text"
+            },
+            {
+              "text": "Find your place in Addis Ababa.",
+              "kind": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "property",
+      "label": "Property page",
+      "groups": [
+        {
+          "name": "Enquiry › Modes",
+          "texts": [
+            {
+              "text": "Request info",
+              "kind": "text"
+            },
+            {
+              "text": "Send enquiry",
+              "kind": "text"
+            },
+            {
+              "text": "Enquiry received",
+              "kind": "text"
+            },
+            {
+              "text": "Book viewing",
+              "kind": "text"
+            },
+            {
+              "text": "Confirm viewing",
+              "kind": "text"
+            },
+            {
+              "text": "Viewing requested",
+              "kind": "text"
+            },
+            {
+              "text": "Brochure",
+              "kind": "text"
+            },
+            {
+              "text": "Send me the brochure",
+              "kind": "text"
+            },
+            {
+              "text": "Brochure on its way",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Enquiry › Enquiry error",
+          "texts": [
+            {
+              "text": "Add your name and a reachable number.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Enquiry › Enquiry",
+          "texts": [
+            {
+              "text": "Done",
+              "kind": "text"
+            },
+            {
+              "text": "Choose an action",
+              "kind": "label"
+            },
+            {
+              "text": "Pick a day",
+              "kind": "text"
+            },
+            {
+              "text": "Time",
+              "kind": "text"
+            },
+            {
+              "text": "GS",
+              "kind": "text"
+            },
+            {
+              "text": "Floor plans, finishes, payment plans · PDF",
+              "kind": "text"
+            },
+            {
+              "text": "Full name",
+              "kind": "text"
+            },
+            {
+              "text": "Your name",
+              "kind": "hint"
+            },
+            {
+              "text": "Phone / WhatsApp",
+              "kind": "text"
+            },
+            {
+              "text": "+251 9X XXX XXXX",
+              "kind": "hint"
+            },
+            {
+              "text": "WhatsApp",
+              "kind": "text"
+            },
+            {
+              "text": "Call",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Enquiry › Done text",
+          "texts": [
+            {
+              "text": "Check WhatsApp for your PDF.",
+              "kind": "text"
+            },
+            {
+              "text": "Your advisor will contact you shortly.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Gallery › Gallery",
+          "texts": [
+            {
+              "text": "Gallery",
+              "kind": "label"
+            },
+            {
+              "text": "Video",
+              "kind": "text"
+            },
+            {
+              "text": "360° tour",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Loan › Loan calculator",
+          "texts": [
+            {
+              "text": "Loan calculator",
+              "kind": "text"
+            },
+            {
+              "text": "Down payment",
+              "kind": "text"
+            },
+            {
+              "text": "Loan",
+              "kind": "text"
+            },
+            {
+              "text": "Monthly installment",
+              "kind": "text"
+            },
+            {
+              "text": "Interest in all",
+              "kind": "text"
+            },
+            {
+              "text": "Total to pay",
+              "kind": "text"
+            },
+            {
+              "text": "Download the schedule (Excel)",
+              "kind": "text"
+            },
+            {
+              "text": "Download as CSV",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Save share › Save share",
+          "texts": [
+            {
+              "text": "Save to favourites",
+              "kind": "label"
+            },
+            {
+              "text": "Share this property",
+              "kind": "label"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Overview",
+          "texts": [
+            {
+              "text": "Overview",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Location",
+          "texts": [
+            {
+              "text": "Location",
+              "kind": "text"
+            },
+            {
+              "text": "Approximate drive times outside peak hours.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Verification",
+          "texts": [
+            {
+              "text": "Title deed verified",
+              "kind": "text"
+            },
+            {
+              "text": "Building permit & approved plans",
+              "kind": "text"
+            },
+            {
+              "text": "Occupancy & utilities connected",
+              "kind": "text"
+            },
+            {
+              "text": "Electricity, water and backup power in service",
+              "kind": "text"
+            },
+            {
+              "text": "Verification status",
+              "kind": "text"
+            },
+            {
+              "text": "Request the verification summary →",
+              "kind": "text"
+            },
+            {
+              "text": "Your contract review",
+              "kind": "text"
+            },
+            {
+              "text": "Shared after reservation — review with your own lawyer if you wish",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Advisor card",
+          "texts": [
+            {
+              "text": "[A]",
+              "kind": "text"
+            },
+            {
+              "text": "[Advisor name]",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Related",
+          "texts": [
+            {
+              "text": "You may also like",
+              "kind": "text"
+            },
+            {
+              "text": "Related properties & projects",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Unit islands › Key facts",
+          "texts": [
+            {
+              "text": "Bedrooms",
+              "kind": "text"
+            },
+            {
+              "text": "Bathrooms",
+              "kind": "text"
+            },
+            {
+              "text": "Size",
+              "kind": "text"
+            },
+            {
+              "text": "Floor",
+              "kind": "text"
+            },
+            {
+              "text": "Parking",
+              "kind": "text"
+            },
+            {
+              "text": "Title",
+              "kind": "text"
+            },
+            {
+              "text": "Verified",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Unit islands › Unit picker",
+          "texts": [
+            {
+              "text": "Choose a unit type",
+              "kind": "text"
+            },
+            {
+              "text": "Availability updates live from inventory",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Unit islands › Floor plans",
+          "texts": [
+            {
+              "text": "Download plan (PDF)",
+              "kind": "text"
+            },
+            {
+              "text": "Choose a floor plan",
+              "kind": "label"
+            },
+            {
+              "text": "Approved plans are shared during the verification step.",
+              "kind": "text"
+            },
+            {
+              "text": "Indicative layout. Approved plans are shared during the verification step.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Page › Property page",
+          "texts": [
+            {
+              "text": "Breadcrumb",
+              "kind": "label"
+            },
+            {
+              "text": "Home",
+              "kind": "text"
+            },
+            {
+              "text": "Properties",
+              "kind": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "label": "Projects",
+      "groups": [
+        {
+          "name": "Compare › Compare tray",
+          "texts": [
+            {
+              "text": "Projects to compare",
+              "kind": "label"
+            },
+            {
+              "text": "Add one more",
+              "kind": "text"
+            },
+            {
+              "text": "Compare now",
+              "kind": "text"
+            },
+            {
+              "text": "Clear comparison",
+              "kind": "label"
+            }
+          ]
+        },
+        {
+          "name": "Compare › Table",
+          "texts": [
+            {
+              "text": "Compare projects",
+              "kind": "label"
+            },
+            {
+              "text": "Close",
+              "kind": "label"
+            },
+            {
+              "text": "Explore",
+              "kind": "text"
+            },
+            {
+              "text": "★ marks the best value in each row. Prices are starting prices for available units.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Filter bar › Handovers",
+          "texts": [
+            {
+              "text": "Any handover",
+              "kind": "text"
+            },
+            {
+              "text": "Ready now",
+              "kind": "text"
+            },
+            {
+              "text": "Handover 2027",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Filter bar › Prices",
+          "texts": [
+            {
+              "text": "Any starting price",
+              "kind": "text"
+            },
+            {
+              "text": "From under 10M",
+              "kind": "text"
+            },
+            {
+              "text": "From under 20M",
+              "kind": "text"
+            },
+            {
+              "text": "From under 30M",
+              "kind": "text"
+            },
+            {
+              "text": "From under 60M",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Filter bar › Sorts",
+          "texts": [
+            {
+              "text": "Featured",
+              "kind": "text"
+            },
+            {
+              "text": "Handover: soonest",
+              "kind": "text"
+            },
+            {
+              "text": "Starting price: lowest",
+              "kind": "text"
+            },
+            {
+              "text": "Most units available",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Filter bar › Views",
+          "texts": [
+            {
+              "text": "Grid",
+              "kind": "text"
+            },
+            {
+              "text": "List",
+              "kind": "text"
+            },
+            {
+              "text": "Map",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Filter bar › Filter bar",
+          "texts": [
+            {
+              "text": "Filter projects",
+              "kind": "label"
+            },
+            {
+              "text": "Location",
+              "kind": "text"
+            },
+            {
+              "text": "All areas",
+              "kind": "text"
+            },
+            {
+              "text": "Project type",
+              "kind": "text"
+            },
+            {
+              "text": "All types",
+              "kind": "text"
+            },
+            {
+              "text": "Handover",
+              "kind": "text"
+            },
+            {
+              "text": "Starting price",
+              "kind": "text"
+            },
+            {
+              "text": "More filters",
+              "kind": "text"
+            },
+            {
+              "text": "Sort",
+              "kind": "text"
+            },
+            {
+              "text": "View",
+              "kind": "label"
+            },
+            {
+              "text": "Unit types in the project",
+              "kind": "text"
+            },
+            {
+              "text": "Buying options",
+              "kind": "text"
+            },
+            {
+              "text": "Pay during construction",
+              "kind": "text"
+            },
+            {
+              "text": "Has units available",
+              "kind": "text"
+            },
+            {
+              "text": "Clear all",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Launch list › Areas",
+          "texts": [
+            {
+              "text": "Bole",
+              "kind": "text"
+            },
+            {
+              "text": "Summit",
+              "kind": "text"
+            },
+            {
+              "text": "Sarbet",
+              "kind": "text"
+            },
+            {
+              "text": "Ayat",
+              "kind": "text"
+            },
+            {
+              "text": "Lebu",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Launch list › Launch error",
+          "texts": [
+            {
+              "text": "Add your name and a WhatsApp number or email.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Launch list › Launch list",
+          "texts": [
+            {
+              "text": "Full name *",
+              "kind": "text"
+            },
+            {
+              "text": "Your name",
+              "kind": "hint"
+            },
+            {
+              "text": "WhatsApp or email *",
+              "kind": "text"
+            },
+            {
+              "text": "+251 9X XXX XXXX",
+              "kind": "hint"
+            },
+            {
+              "text": "Areas you like",
+              "kind": "label"
+            },
+            {
+              "text": "Home types",
+              "kind": "label"
+            },
+            {
+              "text": "We only message you about launches. Stop any time.",
+              "kind": "text"
+            },
+            {
+              "text": "Join the launch list",
+              "kind": "text"
+            },
+            {
+              "text": "You are on the launch list.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project card › Project card",
+          "texts": [
+            {
+              "text": "Compare",
+              "kind": "text"
+            },
+            {
+              "text": "Construction progress",
+              "kind": "label"
+            },
+            {
+              "text": "From",
+              "kind": "text"
+            },
+            {
+              "text": "Units left",
+              "kind": "text"
+            },
+            {
+              "text": "Explore project",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Results › Results",
+          "texts": [
+            {
+              "text": "See our delivery record →",
+              "kind": "text"
+            },
+            {
+              "text": "Active filters",
+              "kind": "label"
+            },
+            {
+              "text": "Map of projects",
+              "kind": "label"
+            },
+            {
+              "text": "Show more projects",
+              "kind": "text"
+            },
+            {
+              "text": "You have not saved any projects yet.",
+              "kind": "text"
+            },
+            {
+              "text": "No current project matches all of that.",
+              "kind": "text"
+            },
+            {
+              "text": "Tap the heart on any project to keep it here. Saved projects stay on this device, and you can ask for monthly construction updates on each one.",
+              "kind": "text"
+            },
+            {
+              "text": "New projects launch every year. Join the launch list with these preferences and you will hear first when one fits.",
+              "kind": "text"
+            },
+            {
+              "text": "Clear filters",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Status tabs › Status tabs",
+          "texts": [
+            {
+              "text": "Project status",
+              "kind": "label"
+            }
+          ]
+        },
+        {
+          "name": "Page › Lead",
+          "texts": [
+            {
+              "text": "from finished residences you can walk through today to new launches you can reserve at early-bird prices.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Page › Generate metadata",
+          "texts": [
+            {
+              "text": "Projects",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Page › Projects page",
+          "texts": [
+            {
+              "text": "Our developments",
+              "kind": "text"
+            },
+            {
+              "text": "Built in Addis Ababa. Delivered as promised.",
+              "kind": "text"
+            },
+            {
+              "text": "Projects delivered",
+              "kind": "text"
+            },
+            {
+              "text": "Homes handed over",
+              "kind": "text"
+            },
+            {
+              "text": "Under construction",
+              "kind": "text"
+            },
+            {
+              "text": "Handed over on time",
+              "kind": "text"
+            },
+            {
+              "text": "Launch countdown",
+              "kind": "label"
+            },
+            {
+              "text": "Days to launch",
+              "kind": "text"
+            },
+            {
+              "text": "On the list",
+              "kind": "text"
+            },
+            {
+              "text": "Early-bird",
+              "kind": "text"
+            },
+            {
+              "text": "Track record",
+              "kind": "text"
+            },
+            {
+              "text": "Every handover, on the date we promised.",
+              "kind": "text"
+            },
+            {
+              "text": "The handover date in your contract is the date in this table. Visit any completed project with an advisor before you decide.",
+              "kind": "text"
+            },
+            {
+              "text": "Project",
+              "kind": "text"
+            },
+            {
+              "text": "Area",
+              "kind": "text"
+            },
+            {
+              "text": "Units",
+              "kind": "text"
+            },
+            {
+              "text": "Promised",
+              "kind": "text"
+            },
+            {
+              "text": "Handed over",
+              "kind": "text"
+            },
+            {
+              "text": "Result",
+              "kind": "text"
+            },
+            {
+              "text": "View →",
+              "kind": "text"
+            },
+            {
+              "text": "Launch list",
+              "kind": "text"
+            },
+            {
+              "text": "Hear about new projects before they go public.",
+              "kind": "text"
+            },
+            {
+              "text": "Launch-list members see plans and prices first, choose floors and views before public release and get early-bird pricing.",
+              "kind": "text"
+            },
+            {
+              "text": "Plans and prices up to 30 days before launch",
+              "kind": "text"
+            },
+            {
+              "text": "First choice of floors, views and corner units",
+              "kind": "text"
+            },
+            {
+              "text": "WhatsApp or email — whichever you prefer",
+              "kind": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "project",
+      "label": "Project page",
+      "groups": [
+        {
+          "name": "Contact forms › Contact error",
+          "texts": [
+            {
+              "text": "Enter a WhatsApp number or email.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Contact forms › Placeholder",
+          "texts": [
+            {
+              "text": "+251 9X XXX XXXX or you@example.com",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Contact forms › Follow updates",
+          "texts": [
+            {
+              "text": "Get monthly site photos and progress on WhatsApp",
+              "kind": "text"
+            },
+            {
+              "text": "Send me updates",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Contact forms › Brochure form",
+          "texts": [
+            {
+              "text": "Brochure sent. An advisor will follow up in case you have questions. Reference",
+              "kind": "text"
+            },
+            {
+              "text": "WhatsApp or email *",
+              "kind": "text"
+            },
+            {
+              "text": "Send me the brochure",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Enquiry › Enquiry error",
+          "texts": [
+            {
+              "text": "Add your name and a reachable number.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Enquiry › Enquiry",
+          "texts": [
+            {
+              "text": "Send another request",
+              "kind": "text"
+            },
+            {
+              "text": "Choose an action",
+              "kind": "label"
+            },
+            {
+              "text": "Pick a day",
+              "kind": "label"
+            },
+            {
+              "text": "Unit type",
+              "kind": "label"
+            },
+            {
+              "text": "Full name",
+              "kind": "text"
+            },
+            {
+              "text": "Your name",
+              "kind": "hint"
+            },
+            {
+              "text": "Phone / WhatsApp",
+              "kind": "text"
+            },
+            {
+              "text": "+251 9X XXX XXXX",
+              "kind": "hint"
+            },
+            {
+              "text": "Attached:",
+              "kind": "text"
+            },
+            {
+              "text": "WhatsApp an advisor",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Hero",
+          "texts": [
+            {
+              "text": "From",
+              "kind": "text"
+            },
+            {
+              "text": "Units left",
+              "kind": "text"
+            },
+            {
+              "text": "Progress",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Overview pane",
+          "texts": [
+            {
+              "text": "Overview",
+              "kind": "text"
+            },
+            {
+              "text": "Amenities",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Construction pane",
+          "texts": [
+            {
+              "text": "Construction",
+              "kind": "text"
+            },
+            {
+              "text": "Overall progress",
+              "kind": "text"
+            },
+            {
+              "text": "Overall construction progress",
+              "kind": "label"
+            },
+            {
+              "text": "Site updates",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Location pane",
+          "texts": [
+            {
+              "text": "Location",
+              "kind": "text"
+            },
+            {
+              "text": "The exact plot location is shared when you book a site visit. Drive times are typical off-peak estimates.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Brochure pane",
+          "texts": [
+            {
+              "text": "Galaxy Star · Brochure 2027",
+              "kind": "text"
+            },
+            {
+              "text": "Brochure",
+              "kind": "text"
+            },
+            {
+              "text": "Specifications, finishes and site plan",
+              "kind": "text"
+            },
+            {
+              "text": "Payment plans in ETB and USD",
+              "kind": "text"
+            },
+            {
+              "text": "Construction timeline and handover terms",
+              "kind": "text"
+            },
+            {
+              "text": "PDF · 24 pages · sent instantly",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Similar",
+          "texts": [
+            {
+              "text": "You might also like",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Sales gallery",
+          "texts": [
+            {
+              "text": "Sales gallery",
+              "kind": "text"
+            },
+            {
+              "text": "Show apartments and material samples on site.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Tabs › View tabs",
+          "texts": [
+            {
+              "text": "Project sections",
+              "kind": "label"
+            }
+          ]
+        },
+        {
+          "name": "Unit panes › Units pane",
+          "texts": [
+            {
+              "text": "Units & floor plans",
+              "kind": "text"
+            },
+            {
+              "text": "Choose a unit type to see its floor plan, size and starting price.",
+              "kind": "text"
+            },
+            {
+              "text": "Switch between floors",
+              "kind": "text"
+            },
+            {
+              "text": "Single level",
+              "kind": "text"
+            },
+            {
+              "text": "Floor",
+              "kind": "label"
+            },
+            {
+              "text": "Size:",
+              "kind": "text"
+            },
+            {
+              "text": "Available:",
+              "kind": "text"
+            },
+            {
+              "text": "From:",
+              "kind": "text"
+            },
+            {
+              "text": "Indicative layout. Approved plans are shared during verification.",
+              "kind": "text"
+            },
+            {
+              "text": "See payment plan",
+              "kind": "text"
+            },
+            {
+              "text": "Enquire about this unit",
+              "kind": "text"
+            },
+            {
+              "text": "See individual homes for sale on the Properties page →",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Unit panes › Payment pane",
+          "texts": [
+            {
+              "text": "Payment plan",
+              "kind": "text"
+            },
+            {
+              "text": "Currency",
+              "kind": "label"
+            },
+            {
+              "text": "Milestone",
+              "kind": "text"
+            },
+            {
+              "text": "When",
+              "kind": "text"
+            },
+            {
+              "text": "Amount",
+              "kind": "text"
+            },
+            {
+              "text": "The schedule is written into your sale contract.",
+              "kind": "text"
+            },
+            {
+              "text": "Diaspora buyers can pay in USD from abroad.",
+              "kind": "text"
+            },
+            {
+              "text": "No interest on installments during construction.",
+              "kind": "text"
+            },
+            {
+              "text": "Send me this payment plan",
+              "kind": "text"
+            },
+            {
+              "text": "Buying from abroad?",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "View bar › View bar",
+          "texts": [
+            {
+              "text": "Back to all projects",
+              "kind": "label"
+            },
+            {
+              "text": "✓ In comparison",
+              "kind": "text"
+            },
+            {
+              "text": "+ Compare",
+              "kind": "text"
+            },
+            {
+              "text": "Close project",
+              "kind": "label"
+            }
+          ]
+        },
+        {
+          "name": "Page › Project page",
+          "texts": [
+            {
+              "text": "Enquire about this project",
+              "kind": "label"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diaspora",
+      "label": "Diaspora & Investment",
+      "groups": [
+        {
+          "name": "Booker › Missing",
+          "texts": [
+            {
+              "text": "Add your name and WhatsApp number so your advisor can confirm.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Booker › Booker",
+          "texts": [
+            {
+              "text": "Pick a time.",
+              "kind": "text"
+            },
+            {
+              "text": "Where are you?",
+              "kind": "text"
+            },
+            {
+              "text": "Call on",
+              "kind": "text"
+            },
+            {
+              "text": "Day",
+              "kind": "text"
+            },
+            {
+              "text": "Full name *",
+              "kind": "text"
+            },
+            {
+              "text": "Your name",
+              "kind": "hint"
+            },
+            {
+              "text": "WhatsApp number *",
+              "kind": "text"
+            },
+            {
+              "text": "Email",
+              "kind": "text"
+            },
+            {
+              "text": "you@example.com",
+              "kind": "hint"
+            },
+            {
+              "text": "Budget",
+              "kind": "text"
+            },
+            {
+              "text": "Book consultation",
+              "kind": "text"
+            },
+            {
+              "text": "You are booked.",
+              "kind": "text"
+            },
+            {
+              "text": "Change booking",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Journey › Journey steps",
+          "texts": [
+            {
+              "text": "Buying journey steps",
+              "kind": "label"
+            },
+            {
+              "text": "You receive",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Cities",
+          "texts": [
+            {
+              "text": "Washington DC",
+              "kind": "text"
+            },
+            {
+              "text": "Toronto",
+              "kind": "text"
+            },
+            {
+              "text": "London",
+              "kind": "text"
+            },
+            {
+              "text": "Frankfurt",
+              "kind": "text"
+            },
+            {
+              "text": "Stockholm",
+              "kind": "text"
+            },
+            {
+              "text": "Dubai",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Hero",
+          "texts": [
+            {
+              "text": "Diaspora & investment",
+              "kind": "text"
+            },
+            {
+              "text": "Own in Addis.",
+              "kind": "text"
+            },
+            {
+              "text": "From anywhere.",
+              "kind": "text"
+            },
+            {
+              "text": "Shortlist, tour, reserve and verify a home in Addis Ababa without booking a flight. A dedicated diaspora advisor works in your time zone and keeps every document on record.",
+              "kind": "text"
+            },
+            {
+              "text": "Book a virtual consultation",
+              "kind": "text"
+            },
+            {
+              "text": "WhatsApp the diaspora desk",
+              "kind": "text"
+            },
+            {
+              "text": "Download the diaspora buyer's guide (PDF)",
+              "kind": "text"
+            },
+            {
+              "text": "Addis Ababa",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Journey",
+          "texts": [
+            {
+              "text": "The buying journey",
+              "kind": "text"
+            },
+            {
+              "text": "Six steps from shortlist to keys — all of them possible from abroad.",
+              "kind": "text"
+            },
+            {
+              "text": "Select a step to see exactly what happens and what you receive.",
+              "kind": "text"
+            },
+            {
+              "text": "Documents you may need",
+              "kind": "text"
+            },
+            {
+              "text": "Requirements depend on your citizenship and how you buy. Our documentation team confirms your exact list during the consultation.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Book",
+          "texts": [
+            {
+              "text": "Virtual consultation",
+              "kind": "text"
+            },
+            {
+              "text": "30 minutes with your advisor, at a time that suits you.",
+              "kind": "text"
+            },
+            {
+              "text": "Pick your city and we show every slot in your local time and in Addis Ababa time. You get a calendar invite and a WhatsApp reminder.",
+              "kind": "text"
+            },
+            {
+              "text": "Diaspora desk · video calls in your time zone",
+              "kind": "text"
+            },
+            {
+              "text": "In the call we cover",
+              "kind": "text"
+            },
+            {
+              "text": "Your budget and timeline · shortlisted homes on video · payment plans in ETB or USD · documents for your situation · next steps to reserve.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Handover",
+          "texts": [
+            {
+              "text": "Handover",
+              "kind": "text"
+            },
+            {
+              "text": "Keys handed to you — or to the person you trust.",
+              "kind": "text"
+            },
+            {
+              "text": "Registration, documents and keys are completed together, in person or through your representative with power of attorney.",
+              "kind": "text"
+            },
+            {
+              "text": "Plan my purchase",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Paths",
+          "texts": [
+            {
+              "text": "Investment paths",
+              "kind": "text"
+            },
+            {
+              "text": "Buy for family, for income, or for business.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Faq",
+          "texts": [
+            {
+              "text": "Questions",
+              "kind": "text"
+            },
+            {
+              "text": "Buying from abroad, answered.",
+              "kind": "text"
+            },
+            {
+              "text": "Read the full diaspora checklist →",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Desk banner",
+          "texts": [
+            {
+              "text": "Talk to the diaspora desk today.",
+              "kind": "text"
+            },
+            {
+              "text": "WhatsApp us",
+              "kind": "text"
+            },
+            {
+              "text": "Book a consultation",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Page › Generate metadata",
+          "texts": [
+            {
+              "text": "Diaspora & Investment",
+              "kind": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "insights",
+      "label": "Insights",
+      "groups": [
+        {
+          "name": "Hero search › Hero search",
+          "texts": [
+            {
+              "text": "Search articles",
+              "kind": "text"
+            },
+            {
+              "text": "Search title deed, diaspora, payment plan…",
+              "kind": "hint"
+            },
+            {
+              "text": "Search",
+              "kind": "text"
+            },
+            {
+              "text": "Category",
+              "kind": "label"
+            }
+          ]
+        },
+        {
+          "name": "Media kit › Email error",
+          "texts": [
+            {
+              "text": "Enter a work email.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Media kit › Media kit",
+          "texts": [
+            {
+              "text": "Media kit",
+              "kind": "text"
+            },
+            {
+              "text": "Logos, approved project photography, the company fact sheet and leadership bios.",
+              "kind": "text"
+            },
+            {
+              "text": "Media kit link sent. It is valid for 7 days.",
+              "kind": "text"
+            },
+            {
+              "text": "Work email *",
+              "kind": "text"
+            },
+            {
+              "text": "you@publication.com",
+              "kind": "hint"
+            },
+            {
+              "text": "Send me the media kit",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Monthly brief › Brief contact error",
+          "texts": [
+            {
+              "text": "Enter an email or WhatsApp number.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Monthly brief › Monthly brief",
+          "texts": [
+            {
+              "text": "Email or WhatsApp *",
+              "kind": "text"
+            },
+            {
+              "text": "you@example.com or +251 9X XXX XXXX",
+              "kind": "hint"
+            },
+            {
+              "text": "Topics",
+              "kind": "label"
+            },
+            {
+              "text": "How often",
+              "kind": "label"
+            },
+            {
+              "text": "Unsubscribe any time.",
+              "kind": "text"
+            },
+            {
+              "text": "Subscribe",
+              "kind": "text"
+            },
+            {
+              "text": "You are subscribed.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Results › Results",
+          "texts": [
+            {
+              "text": "Clear filters",
+              "kind": "text"
+            },
+            {
+              "text": "Sort",
+              "kind": "text"
+            },
+            {
+              "text": "Latest first",
+              "kind": "text"
+            },
+            {
+              "text": "Most read",
+              "kind": "text"
+            },
+            {
+              "text": "Load more",
+              "kind": "text"
+            },
+            {
+              "text": "Nothing on that yet.",
+              "kind": "text"
+            },
+            {
+              "text": "Ask an advisor directly, or subscribe and we will cover it in an upcoming brief.",
+              "kind": "text"
+            },
+            {
+              "text": "Show all articles",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Page › Description",
+          "texts": [
+            {
+              "text": "Straight answers to the questions buyers ask, quarterly market reviews and official announcements from Galaxy Star.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Page › Generate metadata",
+          "texts": [
+            {
+              "text": "Insights & newsroom",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Page › Insights page",
+          "texts": [
+            {
+              "text": "Market news, buyer guides and company releases.",
+              "kind": "text"
+            },
+            {
+              "text": "Read the report",
+              "kind": "text"
+            },
+            {
+              "text": "Get it monthly",
+              "kind": "text"
+            },
+            {
+              "text": "Press room",
+              "kind": "text"
+            },
+            {
+              "text": "Official releases.",
+              "kind": "text"
+            },
+            {
+              "text": "Read",
+              "kind": "text"
+            },
+            {
+              "text": "Media contact",
+              "kind": "text"
+            },
+            {
+              "text": "Monthly brief",
+              "kind": "text"
+            },
+            {
+              "text": "The Addis Ababa property market, once a month.",
+              "kind": "text"
+            },
+            {
+              "text": "Prices and demand by neighbourhood, new launches before they go public, and one practical buyer guide. No spam.",
+              "kind": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "article",
+      "label": "Article page",
+      "groups": [
+        {
+          "name": "Aside brief › Aside brief",
+          "texts": [
+            {
+              "text": "✓ Subscribed",
+              "kind": "text"
+            },
+            {
+              "text": "Email or WhatsApp",
+              "kind": "text"
+            },
+            {
+              "text": "Subscribe",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Reader bar",
+          "texts": [
+            {
+              "text": "Back to insights",
+              "kind": "label"
+            },
+            {
+              "text": "Share on WhatsApp",
+              "kind": "label"
+            },
+            {
+              "text": "Share on LinkedIn",
+              "kind": "label"
+            },
+            {
+              "text": "Close article",
+              "kind": "label"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Reader aside",
+          "texts": [
+            {
+              "text": "Next steps",
+              "kind": "label"
+            },
+            {
+              "text": "Have a question about this?",
+              "kind": "text"
+            },
+            {
+              "text": "An advisor can walk you through it on WhatsApp or at the sales gallery.",
+              "kind": "text"
+            },
+            {
+              "text": "Talk to an advisor",
+              "kind": "text"
+            },
+            {
+              "text": "Get the monthly brief",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Keep reading",
+          "texts": [
+            {
+              "text": "Keep reading",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Share › Copy link button",
+          "texts": [
+            {
+              "text": "✓ Link copied",
+              "kind": "text"
+            },
+            {
+              "text": "Copy link",
+              "kind": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "label": "About us",
+      "groups": [
+        {
+          "name": "Careers › Apply button",
+          "texts": [
+            {
+              "text": "Apply",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Careers › Open application button",
+          "texts": [
+            {
+              "text": "Send an open application →",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Careers › Missing",
+          "texts": [
+            {
+              "text": "Add your name and an email or phone number.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Careers › Dialog",
+          "texts": [
+            {
+              "text": "Close",
+              "kind": "label"
+            },
+            {
+              "text": "Full name *",
+              "kind": "text"
+            },
+            {
+              "text": "Your name",
+              "kind": "hint"
+            },
+            {
+              "text": "Email or phone *",
+              "kind": "text"
+            },
+            {
+              "text": "you@example.com",
+              "kind": "hint"
+            },
+            {
+              "text": "Link to CV or LinkedIn",
+              "kind": "text"
+            },
+            {
+              "text": "https://",
+              "kind": "hint"
+            },
+            {
+              "text": "Send application",
+              "kind": "text"
+            },
+            {
+              "text": "Application received.",
+              "kind": "text"
+            },
+            {
+              "text": "Our people team replies within five working days.",
+              "kind": "text"
+            },
+            {
+              "text": "Done",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Meeting form › Missing",
+          "texts": [
+            {
+              "text": "Add your name and a reachable number.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Meeting form › Meeting form",
+          "texts": [
+            {
+              "text": "Pick a day.",
+              "kind": "text"
+            },
+            {
+              "text": "Book a meeting",
+              "kind": "text"
+            },
+            {
+              "text": "Topic",
+              "kind": "label"
+            },
+            {
+              "text": "What would you like to discuss?",
+              "kind": "text"
+            },
+            {
+              "text": "Meeting type",
+              "kind": "label"
+            },
+            {
+              "text": "Day",
+              "kind": "label"
+            },
+            {
+              "text": "Phone / WhatsApp *",
+              "kind": "text"
+            },
+            {
+              "text": "+251 9X XXX XXXX",
+              "kind": "hint"
+            },
+            {
+              "text": "Request meeting",
+              "kind": "text"
+            },
+            {
+              "text": "Source: About page · your request goes straight to an advisor.",
+              "kind": "text"
+            },
+            {
+              "text": "Meeting requested.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Hero",
+          "texts": [
+            {
+              "text": "About Galaxy Star",
+              "kind": "text"
+            },
+            {
+              "text": "We build homes Addis Ababa can trust.",
+              "kind": "text"
+            },
+            {
+              "text": "See our projects",
+              "kind": "text"
+            },
+            {
+              "text": "Read our story",
+              "kind": "text"
+            },
+            {
+              "text": "Founded in Addis Ababa",
+              "kind": "text"
+            },
+            {
+              "text": "Projects delivered",
+              "kind": "text"
+            },
+            {
+              "text": "Homes handed over",
+              "kind": "text"
+            },
+            {
+              "text": "Handed over on time",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Story",
+          "texts": [
+            {
+              "text": "Our story",
+              "kind": "text"
+            },
+            {
+              "text": "Started with one building and one promise.",
+              "kind": "text"
+            },
+            {
+              "text": "Galaxy Star was founded by people who had watched friends and family lose savings to unfinished buildings and unclear titles. The rule from the first day: never sell a home we cannot prove we own, and never promise a date we cannot keep.",
+              "kind": "text"
+            },
+            {
+              "text": "Milestones",
+              "kind": "text"
+            },
+            {
+              "text": "Select a year",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Values",
+          "texts": [
+            {
+              "text": "Mission & values",
+              "kind": "text"
+            },
+            {
+              "text": "What we stand for.",
+              "kind": "text"
+            },
+            {
+              "text": "Mission",
+              "kind": "text"
+            },
+            {
+              "text": "Make buying a home in Addis Ababa safe, clear and on time.",
+              "kind": "text"
+            },
+            {
+              "text": "For first-time buyers, growing families and Ethiopians abroad.",
+              "kind": "text"
+            },
+            {
+              "text": "Vision",
+              "kind": "text"
+            },
+            {
+              "text": "To be the developer Ethiopian families, at home and abroad, trust first.",
+              "kind": "text"
+            },
+            {
+              "text": "Measured by referrals, repeat buyers and handovers kept.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Team",
+          "texts": [
+            {
+              "text": "Leadership",
+              "kind": "text"
+            },
+            {
+              "text": "The people accountable to you.",
+              "kind": "label"
+            },
+            {
+              "text": "Each leader owns a promise we make to buyers, from title checks to handover day. Names, photos and bios are published from the CMS.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Process",
+          "texts": [
+            {
+              "text": "How we build",
+              "kind": "text"
+            },
+            {
+              "text": "Seven steps from title to keys.",
+              "kind": "label"
+            },
+            {
+              "text": "Follow a project under construction",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Careers",
+          "texts": [
+            {
+              "text": "Careers",
+              "kind": "text"
+            },
+            {
+              "text": "Build what Addis Ababa lives in.",
+              "kind": "label"
+            },
+            {
+              "text": "We hire engineers, advisors and storytellers who care about getting the details right for buyers.",
+              "kind": "text"
+            },
+            {
+              "text": "Don't see your role?",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Sections › Visit",
+          "texts": [
+            {
+              "text": "Visit us",
+              "kind": "text"
+            },
+            {
+              "text": "Meet us at the sales gallery.",
+              "kind": "text"
+            },
+            {
+              "text": "See show apartments, material samples and live construction feeds. Or book a video call from anywhere.",
+              "kind": "text"
+            },
+            {
+              "text": "Map showing the Galaxy Star sales gallery in Bole",
+              "kind": "label"
+            },
+            {
+              "text": "Galaxy Star sales gallery",
+              "kind": "text"
+            },
+            {
+              "text": "Address",
+              "kind": "text"
+            },
+            {
+              "text": "Opening hours",
+              "kind": "text"
+            },
+            {
+              "text": "Phone & WhatsApp",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Timeline › Timeline",
+          "texts": [
+            {
+              "text": "Company timeline",
+              "kind": "label"
+            }
+          ]
+        },
+        {
+          "name": "Page › Generate metadata",
+          "texts": [
+            {
+              "text": "About us",
+              "kind": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chrome",
+      "label": "Header, menu & footer",
+      "groups": [
+        {
+          "name": "Currency select › Currency select",
+          "texts": [
+            {
+              "text": "Show prices in",
+              "kind": "label"
+            }
+          ]
+        },
+        {
+          "name": "Drawer panel › Drawer panel",
+          "texts": [
+            {
+              "text": "Close menu",
+              "kind": "label"
+            },
+            {
+              "text": "Site menu",
+              "kind": "label"
+            },
+            {
+              "text": "Galaxy Star Real Estate — home",
+              "kind": "label"
+            },
+            {
+              "text": "Menu",
+              "kind": "label"
+            },
+            {
+              "text": "Quick links",
+              "kind": "label"
+            },
+            {
+              "text": "Replies in English and Amharic",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Footer › Social",
+          "texts": [
+            {
+              "text": "Facebook",
+              "kind": "text"
+            },
+            {
+              "text": "Instagram",
+              "kind": "text"
+            },
+            {
+              "text": "TikTok",
+              "kind": "text"
+            },
+            {
+              "text": "YouTube",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Footer › Columns",
+          "texts": [
+            {
+              "text": "Properties",
+              "kind": "text"
+            },
+            {
+              "text": "Bole",
+              "kind": "text"
+            },
+            {
+              "text": "Ayat",
+              "kind": "text"
+            },
+            {
+              "text": "Sarbet",
+              "kind": "text"
+            },
+            {
+              "text": "Villas",
+              "kind": "text"
+            },
+            {
+              "text": "Commercial",
+              "kind": "text"
+            },
+            {
+              "text": "Company",
+              "kind": "text"
+            },
+            {
+              "text": "About us",
+              "kind": "text"
+            },
+            {
+              "text": "Projects",
+              "kind": "text"
+            },
+            {
+              "text": "Insights",
+              "kind": "text"
+            },
+            {
+              "text": "Press releases",
+              "kind": "text"
+            },
+            {
+              "text": "Careers",
+              "kind": "text"
+            },
+            {
+              "text": "Contact",
+              "kind": "text"
+            },
+            {
+              "text": "Buying",
+              "kind": "text"
+            },
+            {
+              "text": "Buying from abroad",
+              "kind": "text"
+            },
+            {
+              "text": "Verification process",
+              "kind": "text"
+            },
+            {
+              "text": "Payment plans",
+              "kind": "text"
+            },
+            {
+              "text": "Book a viewing",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Footer › Main footer",
+          "texts": [
+            {
+              "text": "Galaxy Star Real Estate — Where trust meets quality",
+              "kind": "image"
+            },
+            {
+              "text": "Verified residential and commercial property in Addis Ababa, for buyers at home and abroad.",
+              "kind": "text"
+            },
+            {
+              "text": "© 2026 Galaxy Star Real Estate. All rights reserved.",
+              "kind": "text"
+            },
+            {
+              "text": "Sample photography: Unsplash & Pexels contributors — replace with Galaxy Star project photos.",
+              "kind": "text"
+            },
+            {
+              "text": "Privacy",
+              "kind": "text"
+            },
+            {
+              "text": "Terms",
+              "kind": "text"
+            },
+            {
+              "text": "Sitemap",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Footer › Compact footer",
+          "texts": [
+            {
+              "text": "Sample photography: Unsplash & Pexels contributors",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Footer › Plain footer",
+          "texts": [
+            {
+              "text": "© 2026 Galaxy Star Real Estate",
+              "kind": "text"
+            },
+            {
+              "text": "Home",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Header › Brand lockup",
+          "texts": [
+            {
+              "text": "Galaxy Star Real Estate",
+              "kind": "image"
+            }
+          ]
+        },
+        {
+          "name": "Lang switch › Lang switch",
+          "texts": [
+            {
+              "text": "Language",
+              "kind": "label"
+            },
+            {
+              "text": "English",
+              "kind": "label"
+            },
+            {
+              "text": "EN",
+              "kind": "text"
+            },
+            {
+              "text": "Amharic",
+              "kind": "label"
+            },
+            {
+              "text": "አማ",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Menu button › Menu button",
+          "texts": [
+            {
+              "text": "Open menu",
+              "kind": "label"
+            }
+          ]
+        },
+        {
+          "name": "Nav main › Nav main",
+          "texts": [
+            {
+              "text": "Main",
+              "kind": "label"
+            }
+          ]
+        },
+        {
+          "name": "Presets › Chrome presets",
+          "texts": [
+            {
+              "text": "WhatsApp an advisor",
+              "kind": "text"
+            },
+            {
+              "text": "Listings and prices are sample data",
+              "kind": "text"
+            },
+            {
+              "text": "Launch list",
+              "kind": "text"
+            },
+            {
+              "text": "Join the launch list",
+              "kind": "text"
+            },
+            {
+              "text": "Projects, dates and prices are sample data",
+              "kind": "text"
+            },
+            {
+              "text": "Book a consultation",
+              "kind": "text"
+            },
+            {
+              "text": "WhatsApp the diaspora desk",
+              "kind": "text"
+            },
+            {
+              "text": "Get the monthly brief",
+              "kind": "text"
+            },
+            {
+              "text": "Articles and releases are sample content",
+              "kind": "text"
+            },
+            {
+              "text": "Book a meeting",
+              "kind": "text"
+            },
+            {
+              "text": "Company figures and milestones are sample data",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Site page › Site page",
+          "texts": [
+            {
+              "text": "Chat with an advisor on WhatsApp",
+              "kind": "label"
+            },
+            {
+              "text": "View",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Theme button › Theme button",
+          "texts": [
+            {
+              "text": "Switch to dark theme",
+              "kind": "text"
+            },
+            {
+              "text": "Switch to light theme",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Theme button › Theme text button",
+          "texts": [
+            {
+              "text": "Switch to dark",
+              "kind": "text"
+            },
+            {
+              "text": "Switch to light",
+              "kind": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shared",
+      "label": "Shared by several pages",
+      "groups": [
+        {
+          "name": "Street map › Street map",
+          "texts": [
+            {
+              "text": "Zoom in",
+              "kind": "label"
+            },
+            {
+              "text": "Zoom out",
+              "kind": "label"
+            },
+            {
+              "text": "OpenFreeMap",
+              "kind": "text"
+            },
+            {
+              "text": "OpenMapTiles",
+              "kind": "text"
+            },
+            {
+              "text": "OpenStreetMap",
+              "kind": "text"
+            },
+            {
+              "text": "The map could not load. Check the connection and reload the page.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "About › Words",
+          "texts": [
+            {
+              "text": "Zero",
+              "kind": "text"
+            },
+            {
+              "text": "One",
+              "kind": "text"
+            },
+            {
+              "text": "Two",
+              "kind": "text"
+            },
+            {
+              "text": "Three",
+              "kind": "text"
+            },
+            {
+              "text": "Four",
+              "kind": "text"
+            },
+            {
+              "text": "Five",
+              "kind": "text"
+            },
+            {
+              "text": "Six",
+              "kind": "text"
+            },
+            {
+              "text": "Seven",
+              "kind": "text"
+            },
+            {
+              "text": "Eight",
+              "kind": "text"
+            },
+            {
+              "text": "Nine",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "About › Story rule sentence",
+          "texts": [
+            {
+              "text": "still shapes everything: titles are verified before a unit is listed, payment schedules are written into every contract, and buyers receive monthly construction updates until the day they collect their keys.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "About › Apply title",
+          "texts": [
+            {
+              "text": "Open application",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "About › Dow",
+          "texts": [
+            {
+              "text": "Sun",
+              "kind": "text"
+            },
+            {
+              "text": "Mon",
+              "kind": "text"
+            },
+            {
+              "text": "Tue",
+              "kind": "text"
+            },
+            {
+              "text": "Wed",
+              "kind": "text"
+            },
+            {
+              "text": "Thu",
+              "kind": "text"
+            },
+            {
+              "text": "Fri",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "About › Months",
+          "texts": [
+            {
+              "text": "Jan",
+              "kind": "text"
+            },
+            {
+              "text": "Feb",
+              "kind": "text"
+            },
+            {
+              "text": "Mar",
+              "kind": "text"
+            },
+            {
+              "text": "Apr",
+              "kind": "text"
+            },
+            {
+              "text": "Jun",
+              "kind": "text"
+            },
+            {
+              "text": "Jul",
+              "kind": "text"
+            },
+            {
+              "text": "Aug",
+              "kind": "text"
+            },
+            {
+              "text": "Sep",
+              "kind": "text"
+            },
+            {
+              "text": "Oct",
+              "kind": "text"
+            },
+            {
+              "text": "Nov",
+              "kind": "text"
+            },
+            {
+              "text": "Dec",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Article page › Article side link",
+          "texts": [
+            {
+              "text": "Diaspora & Investment",
+              "kind": "text"
+            },
+            {
+              "text": "See all projects",
+              "kind": "text"
+            },
+            {
+              "text": "Browse properties",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Article page › Delivery sentence",
+          "texts": [
+            {
+              "text": "It has",
+              "kind": "text"
+            },
+            {
+              "text": ", every one on or before the contract date",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Article page › Press boilerplate",
+          "texts": [
+            {
+              "text": "About Galaxy Star",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Articles › Article category label",
+          "texts": [
+            {
+              "text": "Market report",
+              "kind": "text"
+            },
+            {
+              "text": "Buyer guide",
+              "kind": "text"
+            },
+            {
+              "text": "Diaspora",
+              "kind": "text"
+            },
+            {
+              "text": "Project news",
+              "kind": "text"
+            },
+            {
+              "text": "Press release",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Articles › Article cta text",
+          "texts": [
+            {
+              "text": "Read release",
+              "kind": "text"
+            },
+            {
+              "text": "Read article",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Form errors › Capture error message",
+          "texts": [
+            {
+              "text": "Too many attempts. Please wait a minute and try again.",
+              "kind": "text"
+            },
+            {
+              "text": "We could not reach Galaxy Star. Check your connection and try again.",
+              "kind": "text"
+            },
+            {
+              "text": "This form is closed at the moment. Please call or WhatsApp us instead.",
+              "kind": "text"
+            },
+            {
+              "text": "Something went wrong on our side. Please try again.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Geo › Approx note",
+          "texts": [
+            {
+              "text": "Some pins show their area’s centre, not the exact plot",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Geo › Approx place",
+          "texts": [
+            {
+              "text": "Approximate location: the area’s centre",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Insights search › Insight tabs",
+          "texts": [
+            {
+              "text": "Market reports",
+              "kind": "text"
+            },
+            {
+              "text": "Buyer guides",
+              "kind": "text"
+            },
+            {
+              "text": "Press releases",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Insights search › Insights summary",
+          "texts": [
+            {
+              "text": "Latest",
+              "kind": "text"
+            },
+            {
+              "text": "All articles",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Insights search › Brief done text",
+          "texts": [
+            {
+              "text": "You will get every new article",
+              "kind": "text"
+            },
+            {
+              "text": "Your first monthly brief arrives at the start of next month",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Listing seo › Site name",
+          "texts": [
+            {
+              "text": "Galaxy Star Real Estate",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Listing seo › Listing price text",
+          "texts": [
+            {
+              "text": "Price on request",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Listing text › Category label",
+          "texts": [
+            {
+              "text": "Apartment",
+              "kind": "text"
+            },
+            {
+              "text": "Villa",
+              "kind": "text"
+            },
+            {
+              "text": "Townhouse",
+              "kind": "text"
+            },
+            {
+              "text": "Penthouse",
+              "kind": "text"
+            },
+            {
+              "text": "Studio",
+              "kind": "text"
+            },
+            {
+              "text": "Office",
+              "kind": "text"
+            },
+            {
+              "text": "Retail",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Listing text › Status badge",
+          "texts": [
+            {
+              "text": "Available",
+              "kind": "text"
+            },
+            {
+              "text": "Reserved",
+              "kind": "text"
+            },
+            {
+              "text": "Sold",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Listing text › Beds text",
+          "texts": [
+            {
+              "text": "Open plan",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Listing text › Completion of",
+          "texts": [
+            {
+              "text": "Ready to move",
+              "kind": "text"
+            },
+            {
+              "text": "Off-plan",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Listing text › Home tag",
+          "texts": [
+            {
+              "text": "Commercial",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Listing text › Home plan text",
+          "texts": [
+            {
+              "text": "Lease or buy",
+              "kind": "text"
+            },
+            {
+              "text": "Cash or bank finance",
+              "kind": "text"
+            },
+            {
+              "text": "Payment plan available",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project page › Project tabs",
+          "texts": [
+            {
+              "text": "Overview",
+              "kind": "text"
+            },
+            {
+              "text": "Units & floor plans",
+              "kind": "text"
+            },
+            {
+              "text": "Payment plan",
+              "kind": "text"
+            },
+            {
+              "text": "Construction",
+              "kind": "text"
+            },
+            {
+              "text": "Location",
+              "kind": "text"
+            },
+            {
+              "text": "Brochure",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project page › Top cta",
+          "texts": [
+            {
+              "text": "Join launch list",
+              "kind": "text"
+            },
+            {
+              "text": "Notify me",
+              "kind": "text"
+            },
+            {
+              "text": "Book a site visit",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project page › Project facts",
+          "texts": [
+            {
+              "text": "Developer",
+              "kind": "text"
+            },
+            {
+              "text": "Galaxy Star",
+              "kind": "text"
+            },
+            {
+              "text": "Total units",
+              "kind": "text"
+            },
+            {
+              "text": "Floors",
+              "kind": "text"
+            },
+            {
+              "text": "Parking",
+              "kind": "text"
+            },
+            {
+              "text": "Building permit",
+              "kind": "text"
+            },
+            {
+              "text": "On file",
+              "kind": "text"
+            },
+            {
+              "text": "In review",
+              "kind": "text"
+            },
+            {
+              "text": "Title",
+              "kind": "text"
+            },
+            {
+              "text": "Verified",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project page › Payment view",
+          "texts": [
+            {
+              "text": "This project is sold out",
+              "kind": "text"
+            },
+            {
+              "text": "Installments are linked to construction milestones, so you pay as the building rises. The balance is due at handover with your keys and title.",
+              "kind": "text"
+            },
+            {
+              "text": "Move in after your down payment. The balance is paid in equal monthly installments with no interest.",
+              "kind": "text"
+            },
+            {
+              "text": "At launch",
+              "kind": "text"
+            },
+            {
+              "text": "On signing",
+              "kind": "text"
+            },
+            {
+              "text": "On handover",
+              "kind": "text"
+            },
+            {
+              "text": "Reservation",
+              "kind": "text"
+            },
+            {
+              "text": "Down payment",
+              "kind": "text"
+            },
+            {
+              "text": "On signing (within 7 days)",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project page › Construction view",
+          "texts": [
+            {
+              "text": "Pre-construction · permits in progress",
+              "kind": "text"
+            },
+            {
+              "text": "Groundbreaking follows the launch. Launch-list members receive the construction schedule first.",
+              "kind": "text"
+            },
+            {
+              "text": "Every milestone below was completed on schedule. Walk through the finished project with an advisor any day of the week.",
+              "kind": "text"
+            },
+            {
+              "text": "Progress is verified monthly by our site engineer and shared with every buyer.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project page › Nearby",
+          "texts": [
+            {
+              "text": "International school",
+              "kind": "text"
+            },
+            {
+              "text": "Hospital",
+              "kind": "text"
+            },
+            {
+              "text": "Shopping mall",
+              "kind": "text"
+            },
+            {
+              "text": "Bole International Airport",
+              "kind": "text"
+            },
+            {
+              "text": "Ring road access",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project page › Enquiry modes",
+          "texts": [
+            {
+              "text": "Register interest",
+              "kind": "text"
+            },
+            {
+              "text": "Register my interest",
+              "kind": "text"
+            },
+            {
+              "text": "Interest registered",
+              "kind": "text"
+            },
+            {
+              "text": "Send me the payment plan",
+              "kind": "text"
+            },
+            {
+              "text": "Payment plan on its way",
+              "kind": "text"
+            },
+            {
+              "text": "Send me the brochure",
+              "kind": "text"
+            },
+            {
+              "text": "Brochure on its way",
+              "kind": "text"
+            },
+            {
+              "text": "Launch list",
+              "kind": "text"
+            },
+            {
+              "text": "Join the launch list",
+              "kind": "text"
+            },
+            {
+              "text": "You are on the launch list",
+              "kind": "text"
+            },
+            {
+              "text": "Similar projects",
+              "kind": "text"
+            },
+            {
+              "text": "Notify me of similar projects",
+              "kind": "text"
+            },
+            {
+              "text": "We will keep you posted",
+              "kind": "text"
+            },
+            {
+              "text": "Resale",
+              "kind": "text"
+            },
+            {
+              "text": "Ask about resale units",
+              "kind": "text"
+            },
+            {
+              "text": "Resale enquiry received",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project page › Enquiry heading",
+          "texts": [
+            {
+              "text": "Early-bird prices and first choice of floors.",
+              "kind": "text"
+            },
+            {
+              "text": "We will tell you when a similar project launches.",
+              "kind": "text"
+            },
+            {
+              "text": "An advisor replies on WhatsApp within the hour.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project page › Enquiry done text",
+          "texts": [
+            {
+              "text": "Your advisor will contact you on WhatsApp shortly.",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project search › None left text",
+          "texts": [
+            {
+              "text": "Sold out",
+              "kind": "text"
+            },
+            {
+              "text": "No units left",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project search › Project status text",
+          "texts": [
+            {
+              "text": "Under construction",
+              "kind": "text"
+            },
+            {
+              "text": "Coming soon",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project search › Project type label",
+          "texts": [
+            {
+              "text": "Apartments",
+              "kind": "text"
+            },
+            {
+              "text": "Villas",
+              "kind": "text"
+            },
+            {
+              "text": "Townhouses",
+              "kind": "text"
+            },
+            {
+              "text": "Mixed-use",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project search › Unit key label",
+          "texts": [
+            {
+              "text": "4+ bed & penthouse",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project search › Handover key",
+          "texts": [
+            {
+              "text": "Delivered",
+              "kind": "text"
+            },
+            {
+              "text": "Handover",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project search › Progress row",
+          "texts": [
+            {
+              "text": "Registrations open",
+              "kind": "text"
+            },
+            {
+              "text": "Construction progress",
+              "kind": "text"
+            },
+            {
+              "text": "Completed & handed over",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project search › Status tabs",
+          "texts": [
+            {
+              "text": "All projects",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project search › Handover chip",
+          "texts": [
+            {
+              "text": "Ready now",
+              "kind": "text"
+            },
+            {
+              "text": "Handover 2027",
+              "kind": "text"
+            },
+            {
+              "text": "Handover 2028+",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project search › Project chips",
+          "texts": [
+            {
+              "text": "Pay during construction",
+              "kind": "text"
+            },
+            {
+              "text": "Has units available",
+              "kind": "text"
+            },
+            {
+              "text": "Saved projects",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project search › Project criteria text",
+          "texts": [
+            {
+              "text": "All projects, all areas",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project search › Project compare rows",
+          "texts": [
+            {
+              "text": "Type",
+              "kind": "text"
+            },
+            {
+              "text": "Starting price",
+              "kind": "text"
+            },
+            {
+              "text": "Progress",
+              "kind": "text"
+            },
+            {
+              "text": "Units left",
+              "kind": "text"
+            },
+            {
+              "text": "Unit types",
+              "kind": "text"
+            },
+            {
+              "text": "Highlights",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Project search › Project map areas",
+          "texts": [
+            {
+              "text": "Bole",
+              "kind": "text"
+            },
+            {
+              "text": "Ayat",
+              "kind": "text"
+            },
+            {
+              "text": "Sarbet",
+              "kind": "text"
+            },
+            {
+              "text": "Kazanchis",
+              "kind": "text"
+            },
+            {
+              "text": "Lebu",
+              "kind": "text"
+            },
+            {
+              "text": "Old Airport",
+              "kind": "text"
+            },
+            {
+              "text": "Megenagna",
+              "kind": "text"
+            },
+            {
+              "text": "Summit",
+              "kind": "text"
+            },
+            {
+              "text": "Gerji",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Property query › Property amenities",
+          "texts": [
+            {
+              "text": "Lift",
+              "kind": "text"
+            },
+            {
+              "text": "Backup power",
+              "kind": "text"
+            },
+            {
+              "text": "Security",
+              "kind": "text"
+            },
+            {
+              "text": "Garden",
+              "kind": "text"
+            },
+            {
+              "text": "Pool",
+              "kind": "text"
+            },
+            {
+              "text": "Gym",
+              "kind": "text"
+            },
+            {
+              "text": "Terrace",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Property search › Type tabs",
+          "texts": [
+            {
+              "text": "Penthouses",
+              "kind": "text"
+            },
+            {
+              "text": "Studios",
+              "kind": "text"
+            },
+            {
+              "text": "Offices",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Property search › Cta text",
+          "texts": [
+            {
+              "text": "Enquire",
+              "kind": "text"
+            },
+            {
+              "text": "Join waitlist",
+              "kind": "text"
+            },
+            {
+              "text": "Similar homes",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Property search › Filter chips",
+          "texts": [
+            {
+              "text": "Including sold",
+              "kind": "text"
+            },
+            {
+              "text": "Saved homes",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Property search › Criteria text",
+          "texts": [
+            {
+              "text": "All homes, all areas",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Property search › Compare rows",
+          "texts": [
+            {
+              "text": "Price",
+              "kind": "text"
+            },
+            {
+              "text": "Price per m²",
+              "kind": "text"
+            },
+            {
+              "text": "On request",
+              "kind": "text"
+            },
+            {
+              "text": "Monthly",
+              "kind": "text"
+            },
+            {
+              "text": "Bedrooms",
+              "kind": "text"
+            },
+            {
+              "text": "Bathrooms",
+              "kind": "text"
+            },
+            {
+              "text": "Size",
+              "kind": "text"
+            },
+            {
+              "text": "Completion",
+              "kind": "text"
+            },
+            {
+              "text": "Amenities",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "name": "Social › Social networks",
+          "texts": [
+            {
+              "text": "Facebook",
+              "kind": "text"
+            },
+            {
+              "text": "Instagram",
+              "kind": "text"
+            },
+            {
+              "text": "TikTok",
+              "kind": "text"
+            },
+            {
+              "text": "YouTube",
+              "kind": "text"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

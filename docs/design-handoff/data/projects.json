@@ -1,0 +1,1861 @@
+{
+  "_note": "Sample developments from the Projects page design (13). Statuses: under_construction, ready_to_move, coming_soon, sold_out. Company figures and dates are sample data.",
+  "projects": [
+    {
+      "id": "summit",
+      "name": "Summit Park Residences",
+      "area": "Summit",
+      "type": "apartments",
+      "status": "coming_soon",
+      "progressPercent": 6,
+      "handover": "2029 (est.)",
+      "handoverSortKey": 2029.2,
+      "tagline": "Park-side residences with a residents’ pool club",
+      "headline": "Homes around a private park.",
+      "description": "160 homes around a two-acre landscaped park in Summit, with a residents’ pool club, children’s play areas and a ground-floor grocer. The design is approved and permit drawings are with the city. Launch-list members choose floors and views first and receive early-bird prices.",
+      "highlights": [
+        "Early-bird prices for the launch list",
+        "Only 10% down to reserve at launch",
+        "Two-acre landscaped park",
+        "Residents’ pool club and gym"
+      ],
+      "amenities": [
+        "Pool club",
+        "Gym",
+        "Park",
+        "Play areas",
+        "Parking",
+        "Backup power",
+        "Security",
+        "Grocer"
+      ],
+      "parking": "1 per home",
+      "coverImage": "assets/img/gs-hero.jpg",
+      "gallery": [
+        "assets/img/gs-hero.jpg",
+        "assets/img/gs-lounge.jpg",
+        "assets/img/gs-living-bright.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-rest.jpg"
+      ],
+      "map": {
+        "xPercent": 90,
+        "yPercent": 46,
+        "pinLabel": "Summit Park"
+      },
+      "sortOrder": 0,
+      "floors": 14,
+      "floorsStructurallyComplete": 0,
+      "unitTypes": [
+        {
+          "label": "1 bed",
+          "floorPlans": [
+            {
+              "label": "1 bed",
+              "floorPlanId": "b1"
+            }
+          ],
+          "sizeM2": 76,
+          "fromPriceEtbMillions": 7.5,
+          "totalUnits": 40,
+          "availableUnits": 40
+        },
+        {
+          "label": "2 bed",
+          "floorPlans": [
+            {
+              "label": "2 bed",
+              "floorPlanId": "b2"
+            }
+          ],
+          "sizeM2": 118,
+          "fromPriceEtbMillions": 11.2,
+          "totalUnits": 80,
+          "availableUnits": 80
+        },
+        {
+          "label": "3 bed",
+          "floorPlans": [
+            {
+              "label": "3 bed",
+              "floorPlanId": "b3"
+            }
+          ],
+          "sizeM2": 152,
+          "fromPriceEtbMillions": 14.9,
+          "totalUnits": 40,
+          "availableUnits": 40
+        }
+      ],
+      "paymentPlan": {
+        "downPaymentPercent": 10,
+        "duringConstructionPercent": 60,
+        "onHandoverPercent": 30,
+        "installments": 10,
+        "frequency": "quarterly"
+      },
+      "milestones": [
+        {
+          "label": "Land & title secured",
+          "status": "done",
+          "date": "Jun 2026"
+        },
+        {
+          "label": "Permits approved",
+          "status": "in_progress",
+          "date": "Permit review"
+        },
+        {
+          "label": "Foundations",
+          "status": "planned",
+          "date": "Q1 2027"
+        },
+        {
+          "label": "Structure",
+          "status": "planned",
+          "date": "2027"
+        },
+        {
+          "label": "Facade & roofing",
+          "status": "planned",
+          "date": "2028"
+        },
+        {
+          "label": "Finishes & services",
+          "status": "planned",
+          "date": "2028"
+        },
+        {
+          "label": "Handover",
+          "status": "planned",
+          "date": "2029"
+        }
+      ],
+      "siteUpdates": [
+        {
+          "date": "Oct 2026",
+          "text": "Design approved. The show apartment is being fitted out at the sales gallery."
+        },
+        {
+          "date": "Aug 2026",
+          "text": "Permit drawings submitted to the city."
+        },
+        {
+          "date": "Jun 2026",
+          "text": "Land title registered in Galaxy Star’s name."
+        }
+      ],
+      "nearbyDriveMinutes": {
+        "internationalSchool": 6,
+        "hospital": 10,
+        "shoppingMall": 8,
+        "airport": 18,
+        "ringRoad": 4
+      },
+      "deliveryRecord": null,
+      "crm": {
+        "launchListCount": 312,
+        "updateFollowers": 0,
+        "waitlist": 0
+      }
+    },
+    {
+      "id": "sarbet",
+      "name": "Sarbet Heights",
+      "area": "Sarbet",
+      "type": "apartments",
+      "status": "under_construction",
+      "progressPercent": 48,
+      "handover": "Q3 2027",
+      "handoverSortKey": 2027.3,
+      "tagline": "12-storey residences, studios to 2 bed",
+      "headline": "Smart homes for first-time buyers.",
+      "description": "A compact, efficient building for first-time buyers and investors in Sarbet, close to the ring road. Studio, 1 and 2 bed homes with open kitchens and balconies, sold off-plan with a 30% down payment and quarterly installments until handover in Q3 2027.",
+      "highlights": [
+        "Lowest entry price, from ETB 5.9M",
+        "30% down, quarterly installments to handover",
+        "Strong rental demand from nearby offices",
+        "Rooftop terrace and co-working lounge"
+      ],
+      "amenities": [
+        "Lift",
+        "Rooftop terrace",
+        "Co-working lounge",
+        "Parking",
+        "Backup power",
+        "Security"
+      ],
+      "parking": "1 per 2 homes",
+      "coverImage": "assets/img/gs-facade.jpg",
+      "gallery": [
+        "assets/img/gs-facade.jpg",
+        "assets/img/gs-living-bright.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg"
+      ],
+      "map": {
+        "xPercent": 30,
+        "yPercent": 65,
+        "pinLabel": "Sarbet Heights"
+      },
+      "sortOrder": 1,
+      "floors": 12,
+      "floorsStructurallyComplete": 7,
+      "unitTypes": [
+        {
+          "label": "Studio",
+          "floorPlans": [
+            {
+              "label": "Studio",
+              "floorPlanId": "studio"
+            }
+          ],
+          "sizeM2": 46,
+          "fromPriceEtbMillions": 5.9,
+          "totalUnits": 14,
+          "availableUnits": 6
+        },
+        {
+          "label": "1 bed",
+          "floorPlans": [
+            {
+              "label": "1 bed",
+              "floorPlanId": "b1"
+            }
+          ],
+          "sizeM2": 74,
+          "fromPriceEtbMillions": 8.4,
+          "totalUnits": 40,
+          "availableUnits": 18
+        },
+        {
+          "label": "2 bed",
+          "floorPlans": [
+            {
+              "label": "2 bed",
+              "floorPlanId": "b2"
+            }
+          ],
+          "sizeM2": 112,
+          "fromPriceEtbMillions": 12.9,
+          "totalUnits": 42,
+          "availableUnits": 14
+        }
+      ],
+      "paymentPlan": {
+        "downPaymentPercent": 30,
+        "duringConstructionPercent": 50,
+        "onHandoverPercent": 20,
+        "installments": 8,
+        "frequency": "quarterly"
+      },
+      "milestones": [
+        {
+          "label": "Land & title secured",
+          "status": "done",
+          "date": "Mar 2024"
+        },
+        {
+          "label": "Permits approved",
+          "status": "done",
+          "date": "Nov 2024"
+        },
+        {
+          "label": "Foundations",
+          "status": "done",
+          "date": "Jun 2025"
+        },
+        {
+          "label": "Structure",
+          "status": "in_progress",
+          "date": "Floor 7 of 12"
+        },
+        {
+          "label": "Facade & roofing",
+          "status": "planned",
+          "date": "Q1 2027"
+        },
+        {
+          "label": "Finishes & services",
+          "status": "planned",
+          "date": "Q2 2027"
+        },
+        {
+          "label": "Handover",
+          "status": "planned",
+          "date": "Q3 2027"
+        }
+      ],
+      "siteUpdates": [
+        {
+          "date": "Oct 2026",
+          "text": "Floor 7 slab poured. Block work under way on floors 3–5."
+        },
+        {
+          "date": "Aug 2026",
+          "text": "Floor 5 and 6 slabs complete. Lift shafts rising."
+        },
+        {
+          "date": "Jun 2026",
+          "text": "Show apartment opened at the sales gallery."
+        }
+      ],
+      "nearbyDriveMinutes": {
+        "internationalSchool": 6,
+        "hospital": 8,
+        "shoppingMall": 7,
+        "airport": 18,
+        "ringRoad": 4
+      },
+      "deliveryRecord": null,
+      "crm": {
+        "launchListCount": 0,
+        "updateFollowers": 214,
+        "waitlist": 0
+      }
+    },
+    {
+      "id": "plaza",
+      "name": "Galaxy Plaza Megenagna",
+      "area": "Megenagna",
+      "type": "mixed",
+      "status": "under_construction",
+      "progressPercent": 27,
+      "handover": "Q2 2028",
+      "handoverSortKey": 2028.2,
+      "tagline": "Mixed-use: homes, offices and retail",
+      "headline": "Live, work and shop at Megenagna.",
+      "description": "A 20-storey mixed-use landmark at Megenagna with a three-level retail podium, eight office floors and residences above. Buy a home, an office suite or a street-facing shop with 20% down and installments until Q2 2028.",
+      "highlights": [
+        "Homes, offices and shops at one address",
+        "20% down, 12 quarterly installments",
+        "Next to the Megenagna transport hub",
+        "Shared rooftop garden and gym"
+      ],
+      "amenities": [
+        "Lifts",
+        "Rooftop garden",
+        "Gym",
+        "Retail podium",
+        "Parking",
+        "Backup power",
+        "Security"
+      ],
+      "parking": "420 spaces",
+      "coverImage": "assets/img/gs-glass.jpg",
+      "gallery": [
+        "assets/img/gs-glass.jpg",
+        "assets/img/gs-advisors.jpg",
+        "assets/img/gs-living-bright.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-facade.jpg"
+      ],
+      "map": {
+        "xPercent": 68,
+        "yPercent": 28,
+        "pinLabel": "Galaxy Plaza"
+      },
+      "sortOrder": 2,
+      "floors": 20,
+      "floorsStructurallyComplete": 4,
+      "unitTypes": [
+        {
+          "label": "1 bed",
+          "floorPlans": [
+            {
+              "label": "1 bed",
+              "floorPlanId": "b1"
+            }
+          ],
+          "sizeM2": 72,
+          "fromPriceEtbMillions": 9.8,
+          "totalUnits": 60,
+          "availableUnits": 34
+        },
+        {
+          "label": "2 bed",
+          "floorPlans": [
+            {
+              "label": "2 bed",
+              "floorPlanId": "b2"
+            }
+          ],
+          "sizeM2": 110,
+          "fromPriceEtbMillions": 14.6,
+          "totalUnits": 70,
+          "availableUnits": 41
+        },
+        {
+          "label": "Office suite",
+          "floorPlans": [
+            {
+              "label": "Office suite",
+              "floorPlanId": "osuite"
+            }
+          ],
+          "sizeM2": 120,
+          "fromPriceEtbMillions": 17.9,
+          "totalUnits": 40,
+          "availableUnits": 30
+        },
+        {
+          "label": "Retail shop",
+          "floorPlans": [
+            {
+              "label": "Retail shop",
+              "floorPlanId": "ret"
+            }
+          ],
+          "sizeM2": 95,
+          "fromPriceEtbMillions": 21,
+          "totalUnits": 40,
+          "availableUnits": 27
+        }
+      ],
+      "paymentPlan": {
+        "downPaymentPercent": 20,
+        "duringConstructionPercent": 60,
+        "onHandoverPercent": 20,
+        "installments": 12,
+        "frequency": "quarterly"
+      },
+      "milestones": [
+        {
+          "label": "Land & title secured",
+          "status": "done",
+          "date": "Feb 2025"
+        },
+        {
+          "label": "Permits approved",
+          "status": "done",
+          "date": "Sep 2025"
+        },
+        {
+          "label": "Foundations",
+          "status": "done",
+          "date": "Apr 2026"
+        },
+        {
+          "label": "Structure",
+          "status": "in_progress",
+          "date": "Floor 4 of 20"
+        },
+        {
+          "label": "Facade & roofing",
+          "status": "planned",
+          "date": "Q3 2027"
+        },
+        {
+          "label": "Finishes & services",
+          "status": "planned",
+          "date": "Q1 2028"
+        },
+        {
+          "label": "Handover",
+          "status": "planned",
+          "date": "Q2 2028"
+        }
+      ],
+      "siteUpdates": [
+        {
+          "date": "Oct 2026",
+          "text": "Floor 4 slab poured. Retail podium frame complete."
+        },
+        {
+          "date": "Jul 2026",
+          "text": "Both basement parking levels complete."
+        },
+        {
+          "date": "Apr 2026",
+          "text": "Piling finished and tower crane installed."
+        }
+      ],
+      "nearbyDriveMinutes": {
+        "internationalSchool": 5,
+        "hospital": 6,
+        "shoppingMall": 3,
+        "airport": 14,
+        "ringRoad": 2
+      },
+      "deliveryRecord": null,
+      "crm": {
+        "launchListCount": 0,
+        "updateFollowers": 168,
+        "waitlist": 0
+      }
+    },
+    {
+      "id": "cmctown",
+      "name": "CMC Townhomes",
+      "area": "CMC",
+      "type": "townhouses",
+      "status": "under_construction",
+      "progressPercent": 61,
+      "handover": "Q2 2027",
+      "handoverSortKey": 2027.2,
+      "tagline": "Three-level townhouses with private gardens",
+      "headline": "Family townhouses in a gated compound.",
+      "description": "Thirty-six townhouses in a gated CMC compound, each with a private garden, covered parking for two cars and a family lounge on the first floor. All structures are complete and facade works are under way.",
+      "highlights": [
+        "A private garden for every home",
+        "Covered parking for two cars",
+        "Gated compound with 24/7 security",
+        "Handover in Q2 2027"
+      ],
+      "amenities": [
+        "Private garden",
+        "Parking for 2",
+        "Clubhouse",
+        "Play area",
+        "Backup power",
+        "Security"
+      ],
+      "parking": "2 per home",
+      "coverImage": "assets/img/gs-white-house.jpg",
+      "gallery": [
+        "assets/img/gs-white-house.jpg",
+        "assets/img/gs-living-bright.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg"
+      ],
+      "map": {
+        "xPercent": 74,
+        "yPercent": 45,
+        "pinLabel": "CMC Townhomes"
+      },
+      "sortOrder": 3,
+      "floors": 3,
+      "floorsStructurallyComplete": 3,
+      "unitTypes": [
+        {
+          "label": "3 bed townhouse",
+          "floorPlans": [
+            {
+              "label": "Ground floor",
+              "floorPlanId": "tg"
+            },
+            {
+              "label": "First floor",
+              "floorPlanId": "tf"
+            }
+          ],
+          "sizeM2": 210,
+          "fromPriceEtbMillions": 27.5,
+          "totalUnits": 36,
+          "availableUnits": 14
+        }
+      ],
+      "paymentPlan": {
+        "downPaymentPercent": 30,
+        "duringConstructionPercent": 40,
+        "onHandoverPercent": 30,
+        "installments": 6,
+        "frequency": "quarterly"
+      },
+      "milestones": [
+        {
+          "label": "Land & title secured",
+          "status": "done",
+          "date": "Jan 2024"
+        },
+        {
+          "label": "Permits approved",
+          "status": "done",
+          "date": "Jul 2024"
+        },
+        {
+          "label": "Foundations",
+          "status": "done",
+          "date": "Jan 2025"
+        },
+        {
+          "label": "Structure",
+          "status": "done",
+          "date": "Topped out"
+        },
+        {
+          "label": "Facade & roofing",
+          "status": "in_progress",
+          "date": "22 of 36 homes"
+        },
+        {
+          "label": "Finishes & services",
+          "status": "planned",
+          "date": "Q1 2027"
+        },
+        {
+          "label": "Handover",
+          "status": "planned",
+          "date": "Q2 2027"
+        }
+      ],
+      "siteUpdates": [
+        {
+          "date": "Oct 2026",
+          "text": "Windows installed on 22 of 36 homes. Roofing complete on block A."
+        },
+        {
+          "date": "Jul 2026",
+          "text": "All structures topped out."
+        },
+        {
+          "date": "Apr 2026",
+          "text": "Private gardens and boundary walls started."
+        }
+      ],
+      "nearbyDriveMinutes": {
+        "internationalSchool": 4,
+        "hospital": 9,
+        "shoppingMall": 6,
+        "airport": 16,
+        "ringRoad": 3
+      },
+      "deliveryRecord": null,
+      "crm": {
+        "launchListCount": 0,
+        "updateFollowers": 96,
+        "waitlist": 0
+      }
+    },
+    {
+      "id": "lebu",
+      "name": "Lebu Hillside Villas",
+      "area": "Lebu",
+      "type": "villas",
+      "status": "under_construction",
+      "progressPercent": 14,
+      "handover": "Q4 2027",
+      "handoverSortKey": 2027.4,
+      "tagline": "Hillside villas with city views",
+      "headline": "Eighteen villas, one hillside.",
+      "description": "Eighteen detached villas on a terraced hillside in Lebu, each with a private pool, landscaped garden and five en-suite bedrooms. Foundations are under way on the first six villas.",
+      "highlights": [
+        "Private pool and garden",
+        "Panoramic city views",
+        "Five en-suite bedrooms",
+        "25% down, quarterly installments"
+      ],
+      "amenities": [
+        "Private pool",
+        "Garden",
+        "City views",
+        "Double garage",
+        "Staff quarters",
+        "Security"
+      ],
+      "parking": "Double garage",
+      "coverImage": "assets/img/gs-arrive.jpg",
+      "gallery": [
+        "assets/img/gs-arrive.jpg",
+        "assets/img/gs-hero.jpg",
+        "assets/img/gs-lounge.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg"
+      ],
+      "map": {
+        "xPercent": 25,
+        "yPercent": 85,
+        "pinLabel": "Lebu Villas"
+      },
+      "sortOrder": 4,
+      "floors": 2,
+      "floorsStructurallyComplete": 0,
+      "unitTypes": [
+        {
+          "label": "5 bed villa",
+          "floorPlans": [
+            {
+              "label": "Ground floor",
+              "floorPlanId": "vg"
+            },
+            {
+              "label": "First floor",
+              "floorPlanId": "vf"
+            }
+          ],
+          "sizeM2": 380,
+          "fromPriceEtbMillions": 54,
+          "totalUnits": 18,
+          "availableUnits": 15
+        }
+      ],
+      "paymentPlan": {
+        "downPaymentPercent": 25,
+        "duringConstructionPercent": 55,
+        "onHandoverPercent": 20,
+        "installments": 8,
+        "frequency": "quarterly"
+      },
+      "milestones": [
+        {
+          "label": "Land & title secured",
+          "status": "done",
+          "date": "Aug 2025"
+        },
+        {
+          "label": "Permits approved",
+          "status": "done",
+          "date": "Mar 2026"
+        },
+        {
+          "label": "Foundations",
+          "status": "in_progress",
+          "date": "Villas 1–6"
+        },
+        {
+          "label": "Structure",
+          "status": "planned",
+          "date": "Q1 2027"
+        },
+        {
+          "label": "Facade & roofing",
+          "status": "planned",
+          "date": "Q2 2027"
+        },
+        {
+          "label": "Finishes & services",
+          "status": "planned",
+          "date": "Q3 2027"
+        },
+        {
+          "label": "Handover",
+          "status": "planned",
+          "date": "Q4 2027"
+        }
+      ],
+      "siteUpdates": [
+        {
+          "date": "Oct 2026",
+          "text": "Foundations complete on villas 1–6. Access road graded."
+        },
+        {
+          "date": "Jul 2026",
+          "text": "Excavation and retaining walls on the upper terrace."
+        },
+        {
+          "date": "Mar 2026",
+          "text": "Building permit approved."
+        }
+      ],
+      "nearbyDriveMinutes": {
+        "internationalSchool": 7,
+        "hospital": 12,
+        "shoppingMall": 10,
+        "airport": 25,
+        "ringRoad": 5
+      },
+      "deliveryRecord": null,
+      "crm": {
+        "launchListCount": 0,
+        "updateFollowers": 57,
+        "waitlist": 0
+      }
+    },
+    {
+      "id": "bole",
+      "name": "Bole Sky Residences",
+      "area": "Bole",
+      "type": "apartments",
+      "status": "ready_to_move",
+      "progressPercent": 100,
+      "handover": "Jun 2025",
+      "handoverSortKey": 2025.2,
+      "tagline": "18-storey residences with a retail podium",
+      "headline": "Glass towers on the Bole corridor.",
+      "description": "Two towers on Bole’s main corridor, completed in June 2025. Homes have floor-to-ceiling glazing, covered balconies and two lifts per core, above a ground-floor retail podium. The last nine units, including one penthouse, are ready to move into.",
+      "highlights": [
+        "Ready to move: title transfer within 30 days",
+        "Two lifts per core and full backup power",
+        "Underground parking for 210 cars",
+        "Retail podium with cafés and a pharmacy"
+      ],
+      "amenities": [
+        "Lifts",
+        "Gym",
+        "Rooftop terrace",
+        "Underground parking",
+        "Backup power",
+        "Security",
+        "Play area"
+      ],
+      "parking": "210 spaces",
+      "coverImage": "assets/img/gs-tower.jpg",
+      "gallery": [
+        "assets/img/gs-tower.jpg",
+        "assets/img/gs-enter.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg"
+      ],
+      "map": {
+        "xPercent": 62,
+        "yPercent": 55,
+        "pinLabel": "Bole Sky"
+      },
+      "sortOrder": 5,
+      "floors": 18,
+      "floorsStructurallyComplete": 18,
+      "unitTypes": [
+        {
+          "label": "2 bed",
+          "floorPlans": [
+            {
+              "label": "2 bed",
+              "floorPlanId": "b2"
+            }
+          ],
+          "sizeM2": 128,
+          "fromPriceEtbMillions": 16.2,
+          "totalUnits": 48,
+          "availableUnits": 3
+        },
+        {
+          "label": "3 bed",
+          "floorPlans": [
+            {
+              "label": "3 bed",
+              "floorPlanId": "b3"
+            }
+          ],
+          "sizeM2": 168,
+          "fromPriceEtbMillions": 21.4,
+          "totalUnits": 56,
+          "availableUnits": 4
+        },
+        {
+          "label": "4 bed duplex",
+          "floorPlans": [
+            {
+              "label": "4 bed duplex",
+              "floorPlanId": "b4"
+            }
+          ],
+          "sizeM2": 236,
+          "fromPriceEtbMillions": 31.8,
+          "totalUnits": 24,
+          "availableUnits": 0
+        },
+        {
+          "label": "Penthouse",
+          "floorPlans": [
+            {
+              "label": "Penthouse",
+              "floorPlanId": "ph"
+            }
+          ],
+          "sizeM2": 296,
+          "fromPriceEtbMillions": 58.5,
+          "totalUnits": 4,
+          "availableUnits": 1
+        },
+        {
+          "label": "Retail shop",
+          "floorPlans": [
+            {
+              "label": "Retail shop",
+              "floorPlanId": "ret"
+            }
+          ],
+          "sizeM2": 95,
+          "fromPriceEtbMillions": 22,
+          "totalUnits": 12,
+          "availableUnits": 1
+        }
+      ],
+      "paymentPlan": {
+        "downPaymentPercent": 50,
+        "duringConstructionPercent": 50,
+        "onHandoverPercent": 0,
+        "installments": 12,
+        "frequency": "monthly"
+      },
+      "milestones": [
+        {
+          "label": "Land & title secured",
+          "status": "done",
+          "date": "2021"
+        },
+        {
+          "label": "Permits approved",
+          "status": "done",
+          "date": "2022"
+        },
+        {
+          "label": "Foundations",
+          "status": "done",
+          "date": "2022"
+        },
+        {
+          "label": "Structure",
+          "status": "done",
+          "date": "2024"
+        },
+        {
+          "label": "Facade & roofing",
+          "status": "done",
+          "date": "2024"
+        },
+        {
+          "label": "Finishes & services",
+          "status": "done",
+          "date": "2025"
+        },
+        {
+          "label": "Handover",
+          "status": "done",
+          "date": "Jun 2025"
+        }
+      ],
+      "siteUpdates": [],
+      "nearbyDriveMinutes": {
+        "internationalSchool": 5,
+        "hospital": 7,
+        "shoppingMall": 4,
+        "airport": 8,
+        "ringRoad": 6
+      },
+      "deliveryRecord": {
+        "promised": "Jun 2025",
+        "handedOver": "Jun 2025",
+        "result": "On time"
+      },
+      "crm": {
+        "launchListCount": 0,
+        "updateFollowers": 0,
+        "waitlist": 41
+      }
+    },
+    {
+      "id": "cmcvilla",
+      "name": "CMC Garden Villas",
+      "area": "CMC",
+      "type": "villas",
+      "status": "ready_to_move",
+      "progressPercent": 100,
+      "handover": "Mar 2025",
+      "handoverSortKey": 2025.1,
+      "tagline": "Contemporary villas with private pools",
+      "headline": "Contemporary villas, completed 2025.",
+      "description": "Twenty-four contemporary villas in a gated CMC compound, completed in March 2025. Two 5 bed villas remain, each with a pool terrace, staff quarters and a double garage.",
+      "highlights": [
+        "Ready to move",
+        "A private pool for every villa",
+        "Gated compound with clubhouse",
+        "Staff quarters and double garage"
+      ],
+      "amenities": [
+        "Private pool",
+        "Garden",
+        "Clubhouse",
+        "Double garage",
+        "Staff quarters",
+        "Security"
+      ],
+      "parking": "Double garage",
+      "coverImage": "assets/img/gs-villa-pool.jpg",
+      "gallery": [
+        "assets/img/gs-villa-pool.jpg",
+        "assets/img/gs-living-blue.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg"
+      ],
+      "map": {
+        "xPercent": 80,
+        "yPercent": 37,
+        "pinLabel": "CMC Villas"
+      },
+      "sortOrder": 6,
+      "floors": 2,
+      "floorsStructurallyComplete": 2,
+      "unitTypes": [
+        {
+          "label": "4 bed villa",
+          "floorPlans": [
+            {
+              "label": "Ground floor",
+              "floorPlanId": "vg"
+            },
+            {
+              "label": "First floor",
+              "floorPlanId": "vf"
+            }
+          ],
+          "sizeM2": 320,
+          "fromPriceEtbMillions": 48,
+          "totalUnits": 14,
+          "availableUnits": 0
+        },
+        {
+          "label": "5 bed villa",
+          "floorPlans": [
+            {
+              "label": "Ground floor",
+              "floorPlanId": "vg"
+            },
+            {
+              "label": "First floor",
+              "floorPlanId": "vf"
+            }
+          ],
+          "sizeM2": 410,
+          "fromPriceEtbMillions": 62,
+          "totalUnits": 10,
+          "availableUnits": 2
+        }
+      ],
+      "paymentPlan": {
+        "downPaymentPercent": 50,
+        "duringConstructionPercent": 50,
+        "onHandoverPercent": 0,
+        "installments": 12,
+        "frequency": "monthly"
+      },
+      "milestones": [
+        {
+          "label": "Land & title secured",
+          "status": "done",
+          "date": "2022"
+        },
+        {
+          "label": "Permits approved",
+          "status": "done",
+          "date": "2022"
+        },
+        {
+          "label": "Foundations",
+          "status": "done",
+          "date": "2023"
+        },
+        {
+          "label": "Structure",
+          "status": "done",
+          "date": "2023"
+        },
+        {
+          "label": "Facade & roofing",
+          "status": "done",
+          "date": "2024"
+        },
+        {
+          "label": "Finishes & services",
+          "status": "done",
+          "date": "2024"
+        },
+        {
+          "label": "Handover",
+          "status": "done",
+          "date": "Mar 2025"
+        }
+      ],
+      "siteUpdates": [],
+      "nearbyDriveMinutes": {
+        "internationalSchool": 4,
+        "hospital": 9,
+        "shoppingMall": 6,
+        "airport": 16,
+        "ringRoad": 3
+      },
+      "deliveryRecord": {
+        "promised": "Apr 2025",
+        "handedOver": "Mar 2025",
+        "result": "4 weeks early"
+      },
+      "crm": {
+        "launchListCount": 0,
+        "updateFollowers": 0,
+        "waitlist": 18
+      }
+    },
+    {
+      "id": "ayattown",
+      "name": "Ayat Townhomes",
+      "area": "Ayat",
+      "type": "townhouses",
+      "status": "ready_to_move",
+      "progressPercent": 100,
+      "handover": "Dec 2025",
+      "handoverSortKey": 2025.4,
+      "tagline": "Family townhouses on a quiet Ayat street",
+      "headline": "Family townhouses in Ayat.",
+      "description": "Forty family townhouses close to international schools and the Ayat ring road, handed over in December 2025. Four homes remain, ready to move into.",
+      "highlights": [
+        "Ready to move",
+        "Close to international schools",
+        "Garden terrace and parking",
+        "50% down, 12 monthly installments"
+      ],
+      "amenities": [
+        "Garden terrace",
+        "Parking for 2",
+        "Play area",
+        "Backup power",
+        "Security"
+      ],
+      "parking": "2 per home",
+      "coverImage": "assets/img/gs-house-dusk.jpg",
+      "gallery": [
+        "assets/img/gs-house-dusk.jpg",
+        "assets/img/gs-living-blue.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg"
+      ],
+      "map": {
+        "xPercent": 85,
+        "yPercent": 21,
+        "pinLabel": "Ayat Townhomes"
+      },
+      "sortOrder": 7,
+      "floors": 3,
+      "floorsStructurallyComplete": 3,
+      "unitTypes": [
+        {
+          "label": "4 bed townhouse",
+          "floorPlans": [
+            {
+              "label": "Ground floor",
+              "floorPlanId": "tg"
+            },
+            {
+              "label": "First floor",
+              "floorPlanId": "tf"
+            }
+          ],
+          "sizeM2": 230,
+          "fromPriceEtbMillions": 24.8,
+          "totalUnits": 40,
+          "availableUnits": 4
+        }
+      ],
+      "paymentPlan": {
+        "downPaymentPercent": 50,
+        "duringConstructionPercent": 50,
+        "onHandoverPercent": 0,
+        "installments": 12,
+        "frequency": "monthly"
+      },
+      "milestones": [
+        {
+          "label": "Land & title secured",
+          "status": "done",
+          "date": "2023"
+        },
+        {
+          "label": "Permits approved",
+          "status": "done",
+          "date": "2023"
+        },
+        {
+          "label": "Foundations",
+          "status": "done",
+          "date": "2024"
+        },
+        {
+          "label": "Structure",
+          "status": "done",
+          "date": "2024"
+        },
+        {
+          "label": "Facade & roofing",
+          "status": "done",
+          "date": "2025"
+        },
+        {
+          "label": "Finishes & services",
+          "status": "done",
+          "date": "2025"
+        },
+        {
+          "label": "Handover",
+          "status": "done",
+          "date": "Dec 2025"
+        }
+      ],
+      "siteUpdates": [],
+      "nearbyDriveMinutes": {
+        "internationalSchool": 5,
+        "hospital": 11,
+        "shoppingMall": 6,
+        "airport": 20,
+        "ringRoad": 3
+      },
+      "deliveryRecord": {
+        "promised": "Dec 2025",
+        "handedOver": "Dec 2025",
+        "result": "On time"
+      },
+      "crm": {
+        "launchListCount": 0,
+        "updateFollowers": 0,
+        "waitlist": 9
+      }
+    },
+    {
+      "id": "oldair",
+      "name": "Old Airport Residences",
+      "area": "Old Airport",
+      "type": "apartments",
+      "status": "ready_to_move",
+      "progressPercent": 100,
+      "handover": "Sep 2025",
+      "handoverSortKey": 2025.3,
+      "tagline": "Residences near embassies and schools",
+      "headline": "Space and calm in Old Airport.",
+      "description": "Sixty-four generous apartments in established Old Airport, close to embassies and international schools. Handed over in September 2025; six homes remain.",
+      "highlights": [
+        "Ready to move",
+        "Generous 118–150 m² layouts",
+        "Close to embassies and schools",
+        "Quiet, established neighbourhood"
+      ],
+      "amenities": [
+        "Lifts",
+        "Gym",
+        "Parking",
+        "Backup power",
+        "Security"
+      ],
+      "parking": "1 per home",
+      "coverImage": "assets/img/gs-enter.jpg",
+      "gallery": [
+        "assets/img/gs-enter.jpg",
+        "assets/img/gs-living-bright.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg"
+      ],
+      "map": {
+        "xPercent": 19,
+        "yPercent": 52,
+        "pinLabel": "Old Airport"
+      },
+      "sortOrder": 8,
+      "floors": 10,
+      "floorsStructurallyComplete": 10,
+      "unitTypes": [
+        {
+          "label": "2 bed",
+          "floorPlans": [
+            {
+              "label": "2 bed",
+              "floorPlanId": "b2"
+            }
+          ],
+          "sizeM2": 118,
+          "fromPriceEtbMillions": 15.4,
+          "totalUnits": 32,
+          "availableUnits": 2
+        },
+        {
+          "label": "3 bed",
+          "floorPlans": [
+            {
+              "label": "3 bed",
+              "floorPlanId": "b3"
+            }
+          ],
+          "sizeM2": 150,
+          "fromPriceEtbMillions": 19.6,
+          "totalUnits": 32,
+          "availableUnits": 4
+        }
+      ],
+      "paymentPlan": {
+        "downPaymentPercent": 50,
+        "duringConstructionPercent": 50,
+        "onHandoverPercent": 0,
+        "installments": 12,
+        "frequency": "monthly"
+      },
+      "milestones": [
+        {
+          "label": "Land & title secured",
+          "status": "done",
+          "date": "2022"
+        },
+        {
+          "label": "Permits approved",
+          "status": "done",
+          "date": "2023"
+        },
+        {
+          "label": "Foundations",
+          "status": "done",
+          "date": "2023"
+        },
+        {
+          "label": "Structure",
+          "status": "done",
+          "date": "2024"
+        },
+        {
+          "label": "Facade & roofing",
+          "status": "done",
+          "date": "2024"
+        },
+        {
+          "label": "Finishes & services",
+          "status": "done",
+          "date": "2025"
+        },
+        {
+          "label": "Handover",
+          "status": "done",
+          "date": "Sep 2025"
+        }
+      ],
+      "siteUpdates": [],
+      "nearbyDriveMinutes": {
+        "internationalSchool": 4,
+        "hospital": 6,
+        "shoppingMall": 5,
+        "airport": 16,
+        "ringRoad": 5
+      },
+      "deliveryRecord": {
+        "promised": "Sep 2025",
+        "handedOver": "Sep 2025",
+        "result": "On time"
+      },
+      "crm": {
+        "launchListCount": 0,
+        "updateFollowers": 0,
+        "waitlist": 12
+      }
+    },
+    {
+      "id": "kaz",
+      "name": "Kazanchis Business Tower",
+      "area": "Kazanchis",
+      "type": "commercial",
+      "status": "ready_to_move",
+      "progressPercent": 100,
+      "handover": "Nov 2024",
+      "handoverSortKey": 2024.4,
+      "tagline": "22-storey Grade-A business tower",
+      "headline": "Grade-A offices in Kazanchis.",
+      "description": "A Grade-A office tower in Kazanchis with fitted suites and full floors, 24/7 security, backup power and basement parking. Buy or lease.",
+      "highlights": [
+        "Buy or lease",
+        "Fitted suites from 120 m²",
+        "Full floors up to 410 m²",
+        "24/7 backup power and security"
+      ],
+      "amenities": [
+        "Lifts",
+        "Basement parking",
+        "Backup power",
+        "Reception",
+        "Security"
+      ],
+      "parking": "160 spaces",
+      "coverImage": "assets/img/gs-advisors.jpg",
+      "gallery": [
+        "assets/img/gs-advisors.jpg",
+        "assets/img/gs-glass.jpg",
+        "assets/img/gs-docs.jpg",
+        "assets/img/gs-facade.jpg",
+        "assets/img/gs-keys.jpg"
+      ],
+      "map": {
+        "xPercent": 46,
+        "yPercent": 40,
+        "pinLabel": "Kazanchis Tower"
+      },
+      "sortOrder": 9,
+      "floors": 22,
+      "floorsStructurallyComplete": 22,
+      "unitTypes": [
+        {
+          "label": "Office suite",
+          "floorPlans": [
+            {
+              "label": "Office suite",
+              "floorPlanId": "osuite"
+            }
+          ],
+          "sizeM2": 120,
+          "fromPriceEtbMillions": 18.5,
+          "totalUnits": 36,
+          "availableUnits": 6
+        },
+        {
+          "label": "Office floor",
+          "floorPlans": [
+            {
+              "label": "Office floor",
+              "floorPlanId": "off"
+            }
+          ],
+          "sizeM2": 410,
+          "fromPriceEtbMillions": 65,
+          "totalUnits": 8,
+          "availableUnits": 1
+        }
+      ],
+      "paymentPlan": {
+        "downPaymentPercent": 40,
+        "duringConstructionPercent": 60,
+        "onHandoverPercent": 0,
+        "installments": 12,
+        "frequency": "monthly"
+      },
+      "milestones": [
+        {
+          "label": "Land & title secured",
+          "status": "done",
+          "date": "2020"
+        },
+        {
+          "label": "Permits approved",
+          "status": "done",
+          "date": "2021"
+        },
+        {
+          "label": "Foundations",
+          "status": "done",
+          "date": "2021"
+        },
+        {
+          "label": "Structure",
+          "status": "done",
+          "date": "2023"
+        },
+        {
+          "label": "Facade & roofing",
+          "status": "done",
+          "date": "2023"
+        },
+        {
+          "label": "Finishes & services",
+          "status": "done",
+          "date": "2024"
+        },
+        {
+          "label": "Handover",
+          "status": "done",
+          "date": "Nov 2024"
+        }
+      ],
+      "siteUpdates": [],
+      "nearbyDriveMinutes": {
+        "internationalSchool": 6,
+        "hospital": 5,
+        "shoppingMall": 4,
+        "airport": 12,
+        "ringRoad": 4
+      },
+      "deliveryRecord": {
+        "promised": "Dec 2024",
+        "handedOver": "Nov 2024",
+        "result": "2 weeks early"
+      },
+      "crm": {
+        "launchListCount": 0,
+        "updateFollowers": 0,
+        "waitlist": 6
+      }
+    },
+    {
+      "id": "ayat",
+      "name": "Ayat Family Residences",
+      "area": "Ayat",
+      "type": "apartments",
+      "status": "ready_to_move",
+      "progressPercent": 100,
+      "handover": "Apr 2024",
+      "handoverSortKey": 2024.2,
+      "tagline": "Family apartments near the ring road",
+      "headline": "Family residences, delivered 2024.",
+      "description": "One hundred and twenty family apartments across three buildings, handed over in April 2024. Three 2 bed homes remain, and Phase 2 is in planning.",
+      "highlights": [
+        "Ready to move",
+        "Three buildings around a courtyard",
+        "Close to schools and the ring road",
+        "Phase 2 in planning"
+      ],
+      "amenities": [
+        "Lifts",
+        "Courtyard",
+        "Play area",
+        "Parking",
+        "Security"
+      ],
+      "parking": "1 per home",
+      "coverImage": "assets/img/gs-living-blue.jpg",
+      "gallery": [
+        "assets/img/gs-living-blue.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg",
+        "assets/img/gs-band.jpg"
+      ],
+      "map": {
+        "xPercent": 88,
+        "yPercent": 30,
+        "pinLabel": "Ayat Family"
+      },
+      "sortOrder": 10,
+      "floors": 9,
+      "floorsStructurallyComplete": 9,
+      "unitTypes": [
+        {
+          "label": "2 bed",
+          "floorPlans": [
+            {
+              "label": "2 bed",
+              "floorPlanId": "b2"
+            }
+          ],
+          "sizeM2": 104,
+          "fromPriceEtbMillions": 10.8,
+          "totalUnits": 60,
+          "availableUnits": 3
+        },
+        {
+          "label": "3 bed",
+          "floorPlans": [
+            {
+              "label": "3 bed",
+              "floorPlanId": "b3"
+            }
+          ],
+          "sizeM2": 145,
+          "fromPriceEtbMillions": 14.6,
+          "totalUnits": 60,
+          "availableUnits": 0
+        }
+      ],
+      "paymentPlan": {
+        "downPaymentPercent": 50,
+        "duringConstructionPercent": 50,
+        "onHandoverPercent": 0,
+        "installments": 12,
+        "frequency": "monthly"
+      },
+      "milestones": [
+        {
+          "label": "Land & title secured",
+          "status": "done",
+          "date": "2021"
+        },
+        {
+          "label": "Permits approved",
+          "status": "done",
+          "date": "2022"
+        },
+        {
+          "label": "Foundations",
+          "status": "done",
+          "date": "2022"
+        },
+        {
+          "label": "Structure",
+          "status": "done",
+          "date": "2023"
+        },
+        {
+          "label": "Facade & roofing",
+          "status": "done",
+          "date": "2023"
+        },
+        {
+          "label": "Finishes & services",
+          "status": "done",
+          "date": "2024"
+        },
+        {
+          "label": "Handover",
+          "status": "done",
+          "date": "Apr 2024"
+        }
+      ],
+      "siteUpdates": [],
+      "nearbyDriveMinutes": {
+        "internationalSchool": 5,
+        "hospital": 11,
+        "shoppingMall": 6,
+        "airport": 20,
+        "ringRoad": 3
+      },
+      "deliveryRecord": {
+        "promised": "Apr 2024",
+        "handedOver": "Apr 2024",
+        "result": "On time"
+      },
+      "crm": {
+        "launchListCount": 0,
+        "updateFollowers": 0,
+        "waitlist": 22
+      }
+    },
+    {
+      "id": "gerji",
+      "name": "Gerji Garden Apartments",
+      "area": "Gerji",
+      "type": "apartments",
+      "status": "sold_out",
+      "progressPercent": 100,
+      "handover": "Aug 2022",
+      "handoverSortKey": 2022.3,
+      "tagline": "Garden apartments, fully sold",
+      "headline": "Sold out, delivered 2022.",
+      "description": "Eighty-four apartments around a central garden, handed over in August 2022 and fully sold. Join the list to hear about similar projects.",
+      "highlights": [
+        "Fully sold",
+        "Central garden courtyard",
+        "Owners’ association in place",
+        "Resale units occasionally available"
+      ],
+      "amenities": [
+        "Garden",
+        "Lifts",
+        "Parking",
+        "Security"
+      ],
+      "parking": "1 per home",
+      "coverImage": "assets/img/gs-gather.jpg",
+      "gallery": [
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-living-bright.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg",
+        "assets/img/gs-living-blue.jpg"
+      ],
+      "map": {
+        "xPercent": 75,
+        "yPercent": 63,
+        "pinLabel": "Gerji Garden"
+      },
+      "sortOrder": 11,
+      "floors": 8,
+      "floorsStructurallyComplete": 8,
+      "unitTypes": [
+        {
+          "label": "2 bed",
+          "floorPlans": [
+            {
+              "label": "2 bed",
+              "floorPlanId": "b2"
+            }
+          ],
+          "sizeM2": 108,
+          "fromPriceEtbMillions": 0,
+          "totalUnits": 42,
+          "availableUnits": 0
+        },
+        {
+          "label": "3 bed",
+          "floorPlans": [
+            {
+              "label": "3 bed",
+              "floorPlanId": "b3"
+            }
+          ],
+          "sizeM2": 146,
+          "fromPriceEtbMillions": 0,
+          "totalUnits": 42,
+          "availableUnits": 0
+        }
+      ],
+      "paymentPlan": null,
+      "milestones": [
+        {
+          "label": "Land & title secured",
+          "status": "done",
+          "date": "2019"
+        },
+        {
+          "label": "Permits approved",
+          "status": "done",
+          "date": "2020"
+        },
+        {
+          "label": "Foundations",
+          "status": "done",
+          "date": "2020"
+        },
+        {
+          "label": "Structure",
+          "status": "done",
+          "date": "2021"
+        },
+        {
+          "label": "Facade & roofing",
+          "status": "done",
+          "date": "2021"
+        },
+        {
+          "label": "Finishes & services",
+          "status": "done",
+          "date": "2022"
+        },
+        {
+          "label": "Handover",
+          "status": "done",
+          "date": "Aug 2022"
+        }
+      ],
+      "siteUpdates": [],
+      "nearbyDriveMinutes": {
+        "internationalSchool": 5,
+        "hospital": 8,
+        "shoppingMall": 5,
+        "airport": 12,
+        "ringRoad": 4
+      },
+      "deliveryRecord": {
+        "promised": "Sep 2022",
+        "handedOver": "Aug 2022",
+        "result": "3 weeks early"
+      },
+      "crm": {
+        "launchListCount": 0,
+        "updateFollowers": 0,
+        "waitlist": 0
+      }
+    },
+    {
+      "id": "atlas",
+      "name": "Bole Atlas Residences",
+      "area": "Bole",
+      "type": "apartments",
+      "status": "sold_out",
+      "progressPercent": 100,
+      "handover": "Feb 2021",
+      "handoverSortKey": 2021.1,
+      "tagline": "Boutique residences, fully sold",
+      "headline": "Our first Bole project.",
+      "description": "Galaxy Star’s first Bole project: 52 homes and four penthouses, handed over in February 2021 and fully sold.",
+      "highlights": [
+        "Fully sold",
+        "Four rooftop penthouses",
+        "Our first Bole project",
+        "Resale units occasionally available"
+      ],
+      "amenities": [
+        "Lifts",
+        "Rooftop terrace",
+        "Parking",
+        "Security"
+      ],
+      "parking": "1 per home",
+      "coverImage": "assets/img/gs-lounge.jpg",
+      "gallery": [
+        "assets/img/gs-lounge.jpg",
+        "assets/img/gs-enter.jpg",
+        "assets/img/gs-gather.jpg",
+        "assets/img/gs-rest.jpg",
+        "assets/img/gs-bath.jpg"
+      ],
+      "map": {
+        "xPercent": 56,
+        "yPercent": 65,
+        "pinLabel": "Bole Atlas"
+      },
+      "sortOrder": 12,
+      "floors": 7,
+      "floorsStructurallyComplete": 7,
+      "unitTypes": [
+        {
+          "label": "2 bed",
+          "floorPlans": [
+            {
+              "label": "2 bed",
+              "floorPlanId": "b2"
+            }
+          ],
+          "sizeM2": 120,
+          "fromPriceEtbMillions": 0,
+          "totalUnits": 24,
+          "availableUnits": 0
+        },
+        {
+          "label": "3 bed",
+          "floorPlans": [
+            {
+              "label": "3 bed",
+              "floorPlanId": "b3"
+            }
+          ],
+          "sizeM2": 160,
+          "fromPriceEtbMillions": 0,
+          "totalUnits": 28,
+          "availableUnits": 0
+        },
+        {
+          "label": "Penthouse",
+          "floorPlans": [
+            {
+              "label": "Penthouse",
+              "floorPlanId": "ph"
+            }
+          ],
+          "sizeM2": 280,
+          "fromPriceEtbMillions": 0,
+          "totalUnits": 4,
+          "availableUnits": 0
+        }
+      ],
+      "paymentPlan": null,
+      "milestones": [
+        {
+          "label": "Land & title secured",
+          "status": "done",
+          "date": "2018"
+        },
+        {
+          "label": "Permits approved",
+          "status": "done",
+          "date": "2018"
+        },
+        {
+          "label": "Foundations",
+          "status": "done",
+          "date": "2019"
+        },
+        {
+          "label": "Structure",
+          "status": "done",
+          "date": "2019"
+        },
+        {
+          "label": "Facade & roofing",
+          "status": "done",
+          "date": "2020"
+        },
+        {
+          "label": "Finishes & services",
+          "status": "done",
+          "date": "2020"
+        },
+        {
+          "label": "Handover",
+          "status": "done",
+          "date": "Feb 2021"
+        }
+      ],
+      "siteUpdates": [],
+      "nearbyDriveMinutes": {
+        "internationalSchool": 5,
+        "hospital": 7,
+        "shoppingMall": 4,
+        "airport": 8,
+        "ringRoad": 6
+      },
+      "deliveryRecord": {
+        "promised": "Feb 2021",
+        "handedOver": "Feb 2021",
+        "result": "On time"
+      },
+      "crm": {
+        "launchListCount": 0,
+        "updateFollowers": 0,
+        "waitlist": 0
+      }
+    }
+  ]
+}

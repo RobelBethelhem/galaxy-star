@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Galaxy Star CRM — Insights & newsroom</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../assets/css/crm-tokens.css">
+<link rel="stylesheet" href="../assets/css/crm-ui.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+a{color:var(--k-F3D48C);text-decoration:none}a:hover{color:var(--k-FFE7B0)}
+.lrow{display:grid;grid-template-columns:56px minmax(0,1.7fr) auto auto;gap:12px;align-items:center}
+@media (max-width:1180px){.lrow{grid-template-columns:56px minmax(0,1fr) auto}.lrow .hm{display:none}}
+.covs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.cov{position:relative;aspect-ratio:4/3;border-radius:10px;overflow:hidden;border:2px solid transparent;padding:0;cursor:pointer;background:var(--k-111A3A)}
+.cov.on{border-color:var(--k-D9AE5F)}
+.cov img{width:100%;height:100%;object-fit:cover;display:block}
+.bar2{display:flex;align-items:flex-end;gap:6px;height:90px;padding-top:6px}
+.bar2 i{flex:1;border-radius:6px 6px 0 0;background:linear-gradient(180deg,var(--k-F3D48C),var(--k-D9AE5F));min-height:4px}
+.cnt2{font:700 11px Manrope,sans-serif;color:var(--k-8690B0);text-transform:none;letter-spacing:0}
+.cnt2.bad{color:var(--k-FF9C9C)}
+</style>
+</helmet>
+<div class="{{rootCls}}">
+  <aside class="side" aria-label="CRM navigation">
+    <a href="{{CP.CrmDashboard}}" aria-label="Galaxy Star CRM — dashboard" style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 4px 8px 12px; position: relative"><img class="lg lg-d" src="../assets/brand/gs-lockup-dark.min.png" alt="Galaxy Star Real Estate"><img class="lg lg-l" src="../assets/brand/gs-lockup-light.min.png" alt="Galaxy Star Real Estate"><span style="font-size: 10px; font-weight: 800; letter-spacing: .3em; color: var(--k-8690B0)">CRM · CMS</span></a>
+    <sc-for list="{{nav}}" as="g" hint-placeholder-count="6">
+      <nav class="ng" aria-label="{{g.title}}">
+        <span class="ngt">{{g.title}}</span>
+        <sc-for list="{{g.items}}" as="it" hint-placeholder-count="2">
+          <a class="{{it.cls}}" href="{{it.href}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{it.icon}}"></path></svg><span>{{it.label}}</span><sc-if value="{{it.hasBadge}}" hint-placeholder-val="{{ false }}"><span class="{{it.badgeCls}}">{{it.badge}}</span></sc-if></a>
+        </sc-for>
+      </nav>
+    </sc-for>
+    <div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px; position: relative">
+      <a href="{{CP.Main}}" style="display: flex; gap: 10px; align-items: center; padding: 12px; border-radius: 12px; background: rgb(var(--r-75-227-154) / .06); border: 1px solid rgb(var(--r-75-227-154) / .25); color: var(--k-C9D0E6); font-size: 12px"><span class="live">Live</span><span>Website in sync · view site ↗</span></a>
+      <div style="display: flex; gap: 10px; align-items: center; padding: 10px 8px">
+        <span class="av" style="width: 36px; height: 36px; font-size: 12px">ST</span>
+        <span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><strong style="font-size: 13px">Selam Tesfaye</strong><span class="sub">Sales Manager</span></span>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><span class="sr">Search</span><input type="search" placeholder="Search leads, listings, projects, articles…"><span class="kbd">/</span></label>
+      <button type="button" class="ib" onClick="{{toggleTheme}}" aria-label="{{themeLabel}}"><sc-if value="{{isDarkT}}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg></sc-if><sc-if value="{{isLightT}}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"></path></svg></sc-if></button>
+      <button type="button" class="ib" aria-label="Notifications, 4 unread"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0"></path></svg><span class="dotn"></span></button>
+      <a class="btn btn-gold" href="{{CP.CrmLeads}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>New lead</a>
+    </header>
+
+    <main class="content">
+      <div class="pgh">
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <span class="live">Live on the Insights page</span>
+          <h1>Insights &amp; newsroom</h1>
+          <span class="sub" style="font-size: 13px">Articles, press releases, the monthly brief and media requests. Every article can carry a call to action that links into Properties or Projects with a filter applied.</span>
+        </div>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap"><a class="btn btn-ghost" href="{{CP.Insights}}">View Insights page ↗</a><button type="button" class="btn btn-gold" onClick="{{newArticle}}">+ New article</button></div>
+      </div>
+      <div class="tabs2" role="tablist" aria-label="Section"><sc-for list="{{sec}}" as="t" hint-placeholder-count="4"><button type="button" role="tab" aria-selected="{{t.sel}}" class="{{t.cls}}" onClick="{{t.pick}}">{{t.label}}<span class="n">{{t.n}}</span></button></sc-for></div>
+
+      <sc-if value="{{sA}}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-direction: column; gap: 16px">
+          <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center"><div class="seg" role="group" aria-label="Status"><sc-for list="{{stOpts}}" as="o" hint-placeholder-count="5"><button type="button" class="{{o.cls}}" onClick="{{o.pick}}">{{o.label}}</button></sc-for></div><label class="sub" style="display: flex; gap: 8px; align-items: center; font-weight: 700">Category<select class="sel" value="{{catF}}" onChange="{{setCatF}}"><option value="">All categories</option><option value="market">Market reports</option><option value="guides">Buyer guides</option><option value="diaspora">Diaspora</option><option value="news">Project news</option><option value="press">Press releases</option></select></label></div>
+          <div class="split">
+            <section class="l card" style="padding: 8px" aria-label="Articles">
+              <sc-for list="{{list}}" as="a" hint-placeholder-count="10">
+                <button type="button" class="{{a.rowCls}}" onClick="{{a.pick}}" aria-pressed="{{a.selStr}}">
+                  <span class="lrow" style="width: 100%">
+                    <img class="thb" src="{{a.img}}" alt="">
+                    <span style="display: flex; flex-direction: column; gap: 3px; min-width: 0"><strong style="font-size: 14px; line-height: 1.35">{{a.title}}</strong><span class="sub">{{a.catLabel}} · {{a.dateTxt}} · {{a.author}}</span></span>
+                    <span class="hm sub" style="text-align: right; line-height: 1.5">{{a.views}} views<br><strong style="color: var(--k-F3D48C)">{{a.leads}} leads</strong></span>
+                    <span class="{{a.stCls}}">{{a.stTxt}}</span>
+                  </span>
+                </button>
+              </sc-for>
+            </section>
+            <aside class="r" aria-label="Edit article">
+              <section class="card">
+                <div class="ch"><span style="display: flex; flex-direction: column; gap: 4px; min-width: 0"><h2 class="ct" style="font-size: 16px; line-height: 1.35">{{e.title}}</h2><span class="sub">{{e.catLabel}} · {{e.wordsTxt}}</span></span><span class="{{e.stCls}}">{{e.stTxt}}</span></div>
+                <div class="tabs2" role="tablist" aria-label="Editor"><sc-for list="{{etabs}}" as="t" hint-placeholder-count="4"><button type="button" role="tab" aria-selected="{{t.sel}}" class="{{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for></div>
+                <sc-if value="{{tC}}" hint-placeholder-val="{{ true }}">
+                  <div style="display: flex; flex-direction: column; gap: 12px">
+                    <label class="f">Title<input type="text" value="{{e.title}}" onChange="{{setF.title}}"></label>
+                    <div class="fg"><label class="f">Category<select value="{{e.cat}}" onChange="{{setF.cat}}"><option value="market">Market report</option><option value="guides">Buyer guide</option><option value="diaspora">Diaspora</option><option value="news">Project news</option><option value="press">Press release</option></select></label><label class="f">Author<select value="{{e.author}}" onChange="{{setF.author}}"><option>Galaxy Star Research</option><option>Galaxy Star Projects team</option><option>Galaxy Star Communications</option></select></label></div>
+                    <label class="f">Excerpt<textarea value="{{e.excerpt}}" onChange="{{setF.excerpt}}"></textarea></label>
+                    <div class="f">Cover image<div class="covs" style="margin-top: 4px"><sc-for list="{{e.covers}}" as="c" hint-placeholder-count="8"><button type="button" class="{{c.cls}}" onClick="{{c.pick}}" aria-pressed="{{c.sel}}" aria-label="{{c.aria}}"><img src="{{c.img}}" alt=""></button></sc-for></div></div>
+                    <div style="display: flex; gap: 12px; align-items: center; justify-content: space-between"><span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 13.5px">Featured on the Insights page</strong><span class="sub">Replaces the current featured report</span></span><button type="button" class="{{e.featCls}}" onClick="{{toggleFeat}}" aria-pressed="{{e.featStr}}" aria-label="Featured"></button></div>
+                  </div>
+                </sc-if>
+                <sc-if value="{{tB}}" hint-placeholder-val="{{ false }}">
+                  <div style="display: flex; flex-direction: column; gap: 8px">
+                    <sc-for list="{{e.blocks}}" as="b" hint-placeholder-count="6"><div class="blk"><span class="bt">{{b.type}}</span><span class="bx">{{b.text}}</span><span class="mv2"><button type="button" onClick="{{b.up}}" aria-label="Move up"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 15l6-6 6 6"></path></svg></button><button type="button" onClick="{{b.del}}" aria-label="Delete block"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></span></div></sc-for>
+                    <div style="display: flex; flex-wrap: wrap; gap: 6px; padding-top: 6px"><span class="sub" style="align-self: center">Add:</span><sc-for list="{{addBlocks}}" as="b" hint-placeholder-count="6"><button type="button" class="cp" onClick="{{b.add}}">+ {{b.label}}</button></sc-for></div>
+                    <div class="note2" style="display: flex; flex-direction: column; gap: 10px">
+                      <strong style="font-size: 13px">Call to action inside the article</strong>
+                      <div class="fg"><label class="f">Button text<input type="text" value="{{e.ctaBtn}}" onChange="{{setF.ctaBtn}}"></label><label class="f">Links to<select value="{{e.ctaTo}}" onChange="{{setF.ctaTo}}"><option value="projs|s-uc">Projects · Under construction</option><option value="projs|s-cs">Projects · Coming soon</option><option value="projs|p-summit">Project · Summit Park</option><option value="projs|p-sarbet">Project · Sarbet Heights</option><option value="props|">Properties · all</option><option value="props|t-villa">Properties · Villas</option><option value="props|t-apartment">Properties · Apartments</option><option value="props|a-Bole">Properties · Bole</option><option value="dia|">Diaspora &amp; Investment</option></select></label></div>
+                      <span class="sub">Clicks are tracked: {{e.ctaClicks}} clicks · {{e.leads}} leads this month.</span>
+                    </div>
+                  </div>
+                </sc-if>
+                <sc-if value="{{tS}}" hint-placeholder-val="{{ false }}">
+                  <div style="display: flex; flex-direction: column; gap: 12px">
+                    <label class="f">Page address<input type="text" value="{{e.slug}}" readonly></label>
+                    <label class="f"><span style="display: flex; justify-content: space-between">Search title <span class="{{e.mtCls}}">{{e.mtLen}} / 60</span></span><input type="text" value="{{e.mt}}" onChange="{{setF.mt}}"></label>
+                    <label class="f"><span style="display: flex; justify-content: space-between">Search description <span class="{{e.mdCls}}">{{e.mdLen}} / 155</span></span><textarea value="{{e.md}}" onChange="{{setF.md}}"></textarea></label>
+                    <div class="serp2" aria-label="Search result preview"><span class="u">galaxystar.et › insights › {{e.slugShort}}</span><span class="t">{{e.mt}}</span><span class="d">{{e.md}}</span></div>
+                  </div>
+                </sc-if>
+                <sc-if value="{{tP}}" hint-placeholder-val="{{ false }}">
+                  <div style="display: flex; flex-direction: column; gap: 12px">
+                    <div class="f">Workflow<div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px"><sc-for list="{{e.flow}}" as="w" hint-placeholder-count="4"><button type="button" class="{{w.cls}}" onClick="{{w.pick}}" aria-pressed="{{w.sel}}">{{w.label}}</button></sc-for></div></div>
+                    <div class="fg"><label class="f">Publish date<input type="date" value="{{e.date}}" onChange="{{setF.date}}"></label><label class="f">Time<input type="time" value="{{e.time}}" onChange="{{setF.time}}"></label></div>
+                    <div style="display: flex; gap: 12px; align-items: center; justify-content: space-between"><span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 13.5px">Amharic version</strong><span class="sub">{{e.amTxt}}</span></span><button type="button" class="{{e.amCls}}" onClick="{{toggleAm}}" aria-pressed="{{e.amStr}}" aria-label="Amharic version ready"></button></div>
+                    <div style="display: flex; gap: 12px; align-items: center; justify-content: space-between"><span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 13.5px">Include in the next monthly brief</strong><span class="sub">Goes to {{subsTotal}} subscribers</span></span><button type="button" class="{{e.briefCls}}" onClick="{{toggleBrief}}" aria-pressed="{{e.briefStr}}" aria-label="Include in monthly brief"></button></div>
+                    <div class="kv2"><div><b>{{e.views}}</b><span>Views</span></div><div><b>{{e.read}}</b><span>Avg. read time</span></div><div><b>{{e.ctaClicks}}</b><span>CTA clicks</span></div><div><b>{{e.leads}}</b><span>Leads</span></div></div>
+                  </div>
+                </sc-if>
+                <div style="display: flex; gap: 10px; justify-content: space-between; align-items: center; flex-wrap: wrap; border-top: 1px solid var(--k-1C2850); padding-top: 14px"><span class="sub">{{e.dirtyTxt}}</span><span style="display: flex; gap: 8px"><button type="button" class="btn btn-ghost" onClick="{{discard}}">Discard</button><button type="button" class="btn btn-gold" onClick="{{save}}">{{e.saveTxt}}</button></span></div>
+              </section>
+              <section class="card" aria-labelledby="apv-h">
+                <div class="ch"><h2 id="apv-h" class="ct">Card preview</h2><span class="sub">Insights grid</span></div>
+                <div class="prevw"><div class="bar"><i></i><i></i><i></i><span>galaxystar.et/insights</span></div>
+                  <div class="wcard"><div class="wi"><img src="{{e.cover}}" alt=""><span class="ws" style="color: #F3D48C">{{e.catLabel}}</span></div><div class="wb"><span style="font-size: 11.5px; font-weight: 700; opacity: .6">{{e.dateTxt}} · {{e.readMin}} min read</span><strong style="font-size: 15px; line-height: 1.35">{{e.title}}</strong><span style="font-size: 12.5px; line-height: 1.6; opacity: .75">{{e.excerpt}}</span></div></div>
+                </div>
+              </section>
+            </aside>
+          </div>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{sS}}" hint-placeholder-val="{{ false }}">
+        <div style="display: flex; flex-direction: column; gap: 16px">
+          <div class="kv2"><sc-for list="{{topicStats}}" as="t" hint-placeholder-count="5"><div><b>{{t.n}}</b><span>{{t.label}}</span></div></sc-for></div>
+          <div class="split">
+            <section class="l card"><div class="ch"><h2 class="ct">Recent subscribers</h2><button type="button" class="btn btn-ghost" onClick="{{exportSubs}}">Export CSV</button></div>
+              <div class="tw" style="overflow-x: auto"><table class="tbl" style="width: 100%"><thead><tr><th>Contact</th><th>Topics</th><th>Frequency</th><th>Signed up on</th><th>Date</th></tr></thead><tbody><sc-for list="{{subs}}" as="r" hint-placeholder-count="6"><tr><td><strong>{{r.c}}</strong></td><td>{{r.t}}</td><td>{{r.f}}</td><td>{{r.p}}</td><td>{{r.d}}</td></tr></sc-for></tbody></table></div>
+            </section>
+            <aside class="r">
+              <section class="card"><div class="ch"><h2 class="ct">Growth</h2><span class="sub">New subscribers per month</span></div><div class="bar2" aria-label="Subscribers per month, May to October"><sc-for list="{{growth}}" as="g" hint-placeholder-count="6"><i style="height: {{g.h}}%" title="{{g.label}}"></i></sc-for></div><div class="sub" style="display: flex; justify-content: space-between"><span>May</span><span>Oct</span></div></section>
+              <section class="card"><div class="ch"><h2 class="ct">Monthly brief · November</h2><span class="{{briefStCls}}">{{briefSt}}</span></div><span class="sub" style="line-height: 1.6">{{briefIncl}} articles selected · goes to {{subsTotal}} subscribers on 1 Dec at 08:00.</span><button type="button" class="btn btn-gold" onClick="{{scheduleBrief}}">Schedule the brief</button></section>
+            </aside>
+          </div>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{sM}}" hint-placeholder-val="{{ false }}">
+        <div class="split">
+          <section class="l card"><div class="ch"><h2 class="ct">Media kit requests</h2><span class="sub">From the press room on the Insights page</span></div>
+            <div class="tw" style="overflow-x: auto"><table class="tbl" style="width: 100%"><thead><tr><th>Requester</th><th>Publication</th><th>Date</th><th>Status</th><th><span class="sr">Action</span></th></tr></thead><tbody><sc-for list="{{media}}" as="m" hint-placeholder-count="5"><tr><td><strong>{{m.n}}</strong><br><span class="sub">{{m.e}}</span></td><td>{{m.pub}}</td><td>{{m.d}}</td><td><span class="{{m.stCls}}">{{m.st}}</span></td><td><button type="button" class="btn btn-ghost" onClick="{{m.send}}">{{m.btn}}</button></td></tr></sc-for></tbody></table></div>
+          </section>
+          <aside class="r"><section class="card"><div class="ch"><h2 class="ct">Media kit files</h2></div><sc-for list="{{kit}}" as="k" hint-placeholder-count="4"><div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--k-1C2850)"><span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 13.5px">{{k.n}}</strong><span class="sub">{{k.d}}</span></span><button type="button" class="btn btn-ghost">Replace</button></div></sc-for><label class="f">Media contact shown on the site<input type="text" value="[Name] · Communications · [press@email-address]" readonly></label></section></aside>
+        </div>
+      </sc-if>
+      <sc-if value="{{hasToast}}" hint-placeholder-val="{{ false }}"><div class="toast" role="status">{{toast}}</div></sc-if>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["dark","light"],"default":"dark","section":"Theme"},"motion":{"editor":"boolean","default":true,"section":"Motion"},"$preview":{"width":1440,"height":1900}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { theme: null, sec: 'a', st: 'all', catF: '', sel: 'a01', etab: 'c', over: {}, draft: {}, extra: [], mediaSent: {}, briefSched: false, toast: '' };
+  }
+  get CPX() {
+    const l = (this.state && this.state.theme ? this.state.theme : (this.props.theme === 'light' ? 'light' : 'dark')) === 'light';
+    const o = {};
+    ['CrmDashboard', 'CrmLeads', 'CrmPipeline', 'CrmLead', 'CrmSchedule', 'CrmInventory', 'CrmListings', 'CrmProjects', 'CrmLeadGen', 'CrmWebsite', 'CrmContent', 'CrmCompany', 'CrmReports', 'Main', 'Properties', 'Projects', 'Property', 'Diaspora', 'Insights', 'About'].forEach((n) => { o[n] = (l ? n + 'Light' : n) + '.dc.html'; });
+    return o;
+  }
+  componentWillUnmount() { clearTimeout(this._tt); }
+  renderVals() {
+    const s = this.state;
+    const THEME = this.state.theme || (this.props.theme === 'light' ? 'light' : 'dark');
+    const CP = this.CPX;
+    const active = 'content';
+    const I = {
+      dash: 'M4 13h6V4H4zM14 20h6v-9h-6zM14 4v4h6V4zM4 20h6v-3H4z',
+      leads: 'M16 20v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M22 20v-1a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8',
+      user: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6',
+      cal: 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4',
+      bld: 'M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3',
+      form: 'M5 4h14v16H5zM9 9h6M9 13h6M9 17h3',
+      mega: 'M3 11v2a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1zM17 8a5 5 0 0 1 0 8',
+      globe: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z',
+      chart: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
+      shield: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z'
+    };
+    const N = (key, label, href, icon, badge, badgeCls) => ({ label, href, icon, cls: 'ni' + (key === active ? ' on' : ''), hasBadge: !!badge, badge: badge || '', badgeCls: badgeCls || 'badge' });
+    const nav = [
+      { title: 'Overview', items: [N('dash', 'Dashboard', CP.CrmDashboard, I.dash)] },
+      { title: 'Sales', items: [N('inbox', 'Leads inbox', CP.CrmLeads, 'M4 13h4l2 3h4l2-3h4M4 13l2-8h12l2 8v6H4z', '18', 'badge'), N('pipe', 'Pipeline', CP.CrmPipeline, I.leads, '12', 'badge g'), N('lead', 'Customers', CP.CrmLead, I.user), N('sched', 'Follow-ups & visits', CP.CrmSchedule, I.cal, '7')] },
+      { title: 'Inventory', items: [N('inv', 'Units & reservations', CP.CrmInventory, I.bld), N('listings', 'Website listings', CP.CrmListings, 'M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z'), N('projects', 'Projects', CP.CrmProjects, 'M4 21V9h7v12M11 13h9v8M2 21h20M6 9V4l9 3M15 7v6')] },
+      { title: 'Marketing', items: [N('gen', 'Lead capture & forms', CP.CrmLeadGen, I.form), N('camp', 'Campaigns & UTM', CP.CrmLeadGen, I.mega)] },
+      { title: 'Website CMS', items: [N('web', 'Home & pages', CP.CrmWebsite, I.globe), N('content', 'Insights & newsroom', CP.CrmContent, 'M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2zM17 9h3v10a2 2 0 0 1-2 2M8 9h5M8 13h5M8 17h3'), N('company', 'Menu, about & careers', CP.CrmCompany, 'M3 8h18v12H3zM8 8V5h8v3M3 13h18')] },
+      { title: 'Admin', items: [N('rep', 'Reports', CP.CrmReports, I.chart), N('roles', 'Users, roles & audit', CP.CrmReports, I.shield)] }
+    ];
+    const IM = { tower: '../assets/img/gs-tower.jpg', hero: '../assets/img/gs-hero.jpg', enter: '../assets/img/gs-enter.jpg', keys: '../assets/img/gs-keys.jpg', facade: '../assets/img/gs-facade.jpg', docs: '../assets/img/gs-docs.jpg', dusk: '../assets/img/gs-house-dusk.jpg', advisors: '../assets/img/gs-advisors.jpg', glass: '../assets/img/gs-glass.jpg', bright: '../assets/img/gs-living-bright.jpg', arrive: '../assets/img/gs-arrive.jpg', lounge: '../assets/img/gs-lounge.jpg', villa: '../assets/img/gs-villa-pool.jpg' };
+    const CATS = { market: 'Market report', guides: 'Buyer guide', diaspora: 'Diaspora', news: 'Project news', press: 'Press release' };
+    const AU = { market: 'Galaxy Star Research', guides: 'Galaxy Star Research', diaspora: 'Galaxy Star Research', news: 'Galaxy Star Projects team', press: 'Galaxy Star Communications' };
+    const Z = (id, cat, st, date, views, leads, img, title, excerpt, blocks, cta, feat) => ({ id, cat, st, date, views, leads, img, title, excerpt, author: AU[cat], blocks, ctaBtn: cta[0], ctaTo: cta[1], feat: !!feat, time: '09:00', am: st === 'pub' && views > 2000, brief: false });
+    const B = (t, x) => [t, x];
+    const ART = [
+      Z('a01', 'market', 'pub', '2026-10-28', 3120, 22, IM.tower, 'Addis Ababa homes market: Q3 2026 review', 'Where buyer demand moved this quarter, which home types sold fastest and what to watch before year-end.', [B('Lead', 'Demand for ready-to-move homes stayed strong through the third quarter…'), B('Key figures', '[00]% enquiries vs Q2 · [00] days to reserve · [00]% diaspora'), B('Heading', 'Ready-to-move homes sold first'), B('Paragraph', 'Buyers who need to move within a year continued to favour finished buildings…'), B('CTA', 'Comparing off-plan projects? → See projects under construction'), B('List', 'Launch pricing · exchange rates · handover dates')], ['See projects under construction', 'projs|s-uc'], true),
+      Z('p01', 'press', 'pub', '2026-10-21', 1880, 31, IM.hero, 'Galaxy Star opens the launch list for Summit Park Residences', 'Registrations open for 160 homes around a two-acre private park in Summit.', [B('Lead', 'ADDIS ABABA, 21 October 2026 — Galaxy Star Real Estate today opened registrations…'), B('Quote', '“Families told us they want green space they can walk to.”'), B('List', '160 homes · pool club · handover 2029 · 10% down'), B('CTA', 'Want first choice of floors? → Join the launch list')], ['Join the launch list', 'projs|p-summit']),
+      Z('g01', 'guides', 'pub', '2026-10-14', 2410, 12, IM.enter, 'Off-plan or ready to move? How to choose', 'Both can be the right decision. The difference is how much you value certainty today.', [B('Lead', 'Both can be the right decision…'), B('Heading', 'When ready-to-move makes sense'), B('List', 'Move within 12 months · inspect the unit · rent straight away'), B('Heading', 'When off-plan makes sense'), B('CTA', 'See both side by side → Compare homes')], ['Compare homes', 'props|']),
+      Z('d01', 'diaspora', 'pub', '2026-10-07', 2950, 26, IM.keys, 'Buying from abroad: the diaspora checklist, step by step', 'The steps that keep the process safe when you cannot be in Addis Ababa in person.', [B('Lead', 'Many Ethiopians abroad buy a home without travelling until handover…'), B('Heading', '1. Start with a video consultation'), B('Heading', '2. Verify before you pay'), B('CTA', 'Buying from abroad? → See the diaspora service')], ['See the diaspora service', 'dia|']),
+      Z('n01', 'news', 'pub', '2026-10-02', 740, 4, IM.facade, 'Sarbet Heights reaches floor 7', 'The structure passes the halfway mark on schedule.', [B('Lead', 'Construction at Sarbet Heights passed the halfway mark…'), B('Key figures', '48% · 7 of 12 floors · Q3 2027'), B('CTA', 'Follow every milestone → Open Sarbet Heights')], ['Open Sarbet Heights', 'projs|p-sarbet']),
+      Z('g02', 'guides', 'pub', '2026-09-23', 4210, 18, IM.docs, 'How to verify a title deed in Addis Ababa before you pay', 'A title check takes days, not weeks.', [B('Lead', 'A title check takes days, not weeks…'), B('List', 'Title deed · building permit · encumbrance check'), B('Quote', 'If a seller cannot show the title and permit, walk away.'), B('CTA', 'Every listing is title-checked → Browse verified homes')], ['Browse verified homes', 'props|']),
+      Z('m02', 'market', 'pub', '2026-09-16', 3380, 15, IM.dusk, 'Bole, CMC or Ayat? Where your budget goes further', 'Three neighbourhoods, three trade-offs.', [B('Lead', 'Three popular neighbourhoods…'), B('Key figures', 'From 16.2M Bole · 27.5M CMC · 10.8M Ayat'), B('CTA', 'See what your budget buys → Browse homes by area')], ['Browse homes by area', 'props|']),
+      Z('d02', 'diaspora', 'pub', '2026-09-02', 1990, 9, IM.advisors, 'Paying in USD: how diaspora installment plans work', 'How the schedule, currency and receipts work.', [B('Lead', 'Most diaspora buyers pay in installments…'), B('List', 'ETB contract · company account · receipts in 2 days'), B('CTA', 'See a sample schedule in USD → Open a payment plan')], ['Open a payment plan', 'projs|p-sarbet']),
+      Z('p02', 'press', 'pub', '2026-07-22', 920, 3, IM.glass, 'Galaxy Plaza Megenagna completes basement and piling works', 'The development moves to the retail podium frame.', [B('Lead', 'ADDIS ABABA, 22 July 2026 —…'), B('CTA', 'Homes, offices and shops → Explore Galaxy Plaza')], ['Explore Galaxy Plaza', 'projs|s-uc']),
+      Z('n04', 'news', 'sched', '2026-11-12', 0, 0, IM.white2 || IM.bright, 'CMC Townhomes: windows complete on block A', 'Facade works reach the halfway point at CMC Townhomes.', [B('Lead', 'Windows are now installed on 22 of 36 homes…'), B('CTA', 'Follow the build → CMC Townhomes')], ['Follow the build', 'projs|s-uc']),
+      Z('g04', 'guides', 'review', '2026-11-18', 0, 0, IM.villa, 'Villa or townhouse? Space, cost and upkeep compared', 'What changes when you choose a detached villa over a townhouse.', [B('Lead', 'Families moving up from an apartment usually compare…'), B('CTA', 'See villas → Properties · Villas')], ['See villas', 'props|t-villa']),
+      Z('m03', 'market', 'draft', '2026-12-02', 0, 0, IM.arrive, 'Five neighbourhoods to watch in 2027', 'Infrastructure, schools and new projects shaping demand next year.', [B('Lead', 'Draft — add the opening paragraph'), B('Heading', 'Lebu')], ['See projects coming soon', 'projs|s-cs'])
+    ].concat(s.extra);
+    const ST = { pub: ['Published', 'cp ok'], sched: ['Scheduled', 'cp bl'], review: ['In review', 'cp am'], draft: ['Draft', 'cp'] };
+    const full = (x) => Object.assign({}, x, s.over[x.id] || {});
+    const ALL = ART.map(full);
+    const a0 = ALL.find((x) => x.id === s.sel) || ALL[0];
+    const e0 = Object.assign({}, a0, s.draft);
+    const dirty = Object.keys(s.draft).length > 0;
+    const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    const dt = (d) => { const p = d.split('-').map(Number); return p[2] + ' ' + MON[p[1] - 1] + ' ' + p[0]; };
+    const list = ALL.filter((x) => (s.st === 'all' || x.st === s.st) && (!s.catF || x.cat === s.catF)).sort((a, b) => (a.date < b.date ? 1 : -1));
+    const toast = (t) => { this.setState({ toast: t }); clearTimeout(this._tt); this._tt = setTimeout(() => this.setState({ toast: '' }), 2600); };
+    const setD = (patch) => this.setState({ draft: Object.assign({}, s.draft, patch) });
+    const setF = (k) => (ev) => setD({ [k]: ev.target.value });
+    const blocks = e0.blocks;
+    const words = blocks.reduce((a, b) => a + b[1].split(/\s+/).length, 0) * 6;
+    const slug = '/insights/' + e0.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+    const mt = e0.mt !== undefined ? e0.mt : e0.title + ' | Galaxy Star';
+    const md = e0.md !== undefined ? e0.md : e0.excerpt;
+    const subsTotal = 1284;
+    const briefIncl = ALL.filter((x) => x.brief).length + 3;
+    const MEDIA = [['[Journalist name]', 'newsroom@[publication]', 'Business daily', '30 Oct'], ['[Editor name]', 'desk@[magazine]', 'Property magazine', '24 Oct'], ['[Producer name]', 'tv@[broadcaster]', 'Broadcaster', '21 Oct'], ['[Writer name]', 'hello@[blog]', 'Diaspora blog', '12 Oct']];
+
+    return {
+      rootCls: 'crm' + (THEME === 'light' ? ' light' : '') + (this.props.motion === false ? ' still' : ''), CP, isLightT: THEME === 'light', isDarkT: THEME !== 'light', themeLabel: THEME === 'light' ? 'Switch to dark theme' : 'Switch to light theme', toggleTheme: () => this.setState({ theme: THEME === 'light' ? 'dark' : 'light' }),
+      nav,
+      sec: [['a', 'Articles', ALL.length], ['s', 'Subscribers', subsTotal.toLocaleString('en-US')], ['m', 'Media kit requests', MEDIA.length]].map(([k, label, n]) => ({ label, n, sel: s.sec === k ? 'true' : 'false', cls: s.sec === k ? 'on' : '', pick: () => this.setState({ sec: k }) })),
+      sA: s.sec === 'a', sS: s.sec === 's', sM: s.sec === 'm',
+      stOpts: [['all', 'All'], ['pub', 'Published'], ['sched', 'Scheduled'], ['review', 'In review'], ['draft', 'Drafts']].map(([k, label]) => ({ label: label + ' ' + ALL.filter((x) => k === 'all' || x.st === k).length, cls: s.st === k ? 'on' : '', pick: () => this.setState({ st: k }) })),
+      catF: s.catF, setCatF: (ev) => this.setState({ catF: ev.target.value }),
+      list: list.map((x) => ({ title: x.title, img: x.img, catLabel: CATS[x.cat], dateTxt: dt(x.date), author: x.author, views: x.views.toLocaleString('en-US'), leads: x.leads, stTxt: ST[x.st][0], stCls: ST[x.st][1], rowCls: 'row' + (x.id === a0.id ? ' on' : ''), selStr: x.id === a0.id ? 'true' : 'false', pick: () => this.setState({ sel: x.id, draft: {} }) })),
+      newArticle: () => { const id = 'x' + (s.extra.length + 1); this.setState({ extra: s.extra.concat([Z(id, 'guides', 'draft', '2026-12-10', 0, 0, IM.bright, 'Untitled article', 'Write a one-sentence summary for the card.', [B('Lead', 'Start writing…')], ['Browse properties', 'props|'])]), sel: id, draft: {}, etab: 'c', st: 'all', sec: 'a' }); toast('New draft created'); },
+      etabs: [['c', 'Content'], ['b', 'Blocks & CTA'], ['s', 'SEO'], ['p', 'Publishing']].map(([k, label]) => ({ label, sel: s.etab === k ? 'true' : 'false', cls: s.etab === k ? 'on' : '', pick: () => this.setState({ etab: k }) })),
+      tC: s.etab === 'c', tB: s.etab === 'b', tS: s.etab === 's', tP: s.etab === 'p',
+      e: {
+        title: e0.title, cat: e0.cat, catLabel: CATS[e0.cat], author: e0.author, excerpt: e0.excerpt, cover: e0.img, date: e0.date, time: e0.time, dateTxt: dt(e0.date), readMin: Math.max(2, Math.round(words / 220)),
+        stTxt: ST[e0.st][0], stCls: ST[e0.st][1], wordsTxt: words + ' words · ' + blocks.length + ' blocks',
+        covers: [IM.tower, IM.hero, IM.enter, IM.keys, IM.docs, IM.dusk, IM.glass, IM.villa].map((img, i) => ({ img, sel: img === e0.img ? 'true' : 'false', cls: 'cov' + (img === e0.img ? ' on' : ''), aria: 'Use cover photo ' + (i + 1), pick: () => setD({ img }) })),
+        featCls: 'sw2' + (e0.feat ? ' on' : ''), featStr: e0.feat ? 'true' : 'false',
+        blocks: blocks.map((b, i) => ({ type: b[0], text: b[1], up: () => { if (!i) return; const a = blocks.slice(); const t = a[i - 1]; a[i - 1] = a[i]; a[i] = t; setD({ blocks: a }); }, del: () => setD({ blocks: blocks.filter((_, j) => j !== i) }) })),
+        ctaBtn: e0.ctaBtn, ctaTo: e0.ctaTo, ctaClicks: Math.round(e0.views * 0.06), leads: e0.leads, views: e0.views.toLocaleString('en-US'), read: e0.views ? '3:4' + (e0.views % 9) : '—',
+        slug, slugShort: slug.replace('/insights/', ''), mt, md, mtLen: mt.length, mdLen: md.length, mtCls: 'cnt2' + (mt.length > 60 ? ' bad' : ''), mdCls: 'cnt2' + (md.length > 155 ? ' bad' : ''),
+        flow: [['draft', 'Draft'], ['review', 'In review'], ['sched', 'Scheduled'], ['pub', 'Published']].map(([k, label]) => ({ label, sel: e0.st === k ? 'true' : 'false', cls: 'cp' + (e0.st === k ? ' on' : ''), pick: () => setD({ st: k }) })),
+        amTxt: e0.am ? 'Translation ready · published at /am/' : 'Missing · the English version shows on the Amharic site', amCls: 'sw2' + (e0.am ? ' on' : ''), amStr: e0.am ? 'true' : 'false',
+        briefCls: 'sw2' + (e0.brief ? ' on' : ''), briefStr: e0.brief ? 'true' : 'false',
+        dirtyTxt: dirty ? 'Unsaved changes' : 'Saved', saveTxt: e0.st === 'pub' ? 'Publish changes' : e0.st === 'sched' ? 'Save & schedule' : 'Save draft'
+      },
+      setF: { title: setF('title'), cat: setF('cat'), author: setF('author'), excerpt: setF('excerpt'), ctaBtn: setF('ctaBtn'), ctaTo: setF('ctaTo'), mt: setF('mt'), md: setF('md'), date: setF('date'), time: setF('time') },
+      addBlocks: ['Paragraph', 'Heading', 'Quote', 'List', 'Key figures', 'Image', 'CTA'].map((label) => ({ label, add: () => setD({ blocks: blocks.concat([[label, label === 'CTA' ? e0.ctaBtn : 'New ' + label.toLowerCase() + ' — click to edit']]) }) })),
+      toggleFeat: () => setD({ feat: !e0.feat }), toggleAm: () => setD({ am: !e0.am }), toggleBrief: () => setD({ brief: !e0.brief }),
+      subsTotal: subsTotal.toLocaleString('en-US'), briefIncl,
+      discard: () => this.setState({ draft: {} }),
+      save: () => { const patch = Object.assign({}, s.draft); this.setState({ over: Object.assign({}, s.over, { [a0.id]: Object.assign({}, s.over[a0.id] || {}, patch) }), draft: {} }); toast(e0.st === 'pub' ? 'Published · live on the Insights page' : e0.st === 'sched' ? 'Scheduled for ' + dt(e0.date) + ' ' + e0.time : 'Saved'); },
+      topicStats: [['Market reports', 812], ['Buyer guides', 640], ['Diaspora', 455], ['Project news', 388], ['Press releases', 120]].map(([label, n]) => ({ label, n })),
+      subs: [['l***@gmail.com', 'Market, guides', 'Monthly', 'Article · Bole, CMC or Ayat?', '1 Nov'], ['+251 91 *** 0045', 'Project news', 'Every article', 'Projects · Sarbet Heights', '1 Nov'], ['r***@outlook.com', 'Diaspora', 'Monthly', 'Article · Paying in USD', '31 Oct'], ['s***@yahoo.com', 'Market', 'Monthly', 'Insights · subscribe', '30 Oct'], ['+1 202 *** 1180', 'Diaspora, project news', 'Monthly', 'Diaspora page', '29 Oct'], ['m***@gmail.com', 'Buyer guides', 'Every article', 'Article · title deed guide', '28 Oct']].map(([c, t, f, p, d]) => ({ c, t, f, p, d })),
+      growth: [38, 52, 61, 74, 88, 100].map((h, i) => ({ h, label: ['May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct'][i] + ': ' + Math.round(h * 2.1) })),
+      exportSubs: () => toast('Exported 1,284 subscribers to CSV'),
+      briefSt: s.briefSched ? 'Scheduled' : 'Draft', briefStCls: s.briefSched ? 'cp bl' : 'cp', scheduleBrief: () => { this.setState({ briefSched: true }); toast('Monthly brief scheduled for 1 Dec, 08:00'); },
+      media: MEDIA.map(([n, e, pub, d], i) => { const sent = !!s.mediaSent[i] || i > 1; return { n, e, pub, d, st: sent ? 'Sent' : 'Waiting', stCls: sent ? 'cp ok' : 'cp am', btn: sent ? 'Resend' : 'Send kit', send: () => { this.setState({ mediaSent: Object.assign({}, s.mediaSent, { [i]: true }) }); toast('Media kit link sent to ' + e); } }; }),
+      kit: [['Logo pack', 'SVG and PNG · dark and light'], ['Project photography', '42 approved images'], ['Company fact sheet', 'PDF · updated Oct 2026'], ['Leadership bios', 'PDF · 6 profiles']].map(([n, d]) => ({ n, d })),
+      hasToast: !!s.toast, toast: s.toast
+    };
+  }
+}
+</script>
+</body>
+</html>

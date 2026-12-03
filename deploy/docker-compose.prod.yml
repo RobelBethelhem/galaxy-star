@@ -1,0 +1,114 @@
+# Galaxy Star production stack on a Linux VPS: app + MySQL 8.4 + Caddy (HTTPS, compression).
+# See deploy/README.md. Run from the repository root:
+#
+#   docker compose -f deploy/docker-compose.prod.yml --env-file deploy/.env up -d --build
+#
+# Only Caddy publishes ports (80, 443). MySQL and the app are reachable inside the compose network only.
+name: galaxy-star-prod
+
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: ${MYSQL_DATABASE:?set in deploy/.env}
+      MYSQL_USER: ${MYSQL_USER:?set in deploy/.env}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?set in deploy/.env}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?set in deploy/.env}
+      TZ: UTC
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+      - --default-time-zone=+00:00
+      - --log-bin-trust-function-creators=1
+      # Binary logs for point-in-time recovery between the nightly dumps (plan §5, launch gate).
+      - --binlog-expire-logs-seconds=1209600
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "MYSQL_PWD=\"$$MYSQL_PASSWORD\" mysql -h 127.0.0.1 -u \"$$MYSQL_USER\" -e 'SELECT 1' \"$$MYSQL_DATABASE\" > /dev/null"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 90s
+      start_interval: 2s
+
+  # One-off job: applies the committed migrations (drizzle/) before the app starts, then exits.
+  migrate:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+      target: migrator
+    image: galaxy-star-migrate:latest
+    restart: "no"
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: mysql://${MYSQL_USER}:${MYSQL_PASSWORD}@mysql:3306/${MYSQL_DATABASE}
+      APP_ENV: ${APP_ENV:-production}
+      # `create-admin` and the security check also run in this image (deploy/README.md).
+      SITE_URL: ${SITE_URL:?set in deploy/.env}
+
+  app:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    image: galaxy-star-app:latest
+    restart: unless-stopped
+    depends_on:
+      mysql:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    environment:
+      DATABASE_URL: mysql://${MYSQL_USER}:${MYSQL_PASSWORD}@mysql:3306/${MYSQL_DATABASE}
+      SITE_URL: ${SITE_URL:?set in deploy/.env}
+      APP_ENV: ${APP_ENV:-production}
+      MEDIA_ROOT: /data/media
+      REVALIDATE_SECRET: ${REVALIDATE_SECRET:?set in deploy/.env}
+      CRON_SECRET: ${CRON_SECRET:?set in deploy/.env}
+      TURNSTILE_SECRET_KEY: ${TURNSTILE_SECRET_KEY:-}
+      BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET:?set in deploy/.env}
+      RESEND_API_KEY: ${RESEND_API_KEY:?set in deploy/.env}
+      MAIL_FROM: ${MAIL_FROM:?set in deploy/.env}
+    volumes:
+      - media:/data/media
+    expose:
+      - "3000"
+
+  # The scheduled jobs: escalation of unanswered leads, visit and reservation reminders, scheduled articles, the
+  # monthly brief, site-update emails and the daily data clean-up (deploy/cron/cron.sh).
+  cron:
+    build: ./cron
+    image: galaxy-star-cron:latest
+    restart: unless-stopped
+    depends_on:
+      - app
+    environment:
+      CRON_SECRET: ${CRON_SECRET:?set in deploy/.env}
+      APP_URL: http://app:3000
+
+  caddy:
+    build: ./caddy
+    image: galaxy-star-caddy:latest
+    restart: unless-stopped
+    depends_on:
+      - app
+    environment:
+      SITE_DOMAIN: ${SITE_DOMAIN:?set in deploy/.env}
+      ACME_EMAIL: ${ACME_EMAIL:?set in deploy/.env}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+
+volumes:
+  mysql-data:
+  media:
+  caddy-data:
+  caddy-config:

@@ -1,0 +1,26 @@
+# Keep the build context small and free of secrets.
+.git
+.gitattributes
+node_modules
+.next
+.next-*
+.env
+.env.*
+!.env.example
+storage
+# The owner's real media (web copies for the seed and scripts/media/apply-real.ts; never in the image)
+data/media
+reports
+public/fonts
+coverage
+playwright-report
+test-results
+tests/visual/.cache
+
+# Not needed to build the app image (the design handoff is a reference; the seed never runs in production).
+docs
+deploy
+docker
+Dockerfile
+docker-compose.yml
+*.md
